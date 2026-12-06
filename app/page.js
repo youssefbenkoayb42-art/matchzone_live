@@ -274,6 +274,20 @@ export default function HomeDesign() {
     });
   }, [matches, search, selectedLeague, selectedStatus, selectedCompetition, favoritesOnly, favoriteTeams]);
 
+  const groupedFilteredMatches = useMemo(() => {
+    const groups = new Map();
+    for (const match of filteredMatches) {
+      const key = match.arabicLeague || "بطولات أخرى";
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(match);
+    }
+    return Array.from(groups, ([league, leagueMatches]) => ({
+      league,
+      matches: leagueMatches,
+      liveCount: leagueMatches.filter((match) => getStatusType(match.status) === "live").length,
+    }));
+  }, [filteredMatches]);
+
   const liveMatches = matches.filter((match) => getStatusType(match.status) === "live");
 
   const finishedMatches = useMemo(() => {
@@ -779,43 +793,63 @@ export default function HomeDesign() {
           )}
 
           {!loadingMatches && filteredMatches.length > 0 && (
-            <div className="match-grid">
-              {filteredMatches.map((match) => {
-                const live = getStatusType(match.status) === "live";
-                return (
-                  <article key={match.id} className={live ? "match-card live-card" : "match-card"}>
-                    <div className="match-meta">
-                      <span>{match.arabicLeague}</span>
-                      <b className={live ? "live-label" : ""}>{live ? "● مباشر" : getStatusLabel(match.status)}</b>
-                    </div>
-                    <div className="match-teams">
-                      <div className="match-team-wrap">
-                        <a href={`/teams/${encodeURIComponent(match.home)}`} className="match-team">
-                          <TeamLogo src={match.homeLogo} alt={match.home} size={48} />
-                          <strong>{match.home}</strong>
-                        </a>
-                        <button className={favoriteTeams.includes(match.home) ? "favorite-team active" : "favorite-team"} onClick={() => toggleFavorite(match.home)} aria-label={favoriteTeams.includes(match.home) ? `إزالة ${match.home} من المفضلة` : `إضافة ${match.home} إلى المفضلة`}>
-                          {favoriteTeams.includes(match.home) ? "★" : "☆"}
-                        </button>
-                      </div>
-                      <div className="match-center">
-                        <strong>{match.homeScore ?? "-"} - {match.awayScore ?? "-"}</strong>
-                        <span>{match.time}</span>
-                      </div>
-                      <div className="match-team-wrap">
-                        <a href={`/teams/${encodeURIComponent(match.away)}`} className="match-team">
-                          <TeamLogo src={match.awayLogo} alt={match.away} size={48} />
-                          <strong>{match.away}</strong>
-                        </a>
-                        <button className={favoriteTeams.includes(match.away) ? "favorite-team active" : "favorite-team"} onClick={() => toggleFavorite(match.away)} aria-label={favoriteTeams.includes(match.away) ? `إزالة ${match.away} من المفضلة` : `إضافة ${match.away} إلى المفضلة`}>
-                          {favoriteTeams.includes(match.away) ? "★" : "☆"}
-                        </button>
+            <div className="match-league-groups">
+              {groupedFilteredMatches.map((group) => (
+                <section className="match-league-group" key={group.league} aria-label={group.league}>
+                  <header className="match-league-heading">
+                    <div className="match-league-identity">
+                      <span className="match-league-mark"><CompetitionBadge name={group.league} /></span>
+                      <div>
+                        <h3>{group.league}</h3>
+                        <small>{group.matches.length} مباراة في القائمة</small>
                       </div>
                     </div>
-                    <a href={`/matches/${match.id}`} className="match-details">تفاصيل المباراة <span>←</span></a>
-                  </article>
-                );
-              })}
+                    <div className="match-league-summary">
+                      {group.liveCount > 0 && <span className="match-league-live"><i />{group.liveCount} مباشر</span>}
+                      <span>{group.matches.length} مباريات</span>
+                    </div>
+                  </header>
+                  <div className="match-grid">
+                    {group.matches.map((match) => {
+                      const live = getStatusType(match.status) === "live";
+                      const finished = getStatusType(match.status) === "finished";
+                      return (
+                        <article key={match.id} className={live ? "match-card live-card" : "match-card"}>
+                          <div className="match-meta">
+                            <span className="match-competition"><CompetitionBadge src={match.leagueLogo} name={match.league} />{match.arabicLeague}</span>
+                            <b className={live ? "live-label" : finished ? "finished-label" : ""}>{live ? "● مباشر" : getStatusLabel(match.status)}</b>
+                          </div>
+                          <div className="match-teams">
+                            <div className="match-team-wrap">
+                              <a href={`/teams/${encodeURIComponent(match.home)}`} className="match-team">
+                                <TeamLogo src={match.homeLogo} alt={match.home} size={48} />
+                                <strong>{match.home}</strong>
+                              </a>
+                              <button className={favoriteTeams.includes(match.home) ? "favorite-team active" : "favorite-team"} onClick={() => toggleFavorite(match.home)} aria-label={favoriteTeams.includes(match.home) ? `إزالة ${match.home} من المفضلة` : `إضافة ${match.home} إلى المفضلة`}>
+                                {favoriteTeams.includes(match.home) ? "★" : "☆"}
+                              </button>
+                            </div>
+                            <div className="match-center">
+                              <strong>{match.homeScore ?? "-"} - {match.awayScore ?? "-"}</strong>
+                              <span>{live ? "مباشر الآن" : finished ? "انتهت المباراة" : match.time}</span>
+                            </div>
+                            <div className="match-team-wrap">
+                              <a href={`/teams/${encodeURIComponent(match.away)}`} className="match-team">
+                                <TeamLogo src={match.awayLogo} alt={match.away} size={48} />
+                                <strong>{match.away}</strong>
+                              </a>
+                              <button className={favoriteTeams.includes(match.away) ? "favorite-team active" : "favorite-team"} onClick={() => toggleFavorite(match.away)} aria-label={favoriteTeams.includes(match.away) ? `إزالة ${match.away} من المفضلة` : `إضافة ${match.away} إلى المفضلة`}>
+                                {favoriteTeams.includes(match.away) ? "★" : "☆"}
+                              </button>
+                            </div>
+                          </div>
+                          <a href={`/matches/${match.id}`} className="match-details">تفاصيل المباراة <span>←</span></a>
+                        </article>
+                      );
+                    })}
+                  </div>
+                </section>
+              ))}
             </div>
           )}
         </section>
