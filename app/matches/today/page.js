@@ -2,6 +2,8 @@ import { getMatchSnapshot } from "../../../lib/match-snapshot";
 
 const BASE_URL = "https://matchzone-live.vercel.app";
 
+export const dynamic = "force-dynamic";
+
 const LIVE_STATUSES = ["LIVE", "1H", "2H", "HT", "ET", "BT", "P", "INT"];
 const FINISHED_STATUSES = ["FT", "AET", "PEN"];
 
