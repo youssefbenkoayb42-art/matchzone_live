@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "next/navigation";
 
-const LIVE_STATUSES = new Set(["1H", "2H", "HT", "ET", "BT", "P", "INT"]);
+const LIVE_STATUSES = new Set(["LIVE", "1H", "2H", "HT", "ET", "BT", "P", "INT"]);
 const FINISHED_STATUSES = new Set(["FT", "AET", "PEN"]);
 
 export default function LiveMatchRefresh({ matchId, initialStatus, initialHome, initialAway }) {
@@ -76,7 +76,7 @@ export default function LiveMatchRefresh({ matchId, initialStatus, initialHome, 
     ? "LIVE · تحديث مباشر كل 30 ثانية"
     : finishedNow
       ? "FT · المباراة انتهت"
-      : "AUTO · تحديث تلقائي كل 60 ثانية";
+      : "AUTO · لا يوجد تحديث دوري للمباراة غير المباشرة";
 
   const handleManualRefresh = () => {
     if (checking) return;
