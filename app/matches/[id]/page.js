@@ -254,58 +254,56 @@ export default async function MatchPage({ params }) {
             )}
           </section>
 
-          {events.length > 0 && (
-            <section className="mz-match-panel mz-match-events" style={{ marginTop: 22, background: "#0b1713", border: "1px solid #284238", borderRadius: 22, padding: 20 }}>
-              <p style={{ color: "#37e28a", fontWeight: 800, margin: 0 }}>أحداث المباراة</p>
-              <h2 style={{ marginTop: 6 }}>الخط الزمني</h2>
-              <div style={{ display: "grid", gap: 8 }}>
-                {events.map((event, index) => (
-                  <article className={`mz-match-event is-${event.team || "unknown"}`} key={String(event.id || event.time || "") + index}>
-                    <div className="mz-event-side">
-                      {event.team === "away" ? null : <><strong>{event.type || "حدث"}</strong><span>{event.player || event.teamName || "—"}</span>{event.assist ? <small>مساعدة: {event.assist}</small> : null}{event.comment ? <small>{event.comment}</small> : null}</>}
-                    </div>
-                    <time>{event.time || "—"}</time>
-                    <div className="mz-event-side">
-                      {event.team === "away" ? <><strong>{event.type || "حدث"}</strong><span>{event.player || event.teamName || "—"}</span>{event.assist ? <small>مساعدة: {event.assist}</small> : null}</> : null}
-                    </div>
-                  </article>
-                ))}
-              </div>
-            </section>
-          )}
-
-          {stats.length > 0 && (
-            <section className="mz-match-panel mz-match-statistics" style={{ marginTop: 22, background: "#0b1713", border: "1px solid #284238", borderRadius: 22, padding: 20 }}>
-              <p style={{ color: "#37e28a", fontWeight: 800, margin: 0 }}>إحصائيات المباراة</p>
-              <h2 style={{ marginTop: 6 }}>مقارنة الفريقين</h2>
-              <div style={{ display: "grid", gap: 10 }}>
-                {stats.map((stat, index) => (
-                  <div className="mz-stat-row" key={String(stat.name || "stat") + index}>
-                    {(() => {
-                      const homeValue = Number.parseFloat(stat.home);
-                      const awayValue = Number.parseFloat(stat.away);
-                      const total = Math.max(
-                        Number.isFinite(homeValue) ? Math.abs(homeValue) : 0,
-                        Number.isFinite(awayValue) ? Math.abs(awayValue) : 0,
-                        1
-                      );
-                      const homeWidth = Number.isFinite(homeValue) ? Math.max(0, Math.min(100, Math.abs(homeValue) / total * 50)) : 0;
-                      const awayWidth = Number.isFinite(awayValue) ? Math.max(0, Math.min(100, Math.abs(awayValue) / total * 50)) : 0;
-                      return (
-                        <>
-                          <div className="mz-stat-values"><strong>{stat.home ?? "—"}</strong><span>{stat.name || "إحصائية"}</span><strong>{stat.away ?? "—"}</strong></div>
-                          <div className="mz-stat-bars" aria-hidden="true">
-                            <span className="mz-stat-bar-home" style={{ width: `${homeWidth}%` }} />
-                            <span className="mz-stat-bar-away" style={{ width: `${awayWidth}%` }} />
-                          </div>
-                        </>
-                      );
-                    })()}
+          <section className="mz-match-panel mz-match-events" style={{ marginTop: 22, background: "#0b1713", border: "1px solid #284238", borderRadius: 22, padding: 20 }}>
+            <p style={{ color: "#37e28a", fontWeight: 800, margin: 0 }}>أحداث المباراة</p>
+            <h2 style={{ marginTop: 6 }}>الخط الزمني</h2>
+            <div style={{ display: "grid", gap: 8 }}>
+              {events.map((event, index) => (
+                <article className={`mz-match-event is-${event.team || "unknown"}`} key={String(event.id || event.time || "") + index}>
+                  <div className="mz-event-side">
+                    {event.team === "away" ? null : <><strong>{event.type || "حدث"}</strong><span>{event.player || event.teamName || "—"}</span>{event.assist ? <small>مساعدة: {event.assist}</small> : null}{event.comment ? <small>{event.comment}</small> : null}</>}
                   </div>
-                ))}
-              </div>
-            </section>
-          )}
+                  <time>{event.time || "—"}</time>
+                  <div className="mz-event-side">
+                    {event.team === "away" ? <><strong>{event.type || "حدث"}</strong><span>{event.player || event.teamName || "—"}</span>{event.assist ? <small>مساعدة: {event.assist}</small> : null}{event.comment ? <small>{event.comment}</small> : null}</> : null}
+                  </div>
+                </article>
+              ))}
+              {!events.length ? <p className="mz-data-unavailable">لا توجد أحداث موثقة متاحة لهذه المباراة في مصدر البيانات الحالي.</p> : null}
+            </div>
+          </section>
+
+          <section className="mz-match-panel mz-match-statistics" style={{ marginTop: 22, background: "#0b1713", border: "1px solid #284238", borderRadius: 22, padding: 20 }}>
+            <p style={{ color: "#37e28a", fontWeight: 800, margin: 0 }}>إحصائيات المباراة</p>
+            <h2 style={{ marginTop: 6 }}>مقارنة الفريقين</h2>
+            <div style={{ display: "grid", gap: 10 }}>
+              {stats.map((stat, index) => (
+                <div className="mz-stat-row" key={String(stat.name || "stat") + index}>
+                  {(() => {
+                    const homeValue = Number.parseFloat(stat.home);
+                    const awayValue = Number.parseFloat(stat.away);
+                    const total = Math.max(
+                      Number.isFinite(homeValue) ? Math.abs(homeValue) : 0,
+                      Number.isFinite(awayValue) ? Math.abs(awayValue) : 0,
+                      1
+                    );
+                    const homeWidth = Number.isFinite(homeValue) ? Math.max(0, Math.min(100, Math.abs(homeValue) / total * 50)) : 0;
+                    const awayWidth = Number.isFinite(awayValue) ? Math.max(0, Math.min(100, Math.abs(awayValue) / total * 50)) : 0;
+                    return (
+                      <>
+                        <div className="mz-stat-values"><strong>{stat.home ?? "—"}</strong><span>{stat.name || "إحصائية"}</span><strong>{stat.away ?? "—"}</strong></div>
+                        <div className="mz-stat-bars" aria-hidden="true">
+                          <span className="mz-stat-bar-home" style={{ width: `${homeWidth}%` }} />
+                          <span className="mz-stat-bar-away" style={{ width: `${awayWidth}%` }} />
+                        </div>
+                      </>
+                    );
+                  })()}
+                </div>
+              ))}
+              {!stats.length ? <p className="mz-data-unavailable">إحصائيات المباراة غير متاحة من المصدر الحالي.</p> : null}
+            </div>
+          </section>
 
           <section className="mz-match-panel mz-match-about" style={{ marginTop: 22, background: "#0b1713", border: "1px solid #284238", borderRadius: 22, padding: 20 }}>
             <h2 style={{ marginTop: 0 }}>عن المباراة</h2>
