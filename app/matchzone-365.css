@@ -798,3 +798,58 @@ button:disabled { opacity:.55; }
 @media(prefers-reduced-motion:reduce) {
   .match-card,.league-card,.featured-result-card,.upcoming-calendar-card { transition:none !important; }
 }
+
+
+/* Competition-grouped fixtures on the homepage */
+.match-league-groups { display:grid; gap:20px; }
+.match-league-group {
+  overflow:hidden;
+  border:1px solid var(--mz-border);
+  border-radius:16px;
+  background:rgba(18,28,45,.52);
+}
+.match-league-heading {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:14px 16px;
+  border-bottom:1px solid var(--mz-border);
+  background:linear-gradient(90deg,rgba(255,113,57,.055),rgba(255,255,255,.012));
+}
+.match-league-identity { display:flex; align-items:center; gap:11px; min-width:0; }
+.match-league-mark {
+  width:38px; height:38px; flex:0 0 38px;
+  display:grid; place-items:center;
+  border:1px solid var(--mz-border);
+  border-radius:10px;
+  background:#fff;
+  overflow:hidden;
+}
+.match-league-mark .competition-badge-fallback { width:100%; height:100%; border:0; border-radius:0; font-size:10px; }
+.match-league-mark .competition-badge { width:100%; height:100%; border-radius:0; padding:5px; }
+.match-league-heading h3 { margin:0; color:#f4f7fc; font-size:14px; font-weight:900; }
+.match-league-heading small { display:block; margin-top:4px; color:var(--mz-muted); font-size:10px; }
+.match-league-summary { display:flex; align-items:center; gap:12px; color:var(--mz-muted); font-size:10px; white-space:nowrap; }
+.match-league-live { display:inline-flex; align-items:center; gap:6px; color:#ff7180; font-weight:900; }
+.match-league-live i { width:7px; height:7px; border-radius:50%; background:var(--mz-live); box-shadow:0 0 0 4px rgba(255,83,100,.1); }
+.match-league-group .match-grid { padding:12px; }
+.match-card .finished-label { color:var(--mz-green) !important; }
+.match-team-wrap { position:relative; min-width:0; }
+.match-team-wrap .favorite-team {
+  position:absolute; top:0; inset-inline-end:0;
+  width:25px; height:25px; padding:0;
+  border:1px solid var(--mz-border); border-radius:8px;
+  background:#0d1728; color:#8797ad;
+  font-size:16px; line-height:1; cursor:pointer;
+}
+.match-team-wrap .favorite-team.active { color:#ffb44d; border-color:rgba(255,180,77,.35); background:rgba(255,180,77,.1); }
+.match-team-wrap .match-team { padding-inline:5px; }
+@media(max-width:760px) {
+  .match-league-groups { gap:14px; }
+  .match-league-heading { padding:12px; }
+  .match-league-heading h3 { font-size:12px; }
+  .match-league-summary { gap:7px; font-size:9px; }
+  .match-league-group .match-grid { grid-template-columns:1fr !important; padding:8px; gap:8px; }
+  .match-league-group .match-card { padding:12px; }
+}
