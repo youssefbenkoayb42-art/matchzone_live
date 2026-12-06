@@ -428,3 +428,247 @@
   .mz-nav { max-width:48vw; }
   .mz-nav a { flex:0 0 auto; }
 }
+
+
+/* MatchZone visual system refresh — navy score-center, orange accent, responsive shell.
+   Keeps MatchZone identity and existing data components; no third-party assets required. */
+:root {
+  --mz-bg:#0b1220;
+  --mz-surface:#121c2d;
+  --mz-surface-2:#172338;
+  --mz-border:rgba(164,184,214,.13);
+  --mz-text:#f3f6fc;
+  --mz-muted:#91a0b8;
+  --mz-accent:#ff7139;
+  --mz-live:#ff5364;
+  --mz-green:#36d68a;
+}
+html { background:var(--mz-bg); }
+body {
+  background:var(--mz-bg) !important;
+  color:var(--mz-text);
+}
+body,button,input { font-family:Inter, "Segoe UI", Tahoma, Arial, sans-serif; }
+a { -webkit-tap-highlight-color:transparent; }
+::selection { background:rgba(255,113,57,.28); color:#fff; }
+
+/* Shared top navigation */
+.site-nav,.mz-header {
+  position:sticky; top:0; z-index:80;
+  background:rgba(11,18,32,.96) !important;
+  border-bottom:1px solid var(--mz-border) !important;
+  box-shadow:0 8px 30px rgba(0,0,0,.16);
+  backdrop-filter:blur(18px);
+}
+.site-nav-inner,.mz-header-inner {
+  max-width:1480px !important;
+  min-height:68px;
+  padding-inline:clamp(12px,2.5vw,30px) !important;
+  gap:16px !important;
+}
+.site-nav-brand,.mz-brand { color:#fff !important; }
+.site-nav-brand img,.mz-brand-logo {
+  border-radius:12px;
+  filter:drop-shadow(0 5px 14px rgba(255,113,57,.12));
+}
+.site-nav-links,.mz-nav { gap:4px !important; }
+.site-nav-links a,.mz-nav a {
+  display:inline-flex; align-items:center; gap:7px;
+  padding:10px 12px !important;
+  border:1px solid transparent;
+  border-radius:10px !important;
+  color:#aab7cc !important;
+  font-size:12px; font-weight:800;
+  transition:background .18s ease,border-color .18s ease,color .18s ease;
+}
+.site-nav-links a:hover,.mz-nav a:hover,
+.site-nav-links a.active,.mz-nav a.active {
+  color:#fff !important;
+  border-color:rgba(255,113,57,.2) !important;
+  background:rgba(255,113,57,.11) !important;
+}
+.site-nav-links a.active .nav-glyph { color:var(--mz-accent); }
+.site-nav-badge {
+  background:var(--mz-accent) !important; color:#fff !important;
+}
+.refresh-btn {
+  border:1px solid rgba(255,113,57,.3) !important;
+  background:rgba(255,113,57,.12) !important;
+  color:#ff9a70 !important;
+}
+
+/* Page canvas and shared content widths */
+.mz-home,.mz-search-page,.today-matches-page,.favorites-page,
+.international-page,.mz-leagues-catalog,.mz-team-detail-page,
+.mz-stats-page,.mz-league-data-page,.mz-standings-page,.mz-match-page {
+  color:var(--mz-text) !important;
+  background:
+    radial-gradient(ellipse at 50% -18%,rgba(63,104,168,.13),transparent 42%),
+    var(--mz-bg) !important;
+}
+.mz-container,.mz-teams-shell,.mz-catalog-shell,.mz-stats-shell,
+.mz-league-data-shell,.mz-standings-shell {
+  max-width:1420px !important;
+}
+.mz-home { padding-bottom:60px; }
+.mz-hero { min-height:0; padding:34px 0 22px; }
+.hero-copy h1 { color:#fff; letter-spacing:-1.2px; }
+.hero-copy h1 span { color:var(--mz-accent); }
+.hero-copy p,.section-heading p { color:var(--mz-muted) !important; }
+.eyebrow,.section-kicker,.mz-catalog-kicker,
+.mz-catalog-section-head>div>span { color:#ff956d !important; }
+.pulse-dot { background:var(--mz-live); }
+.primary-btn {
+  background:var(--mz-accent) !important; color:#fff !important;
+  box-shadow:0 10px 26px rgba(255,113,57,.2) !important;
+}
+.ghost-btn { background:var(--mz-surface) !important; border-color:var(--mz-border) !important; color:#d0d9e8 !important; }
+.hero-match,.today-matches-hero,.mz-match-hero {
+  border:1px solid var(--mz-border) !important;
+  border-radius:18px !important;
+  background:linear-gradient(145deg,#1a2940,#121d30) !important;
+  box-shadow:0 18px 50px rgba(0,0,0,.22) !important;
+}
+.hero-match:before { background:rgba(255,113,57,.08); }
+.hero-match-top span,.hero-details { color:#ff9b73 !important; }
+.hero-details { background:rgba(255,113,57,.08) !important; border-color:rgba(255,113,57,.2) !important; }
+.quick-stats > div,.today-matches-stat,.mz-stats-kpis article {
+  border:1px solid var(--mz-border) !important;
+  border-radius:14px !important;
+  background:var(--mz-surface) !important;
+  box-shadow:none !important;
+}
+.quick-stats span,.quick-stats small { color:var(--mz-muted) !important; }
+.quick-stats strong { color:#fff; }
+.quick-stats strong.green,.mz-stats-kpis strong.live { color:var(--mz-green) !important; }
+.matchzone-pulse,.upcoming-calendar-section {
+  border:1px solid var(--mz-border) !important;
+  border-radius:16px !important;
+  background:var(--mz-surface) !important;
+  box-shadow:none !important;
+}
+.section-heading h2,.today-section-heading h2 { color:#f5f7fc !important; }
+.section-heading > a { color:#ff956d !important; }
+.featured-result-card,.upcoming-calendar-card,.international-home-card,
+.today-match-card,.mz-league-match-card,.mz-search-match,
+.mz-search-team,.mz-team-match,.mz-league-team-card,
+.mz-stats-card,.mz-match-panel,.mz-match-event,.mz-stat-row {
+  border:1px solid var(--mz-border) !important;
+  border-radius:14px !important;
+  background:var(--mz-surface) !important;
+  box-shadow:none !important;
+}
+.featured-result-card:hover,.upcoming-calendar-card:hover,
+.today-match-card:hover,.mz-league-team-card:hover {
+  border-color:rgba(255,113,57,.38) !important;
+  transform:translateY(-2px);
+}
+.today-match-card.is-live { border-color:rgba(255,83,100,.34) !important; }
+.today-match-card.is-live::before { background:var(--mz-live) !important; }
+.today-status.is-live { color:#ff7582 !important; background:rgba(255,83,100,.1) !important; border-color:rgba(255,83,100,.25) !important; }
+.today-score.is-live,.score-live { color:#ff7180 !important; }
+.today-match-card,.mz-league-match-card { color:var(--mz-text) !important; }
+.today-team strong,.mz-league-match-teams,.mz-search-match-teams { color:#e7edf7 !important; }
+.today-details-link { color:#ff9a72 !important; background:rgba(255,113,57,.08) !important; border-color:rgba(255,113,57,.2) !important; }
+
+/* Search, leagues, standings, team and stats catalogues */
+.mz-search-hero,.mz-catalog-hero,.mz-stats-hero,
+.mz-league-data-hero,.mz-standings-hero,.mz-team-detail-hero,
+.mz-team-intelligence {
+  border:1px solid var(--mz-border) !important;
+  border-radius:18px !important;
+  background:linear-gradient(145deg,#192840,#121d30) !important;
+}
+.mz-search-input-wrap,.search-box {
+  background:#0c1627 !important;
+  border:1px solid var(--mz-border) !important;
+  border-radius:12px !important;
+}
+.mz-search-input-wrap input,.search-box input { color:#fff !important; }
+.mz-search-input-wrap > span,.mz-search-section-head span { color:#ff956d !important; }
+.mz-catalog-back,.mz-stats-back,.mz-team-filters a,
+.mz-league-command a,.filter-pill {
+  border:1px solid var(--mz-border) !important;
+  border-radius:9px !important;
+  background:var(--mz-surface) !important;
+  color:#b7c4d8 !important;
+}
+.mz-team-filters a.active,.filter-pill.active,.mz-league-command a:hover {
+  color:#fff !important;
+  border-color:rgba(255,113,57,.35) !important;
+  background:rgba(255,113,57,.12) !important;
+}
+.mz-catalog-hero h1,.mz-stats-hero h1,
+.mz-league-data-hero h1,.mz-standings-hero h1,
+.mz-team-detail-hero h1 { color:#fff !important; }
+.mz-catalog-hero p,.mz-stats-hero p,.mz-team-note,
+.mz-empty-state,.mz-data-unavailable { color:var(--mz-muted) !important; }
+.mz-catalog-stats div,.mz-league-data-stats>div,
+.mz-stats-card,.mz-team-stat-grid>div,.mz-team-stat-details>div {
+  border:1px solid var(--mz-border) !important;
+  border-radius:12px !important;
+  background:var(--mz-surface) !important;
+}
+.mz-catalog-stats strong,.mz-stats-kpis strong,
+.mz-team-stat-grid strong { color:#fff !important; }
+.mz-stats-card-head h2,.mz-match-panel h2 { color:#f4f7fc !important; }
+.mz-league-stat-row,.mz-league-data-section { border-color:var(--mz-border) !important; }
+.mz-league-stat-row strong,.mz-team-stat-details strong { color:#f1f5fb !important; }
+.mz-team-match-date,.mz-team-match-status { color:var(--mz-muted) !important; }
+.mz-match-page > div > header,.mz-match-page nav[aria-label="مسار التنقل"] {
+  border-color:var(--mz-border) !important; color:var(--mz-muted) !important;
+}
+.mz-match-team-links a { background:var(--mz-surface) !important; border-color:var(--mz-border) !important; }
+.mz-match-event { background:#0d1728 !important; }
+.mz-match-event time { background:rgba(255,113,57,.12) !important; color:#ff9b73 !important; }
+.mz-stat-bar-home { background:var(--mz-accent) !important; }
+.mz-stat-bar-away { background:#6f94d1 !important; }
+.mz-data-unavailable { border-color:var(--mz-border) !important; background:#0d1728 !important; }
+
+/* League strip and general controls */
+.league-card,.filter-pill,.mz-search-empty {
+  border-color:var(--mz-border) !important;
+  background:var(--mz-surface) !important;
+}
+.league-card:hover { border-color:rgba(255,113,57,.32) !important; background:var(--mz-surface-2) !important; }
+.league-icon-wrap { background:#fff !important; }
+button:focus-visible,a:focus-visible,input:focus-visible {
+  outline:2px solid var(--mz-accent) !important;
+  outline-offset:3px;
+}
+button:disabled { opacity:.55; }
+
+/* Responsive: compact score-first mobile layout */
+@media(max-width:900px) {
+  .site-nav-inner,.mz-header-inner { gap:9px !important; }
+  .site-nav-links,.mz-nav {
+    max-width:calc(100vw - 145px) !important;
+    overflow-x:auto !important; flex-wrap:nowrap !important;
+    scrollbar-width:none; white-space:nowrap;
+  }
+  .site-nav-links::-webkit-scrollbar,.mz-nav::-webkit-scrollbar { display:none; }
+  .site-nav-links a,.mz-nav a { flex:0 0 auto; padding:9px 10px !important; }
+}
+@media(max-width:640px) {
+  .site-nav-inner,.mz-header-inner { min-height:60px; padding-inline:10px !important; gap:7px !important; }
+  .site-nav-brand span { display:none; }
+  .site-nav-brand img { width:35px; height:35px; }
+  .site-nav-links,.mz-nav { max-width:calc(100vw - 75px) !important; }
+  .site-nav-links a,.mz-nav a { font-size:11px !important; padding:8px 9px !important; }
+  .mz-container { padding-inline:12px !important; }
+  .mz-hero { grid-template-columns:1fr !important; gap:15px !important; padding:22px 0 14px !important; }
+  .hero-copy h1 { font-size:clamp(34px,9vw,46px) !important; }
+  .hero-copy p { font-size:13px !important; }
+  .hero-match { padding:17px !important; }
+  .quick-stats { grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:8px !important; }
+  .quick-stats > div { padding:12px !important; }
+  .quick-stats strong { font-size:20px !important; }
+  .today-matches-page { padding-inline:10px !important; }
+  .today-matches-stats { grid-template-columns:repeat(3,minmax(0,1fr)) !important; }
+  .today-match-grid { grid-template-columns:1fr !important; }
+  .mz-search-hero,.mz-catalog-hero,.mz-stats-hero { padding:19px 15px !important; }
+  .mz-team-stat-grid { grid-template-columns:repeat(3,minmax(0,1fr)) !important; }
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important; }
+}
