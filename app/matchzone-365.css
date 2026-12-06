@@ -111,3 +111,155 @@
 @media (prefers-reduced-motion:reduce) {
   .mz-nav a,.featured-result-card,.upcoming-calendar-card { transition:none; }
 }
+
+
+/* Match center detail experience */
+.mz-match-page {
+  background:
+    radial-gradient(ellipse at 50% 0,rgba(57,229,139,.075),transparent 38%),
+    #070d0a !important;
+}
+.mz-match-page > div { max-width:1120px !important; }
+.mz-match-page > div > header {
+  padding:12px 15px;
+  border:1px solid rgba(255,255,255,.06);
+  border-radius:14px;
+  background:rgba(255,255,255,.018);
+}
+.mz-match-page nav[aria-label="مسار التنقل"] {
+  color:#81958a !important;
+  font-size:12px !important;
+}
+.mz-match-hero {
+  position:relative;
+  overflow:hidden;
+  border-color:rgba(57,229,139,.19) !important;
+  background:
+    radial-gradient(ellipse at 50% -10%,rgba(57,229,139,.15),transparent 55%),
+    linear-gradient(145deg,#12251b,#0a1510) !important;
+  box-shadow:0 28px 80px rgba(0,0,0,.3),inset 0 1px rgba(255,255,255,.05) !important;
+}
+.mz-match-hero::after {
+  content:"";
+  position:absolute;
+  inset:auto 12% 0;
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(57,229,139,.4),transparent);
+}
+.mz-match-hero > div:first-child > a {
+  font-size:13px;
+  letter-spacing:.2px;
+}
+.mz-match-team-links a {
+  background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.012)) !important;
+  border-color:rgba(255,255,255,.075) !important;
+  border-radius:13px !important;
+  transition:border-color .18s ease,transform .18s ease;
+}
+.mz-match-team-links a:hover {
+  border-color:rgba(57,229,139,.3) !important;
+  transform:translateY(-2px);
+}
+.mz-match-panel {
+  border-color:rgba(255,255,255,.07) !important;
+  border-radius:19px !important;
+  background:linear-gradient(145deg,rgba(255,255,255,.035),rgba(255,255,255,.012)) !important;
+  box-shadow:inset 0 1px rgba(255,255,255,.025);
+}
+.mz-match-panel h2 {
+  color:#f1faf4;
+  font-size:20px;
+  font-weight:900;
+}
+.mz-match-event {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 54px minmax(0,1fr);
+  align-items:center;
+  gap:12px;
+  min-height:66px;
+  padding:10px 13px;
+  border:1px solid rgba(255,255,255,.055);
+  border-radius:13px;
+  background:rgba(4,11,7,.58);
+}
+.mz-match-event time {
+  display:grid;
+  place-items:center;
+  min-height:34px;
+  border-radius:9px;
+  background:rgba(57,229,139,.08);
+  color:#69e99d;
+  font-size:12px;
+  font-weight:950;
+  direction:ltr;
+}
+.mz-event-side {
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+  min-width:0;
+}
+.mz-event-side:first-child { text-align:right; }
+.mz-event-side:last-child { text-align:left; }
+.mz-event-side strong { color:#e8f2ec; font-size:12px; }
+.mz-event-side span { color:#9aaca2; font-size:11px; }
+.mz-event-side small { color:#687c70; font-size:10px; }
+.mz-match-event.is-away .mz-event-side:first-child,
+.mz-match-event.is-home .mz-event-side:last-child { visibility:hidden; }
+.mz-stat-row {
+  padding:12px 13px;
+  border:1px solid rgba(255,255,255,.055);
+  border-radius:12px;
+  background:rgba(4,11,7,.58);
+}
+.mz-stat-values {
+  display:grid;
+  grid-template-columns:52px minmax(0,1fr) 52px;
+  align-items:center;
+  gap:10px;
+  text-align:center;
+}
+.mz-stat-values strong {
+  color:#e8f2ec;
+  font-size:13px;
+  font-variant-numeric:tabular-nums;
+}
+.mz-stat-values span { color:#8fa197; font-size:11px; }
+.mz-stat-bars {
+  display:flex;
+  flex-direction:row;
+  justify-content:space-between;
+  gap:4px;
+  margin-top:10px;
+  height:5px;
+  border-radius:99px;
+  overflow:hidden;
+  background:rgba(255,255,255,.035);
+}
+.mz-stat-bar-home,.mz-stat-bar-away {
+  display:block;
+  height:100%;
+  border-radius:99px;
+  background:#39e58b;
+}
+.mz-stat-bar-away { background:#5d8fd6; }
+.mz-data-unavailable {
+  margin:12px 0 0;
+  padding:14px;
+  border:1px dashed rgba(255,255,255,.1);
+  border-radius:12px;
+  color:#899b91;
+  font-size:12px;
+  line-height:1.8;
+}
+.mz-match-about > div > div {
+  border:1px solid rgba(255,255,255,.045);
+}
+@media(max-width:600px) {
+  .mz-match-page { padding:16px 10px 36px !important; }
+  .mz-match-hero { padding:22px 11px !important; border-radius:19px !important; }
+  .mz-match-event { grid-template-columns:minmax(0,1fr) 45px minmax(0,1fr); gap:7px; padding:9px; }
+  .mz-event-side strong { font-size:10px; }
+  .mz-event-side span { font-size:10px; }
+  .mz-match-panel { padding:15px !important; }
+}
