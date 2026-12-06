@@ -485,6 +485,25 @@ export default function HomeDesign() {
           <div><span>آخر تحديث</span><strong>{lastUpdated ? lastUpdated.toLocaleTimeString("ar-MA", { hour: "2-digit", minute: "2-digit" }) : "--:--"}</strong><small>يتجدد كل دقيقة</small></div>
         </section>
 
+        {liveMatches.length > 0 && (
+          <section className="live-now-section" aria-label="المباريات المباشرة الآن">
+            <div className="live-now-heading">
+              <div><span className="live-now-dot" /><h2>مباشر الآن</h2><small>{liveMatches.length} مباراة</small></div>
+              <a href="/matches/today">كل المباريات المباشرة ←</a>
+            </div>
+            <div className="live-now-track">
+              {liveMatches.map((match) => (
+                <a className="live-now-card" href={`/matches/${match.id}`} key={match.id}>
+                  <div className="live-now-meta"><span>{match.arabicLeague}</span><b>LIVE</b></div>
+                  <div className="live-now-team"><TeamLogo src={match.homeLogo} alt={match.home} size={28} /><strong>{match.home}</strong><b>{match.homeScore ?? "-"}</b></div>
+                  <div className="live-now-team"><TeamLogo src={match.awayLogo} alt={match.away} size={28} /><strong>{match.away}</strong><b>{match.awayScore ?? "-"}</b></div>
+                  <small>متابعة المباراة ←</small>
+                </a>
+              ))}
+            </div>
+          </section>
+        )}
+
         <section className="matchzone-pulse" aria-label="نبض MatchZone">
           <div className="pulse-orbit">
             <span className="pulse-orbit-core">MZ</span>
