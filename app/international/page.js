@@ -8,7 +8,7 @@ function typeLabel(type) {
 
 function statusType(status) {
   const value = String(status || "").toUpperCase();
-  if (["LIVE", "1H", "2H", "HT", "ET", "P"].includes(value)) return "live";
+  if (["LIVE", "1H", "2H", "HT", "ET", "BT", "P", "INT"].includes(value)) return "live";
   if (["FT", "AET", "PEN", "FINISHED"].includes(value)) return "finished";
   return "upcoming";
 }
