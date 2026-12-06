@@ -1,17 +1,16 @@
 import { notFound } from "next/navigation";
 import LiveMatchRefresh from "./LiveMatchRefresh";
+import { getMatchSnapshot } from "../../../lib/match-snapshot";
+import { normalizeMatchDetails } from "../../../lib/match-details";
 
 const BASE_URL = "https://matchzone-live.vercel.app";
 
 async function getMatch(id) {
   try {
-    const response = await fetch(
-      `${BASE_URL}/api/match/${encodeURIComponent(id)}`,
-      { cache: "no-store" }
-    );
-    if (!response.ok) return null;
-    const data = await response.json();
-    return data?.response?.[0] || null;
+    const matches = await getMatchSnapshot();
+    const match = matches.find((item) => String(item?.fixture?.id) === String(id));
+    if (!match) return null;
+    return { ...match, ...normalizeMatchDetails(match) };
   } catch {
     return null;
   }
@@ -102,9 +101,9 @@ function Team({ team, score, side }) {
 }
 
 function StatusPill({ status }) {
-  const live = status === "LIVE";
+  const live = ["LIVE", "1H", "2H", "HT", "ET", "BT", "P", "INT"].includes(status);
   const finished = ["FT", "AET", "PEN", "FINISHED"].includes(status);
-  const label = live ? "● مباشر الآن" : finished ? "انتهت المباراة" : status === "POSTPONED" ? "تأجلت المباراة" : "لم تبدأ";
+  const label = live ? (status === "HT" ? "استراحة بين الشوطين" : "● مباشر الآن") : finished ? "انتهت المباراة" : status === "POSTPONED" ? "تأجلت المباراة" : "لم تبدأ";
 
   return (
     <span
@@ -162,7 +161,7 @@ export default async function MatchPage({ params }) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
-      <main dir="rtl" style={{ minHeight: "100vh", background: "#07100d", color: "#f4f8f6", padding: "24px 14px 50px" }}>
+      <main dir="rtl" className="mz-match-page" style={{ minHeight: "100vh", background: "#07100d", color: "#f4f8f6", padding: "24px 14px 50px" }}>
         <div style={{ maxWidth: 1000, margin: "0 auto" }}>
           <header style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 12, flexWrap: "wrap", marginBottom: 18 }}>
             <a href="/" style={{ color: "#37e28a", textDecoration: "none", fontWeight: 800 }}>← مباريات MatchZone</a>
@@ -177,7 +176,7 @@ export default async function MatchPage({ params }) {
             <span>{home?.name} ضد {away?.name}</span>
           </nav>
 
-          <section
+          <section className="mz-match-hero"
             style={{
               background: "linear-gradient(145deg,#10251c,#0b1713)",
               border: "1px solid #284238",
@@ -194,7 +193,7 @@ export default async function MatchPage({ params }) {
             </div>
 
             <LiveMatchRefresh
-              matchId={match.eventId || id}
+              matchId={id}
               initialStatus={status}
               initialHome={homeScore}
               initialAway={awayScore}
@@ -234,7 +233,7 @@ export default async function MatchPage({ params }) {
             </div>
           </section>
 
-          <section style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(180px,1fr))", gap: 10, marginTop: 18 }}>
+          <section className="mz-match-team-links" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(180px,1fr))", gap: 10, marginTop: 18 }}>
             <a href={`/teams/${encodeURIComponent(home?.identity || home?.id || "")}`} style={{ color: "#f4f8f6", textDecoration: "none", textAlign: "center", background: "#0b1713", border: "1px solid #284238", borderRadius: 16, padding: 14, fontWeight: 800 }}>
               صفحة {home?.name || "الفريق المضيف"}
             </a>
@@ -243,41 +242,70 @@ export default async function MatchPage({ params }) {
             </a>
           </section>
 
-          {events.length > 0 && (
-            <section style={{ marginTop: 22, background: "#0b1713", border: "1px solid #284238", borderRadius: 22, padding: 20 }}>
-              <p style={{ color: "#37e28a", fontWeight: 800, margin: 0 }}>أحداث المباراة</p>
-              <h2 style={{ marginTop: 6 }}>الخط الزمني</h2>
-              <div style={{ display: "grid", gap: 8 }}>
-                {events.map((event, index) => (
-                  <div key={String(event.time || "") + index} style={{ display: "flex", justifyContent: "space-between", gap: 12, padding: 12, borderRadius: 12, background: "#07100d", border: "1px solid #193126" }}>
-                    <span>{event.team === "away" ? "" : (event.player || event.type || "حدث")}</span>
-                    <strong style={{ color: "#37e28a", whiteSpace: "nowrap" }}>{event.time || "—"}</strong>
-                    <span>{event.team === "away" ? (event.player || event.type || "حدث") : ""}</span>
-                  </div>
-                ))}
+          <section className="mz-match-panel mz-match-lineups" style={{ marginTop: 22, background: "#0b1713", border: "1px solid #284238", borderRadius: 22, padding: 20 }}>
+            <p style={{ color: "#37e28a", fontWeight: 800, margin: 0 }}>تشكيلات الفريقين</p>
+            <h2 style={{ marginTop: 6 }}>التشكيلة الأساسية والاحتياط</h2>
+            {Array.isArray(match.lineup) && match.lineup.length > 0 ? (
+              <div className="mz-lineup-content">
+                {match.lineup.map((line, index) => <pre key={index}>{JSON.stringify(line, null, 2)}</pre>)}
               </div>
-            </section>
-          )}
+            ) : (
+              <p className="mz-data-unavailable">لم يوفّر مصدر البيانات تشكيلة هذه المباراة حتى الآن. لن نعرض أسماء لاعبين غير مؤكدة.</p>
+            )}
+          </section>
 
-          {stats.length > 0 && (
-            <section style={{ marginTop: 22, background: "#0b1713", border: "1px solid #284238", borderRadius: 22, padding: 20 }}>
-              <p style={{ color: "#37e28a", fontWeight: 800, margin: 0 }}>إحصائيات المباراة</p>
-              <h2 style={{ marginTop: 6 }}>مقارنة الفريقين</h2>
-              <div style={{ display: "grid", gap: 10 }}>
-                {stats.map((stat, index) => (
-                  <div key={String(stat.name || "stat") + index} style={{ background: "#07100d", borderRadius: 12, padding: 12 }}>
-                    <div style={{ display: "flex", justifyContent: "space-between", gap: 12 }}>
-                      <strong>{stat.home ?? "—"}</strong>
-                      <span style={{ color: "#82968d" }}>{stat.name || "إحصائية"}</span>
-                      <strong>{stat.away ?? "—"}</strong>
-                    </div>
+          <section className="mz-match-panel mz-match-events" style={{ marginTop: 22, background: "#0b1713", border: "1px solid #284238", borderRadius: 22, padding: 20 }}>
+            <p style={{ color: "#37e28a", fontWeight: 800, margin: 0 }}>أحداث المباراة</p>
+            <h2 style={{ marginTop: 6 }}>الخط الزمني</h2>
+            <div style={{ display: "grid", gap: 8 }}>
+              {events.map((event, index) => (
+                <article className={`mz-match-event is-${event.team || "unknown"}`} key={String(event.id || event.time || "") + index}>
+                  <div className="mz-event-side">
+                    {event.team === "away" ? null : <><strong>{event.type || "حدث"}</strong><span>{event.player || event.teamName || "—"}</span>{event.assist ? <small>مساعدة: {event.assist}</small> : null}{event.comment ? <small>{event.comment}</small> : null}</>}
                   </div>
-                ))}
-              </div>
-            </section>
-          )}
+                  <time>{event.time || "—"}</time>
+                  <div className="mz-event-side">
+                    {event.team === "away" ? <><strong>{event.type || "حدث"}</strong><span>{event.player || event.teamName || "—"}</span>{event.assist ? <small>مساعدة: {event.assist}</small> : null}{event.comment ? <small>{event.comment}</small> : null}</> : null}
+                  </div>
+                </article>
+              ))}
+              {!events.length ? <p className="mz-data-unavailable">لا توجد أحداث موثقة متاحة لهذه المباراة في مصدر البيانات الحالي.</p> : null}
+            </div>
+          </section>
 
-          <section style={{ marginTop: 22, background: "#0b1713", border: "1px solid #284238", borderRadius: 22, padding: 20 }}>
+          <section className="mz-match-panel mz-match-statistics" style={{ marginTop: 22, background: "#0b1713", border: "1px solid #284238", borderRadius: 22, padding: 20 }}>
+            <p style={{ color: "#37e28a", fontWeight: 800, margin: 0 }}>إحصائيات المباراة</p>
+            <h2 style={{ marginTop: 6 }}>مقارنة الفريقين</h2>
+            <div style={{ display: "grid", gap: 10 }}>
+              {stats.map((stat, index) => (
+                <div className="mz-stat-row" key={String(stat.name || "stat") + index}>
+                  {(() => {
+                    const homeValue = Number.parseFloat(stat.home);
+                    const awayValue = Number.parseFloat(stat.away);
+                    const total = Math.max(
+                      Number.isFinite(homeValue) ? Math.abs(homeValue) : 0,
+                      Number.isFinite(awayValue) ? Math.abs(awayValue) : 0,
+                      1
+                    );
+                    const homeWidth = Number.isFinite(homeValue) ? Math.max(0, Math.min(100, Math.abs(homeValue) / total * 50)) : 0;
+                    const awayWidth = Number.isFinite(awayValue) ? Math.max(0, Math.min(100, Math.abs(awayValue) / total * 50)) : 0;
+                    return (
+                      <>
+                        <div className="mz-stat-values"><strong>{stat.home ?? "—"}</strong><span>{stat.name || "إحصائية"}</span><strong>{stat.away ?? "—"}</strong></div>
+                        <div className="mz-stat-bars" aria-hidden="true">
+                          <span className="mz-stat-bar-home" style={{ width: `${homeWidth}%` }} />
+                          <span className="mz-stat-bar-away" style={{ width: `${awayWidth}%` }} />
+                        </div>
+                      </>
+                    );
+                  })()}
+                </div>
+              ))}
+              {!stats.length ? <p className="mz-data-unavailable">إحصائيات المباراة غير متاحة من المصدر الحالي.</p> : null}
+            </div>
+          </section>
+
+          <section className="mz-match-panel mz-match-about" style={{ marginTop: 22, background: "#0b1713", border: "1px solid #284238", borderRadius: 22, padding: 20 }}>
             <h2 style={{ marginTop: 0 }}>عن المباراة</h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit,minmax(160px,1fr))", gap: 10 }}>
               <div style={{ background: "#07100d", borderRadius: 12, padding: 12, textAlign: "center" }}>

@@ -1,4 +1,8 @@
+import { getMatchSnapshot } from "../../../lib/match-snapshot";
+
 const BASE_URL = "https://matchzone-live.vercel.app";
+
+export const dynamic = "force-dynamic";
 
 const LIVE_STATUSES = ["LIVE", "1H", "2H", "HT", "ET", "BT", "P", "INT"];
 const FINISHED_STATUSES = ["FT", "AET", "PEN"];
@@ -42,13 +46,18 @@ function statusLabel(match) {
 }
 
 function getLeaguePath(match) {
-  const leagueId = match?.league?.id;
+  const leagueId = String(match?.league?.id || "");
   const featured = {
     4328: "premier-league",
     4335: "la-liga",
     4332: "serie-a",
     4331: "bundesliga",
     4334: "ligue-1",
+    "espn:eng.1": "premier-league",
+    "espn:esp.1": "la-liga",
+    "espn:ita.1": "serie-a",
+    "espn:ger.1": "bundesliga",
+    "espn:fra.1": "ligue-1",
   };
 
   return featured[leagueId]
@@ -60,16 +69,10 @@ function getLeaguePath(match) {
 
 async function getTodayMatches() {
   try {
-    const res = await fetch(`${BASE_URL}/api/football`, {
-      cache: "no-store",
-    });
-
-    if (!res.ok) return [];
-
-    const data = await res.json();
+    const matches = await getMatchSnapshot();
     const today = getTodayKey();
 
-    return (Array.isArray(data?.response) ? data.response : [])
+    return matches
       .filter((match) => {
         const date = match?.fixture?.date;
         if (!date) return false;
@@ -119,7 +122,9 @@ function MatchCard({ match }) {
   const awayLogo = teamLogo(match?.teams?.away);
   const live = isLive(match);
   const finished = isFinished(match);
-  const eventId = match?.eventId || match?.idEvent || match?.fixture?.id;
+  const eventId = match?.fixture?.id || match?.eventId || match?.idEvent;
+  const homeTeamId = match?.teams?.home?.identity || match?.teams?.home?.id || homeName;
+  const awayTeamId = match?.teams?.away?.identity || match?.teams?.away?.id || awayName;
 
   return (
     <article className={`today-match-card ${live ? "is-live" : ""} ${finished ? "is-finished" : ""}`}>
@@ -164,13 +169,13 @@ function MatchCard({ match }) {
       </div>
 
       <div className="today-match-actions">
-        <a href={`/teams/${encodeURIComponent(homeName)}`} className="today-team-link">
+        <a href={`/teams/${encodeURIComponent(String(homeTeamId))}`} className="today-team-link">
           {homeName}
         </a>
         <a href={`/matches/${eventId}`} className="today-details-link">
           تفاصيل المباراة <span>←</span>
         </a>
-        <a href={`/teams/${encodeURIComponent(awayName)}`} className="today-team-link">
+        <a href={`/teams/${encodeURIComponent(String(awayTeamId))}`} className="today-team-link">
           {awayName}
         </a>
       </div>

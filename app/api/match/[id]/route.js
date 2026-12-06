@@ -1,8 +1,9 @@
 import { getMatchSnapshot } from "../../../../lib/match-snapshot";
+import { normalizeMatchDetails } from "../../../../lib/match-details";
 
 function longStatus(short) {
   const value = String(short || "NS").toUpperCase();
-  if (value === "LIVE") return "Match Live";
+  if (["LIVE", "1H", "2H", "HT", "ET", "BT", "P", "INT"].includes(value)) return "Match Live";
   if (value === "NS") return "Not Started";
   if (value === "POSTPONED") return "Postponed";
   if (value === "AET") return "After Extra Time";
@@ -24,6 +25,8 @@ export async function GET(request, { params }) {
     );
   }
 
+  const { events, stats, timeline, lineup } = normalizeMatchDetails(match);
+
   return Response.json({
     response: [
       {
@@ -35,18 +38,22 @@ export async function GET(request, { params }) {
             long: longStatus(match.fixture?.status?.short),
           },
         },
-        events: match.details?.events || [],
-        stats: match.details?.statistics || [],
-        lineup: [],
-        timeline: match.details?.events || [],
+        events,
+        stats,
+        lineup,
+        timeline,
         video: null,
         eventId: match.externalId || match.fixture?.id,
-        details: match.details || {
-          events: [],
-          statistics: [],
-          updatedAt: null,
+        details: {
+          ...(match.details || {}),
+          events,
+          statistics: stats,
         },
       },
     ],
+  }, {
+    headers: {
+      "Cache-Control": "public, s-maxage=30, stale-while-revalidate=60",
+    },
   });
 }

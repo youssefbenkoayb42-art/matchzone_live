@@ -1,4 +1,5 @@
 import "./globals.css";
+import "./matchzone-365.css";
 import SiteNav from "./SiteNav";
 import { Analytics } from "@vercel/analytics/next";
 

@@ -15,7 +15,7 @@ const LEAGUES = {
 };
 
 const FINISHED = ["FT", "AET", "PEN", "FINISHED"];
-const LIVE = ["LIVE", "1H", "2H", "HT", "ET", "P"];
+const LIVE = ["LIVE", "1H", "2H", "HT", "ET", "BT", "P", "INT"];
 
 function status(match) {
   return String(match?.fixture?.status?.short || "NS").toUpperCase();

@@ -173,7 +173,7 @@ export default async function StandingsPage({ params }) {
             <p style={styles.muted}>جدول الترتيب الحالي مع النقاط ونتائج الفرق • يتجدد تلقائيًا مع مزامنة بيانات MatchZone.</p>
             <div className="standings-legend" aria-label="مفتاح حالات الترتيب">
               <span><i className="standings-dot standings-dot-top" /> القمة</span>
-              <span><i className="standings-dot standings-dot-europe" /> المراكز الأولى</span>
+              <span><i className="standings-dot standings-dot-europe" /> المراكز المتقدمة</span>
               <span><i className="standings-dot standings-dot-risk" /> مؤخرة الجدول</span>
             </div>
           </div>
@@ -272,7 +272,7 @@ export default async function StandingsPage({ params }) {
                       rank === 3 ? styles.thirdRank : {};
                     const status =
                       rank === 1 ? "قمة" :
-                      rank <= 4 ? "أوروبي" :
+                      rank <= 4 ? "متقدم" :
                       rank >= table.length - 2 ? "خطر" : "مستقر";
                     const statusClass =
                       rank === 1 ? "standings-status standings-status-top" :

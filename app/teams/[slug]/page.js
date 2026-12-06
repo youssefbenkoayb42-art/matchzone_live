@@ -153,7 +153,7 @@ function MatchRow({ match }) {
       </div>
 
       <span className="mz-team-match-status">
-        {finished ? "انتهت" : status === "LIVE" ? "مباشر" : "قادمة"}
+        {finished ? "انتهت" : ["LIVE", "1H", "2H", "HT", "ET", "BT", "P", "INT"].includes(status) ? "مباشر" : "قادمة"}
       </span>
     </Link>
   );

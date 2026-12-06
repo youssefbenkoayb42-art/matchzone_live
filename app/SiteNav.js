@@ -6,6 +6,9 @@ import { useEffect, useState } from "react";
 const links = [
   ["/", "الرئيسية", "⌂"],
   ["/matches/today", "المباريات", "◉"],
+  ["/results", "النتائج", "▤"],
+  ["/teams", "الفرق", "♧"],
+  ["/search", "بحث", "⌕"],
   ["/leagues", "البطولات", "◇"],
   ["/international", "العالمية", "◎"],
   ["/stats", "الإحصائيات", "▦"],
