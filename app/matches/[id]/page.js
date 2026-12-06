@@ -1,17 +1,16 @@
 import { notFound } from "next/navigation";
 import LiveMatchRefresh from "./LiveMatchRefresh";
+import { getMatchSnapshot } from "../../../lib/match-snapshot";
+import { normalizeMatchDetails } from "../../../lib/match-details";
 
 const BASE_URL = "https://matchzone-live.vercel.app";
 
 async function getMatch(id) {
   try {
-    const response = await fetch(
-      `${BASE_URL}/api/match/${encodeURIComponent(id)}`,
-      { cache: "no-store" }
-    );
-    if (!response.ok) return null;
-    const data = await response.json();
-    return data?.response?.[0] || null;
+    const matches = await getMatchSnapshot();
+    const match = matches.find((item) => String(item?.fixture?.id) === String(id));
+    if (!match) return null;
+    return { ...match, ...normalizeMatchDetails(match) };
   } catch {
     return null;
   }
