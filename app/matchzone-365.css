@@ -263,3 +263,150 @@
   .mz-event-side span { font-size:10px; }
   .mz-match-panel { padding:15px !important; }
 }
+
+/* Universal search and expanded site navigation */
+.site-nav-links { overflow-x:auto; scrollbar-width:none; }
+.site-nav-links::-webkit-scrollbar { display:none; }
+.site-nav-links a { white-space:nowrap; }
+.mz-search-page {
+  min-height:100vh;
+  padding:28px 16px 70px;
+  color:#edf7f1;
+  background:radial-gradient(ellipse at 50% 0,rgba(57,229,139,.09),transparent 38%),#070d0a;
+}
+.mz-search-shell { max-width:1120px; margin:0 auto; }
+.mz-search-hero {
+  padding:30px;
+  border:1px solid rgba(57,229,139,.15);
+  border-radius:22px;
+  background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.012));
+}
+.mz-search-hero h1 { margin:10px 0; font-size:clamp(28px,5vw,44px); font-weight:950; letter-spacing:-1px; }
+.mz-search-hero p,.mz-search-hero small { color:#8fa197; line-height:1.8; }
+.mz-search-input-wrap {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin:22px 0 12px;
+  padding:0 16px;
+  min-height:60px;
+  border:1px solid rgba(57,229,139,.28);
+  border-radius:14px;
+  background:rgba(3,10,6,.65);
+  box-shadow:0 12px 34px rgba(0,0,0,.18);
+}
+.mz-search-input-wrap > span { color:#63e99a; font-size:25px; }
+.mz-search-input-wrap input {
+  flex:1;
+  min-width:0;
+  border:0;
+  outline:0;
+  background:transparent;
+  color:#f2fff6;
+  font:inherit;
+  font-size:14px;
+}
+.mz-search-input-wrap input::placeholder { color:#687a70; }
+.mz-search-input-wrap button {
+  border:1px solid rgba(255,255,255,.09);
+  border-radius:8px;
+  padding:7px 10px;
+  background:rgba(255,255,255,.04);
+  color:#9eafa5;
+  cursor:pointer;
+}
+.mz-search-empty {
+  display:grid;
+  gap:8px;
+  place-items:center;
+  margin-top:18px;
+  padding:38px 20px;
+  border:1px dashed rgba(255,255,255,.1);
+  border-radius:18px;
+  color:#8fa197;
+  text-align:center;
+}
+.mz-search-empty strong { color:#e8f5ed; }
+.mz-search-section { margin-top:28px; }
+.mz-search-section-head {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  margin-bottom:12px;
+}
+.mz-search-section-head h2 { margin:0; font-size:20px; font-weight:900; }
+.mz-search-section-head span {
+  min-width:30px;
+  padding:5px 9px;
+  border-radius:8px;
+  background:rgba(57,229,139,.08);
+  color:#71eaa1;
+  text-align:center;
+  font-size:11px;
+  font-weight:900;
+}
+.mz-search-team-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(155px,1fr));
+  gap:9px;
+}
+.mz-search-team {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  min-width:0;
+  padding:12px;
+  border:1px solid rgba(255,255,255,.065);
+  border-radius:13px;
+  background:rgba(255,255,255,.025);
+  color:#eaf4ee;
+  text-decoration:none;
+}
+.mz-search-team img,.mz-search-team > span {
+  width:34px;
+  height:34px;
+  flex:0 0 34px;
+  object-fit:contain;
+}
+.mz-search-team > span {
+  display:grid;
+  place-items:center;
+  border-radius:9px;
+  background:rgba(57,229,139,.08);
+  color:#65e99b;
+  font-size:10px;
+  font-weight:900;
+}
+.mz-search-team strong { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:12px; }
+.mz-search-match-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+.mz-search-match {
+  display:block;
+  padding:15px;
+  border:1px solid rgba(255,255,255,.065);
+  border-radius:14px;
+  background:linear-gradient(145deg,rgba(255,255,255,.04),rgba(255,255,255,.012));
+  color:#eaf4ee;
+  text-decoration:none;
+}
+.mz-search-match-meta { display:flex; justify-content:space-between; gap:10px; color:#899b91; font-size:10px; }
+.mz-search-match-meta b { color:#9aa99f; }
+.mz-search-match-meta b.live { color:#ff7880; }
+.mz-search-match-meta b.finished { color:#71eaa1; }
+.mz-search-match-teams {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);
+  align-items:center;
+  gap:10px;
+  margin:17px 0 12px;
+  text-align:center;
+}
+.mz-search-match-teams span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:12px; font-weight:800; }
+.mz-search-match-teams strong { font-size:17px; direction:ltr; }
+.mz-search-match > small { color:#75877d; font-size:10px; }
+.mz-search-muted { color:#7f9187; font-size:12px; }
+@media(max-width:650px) {
+  .mz-search-page { padding:15px 10px 55px; }
+  .mz-search-hero { padding:20px 15px; border-radius:18px; }
+  .mz-search-match-list { grid-template-columns:1fr; }
+  .mz-search-team-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
