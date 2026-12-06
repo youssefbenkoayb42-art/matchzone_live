@@ -1,4 +1,5 @@
 import { getMatchSnapshot } from "../../../../lib/match-snapshot";
+import { normalizeMatchDetails } from "../../../../lib/match-details";
 
 function longStatus(short) {
   const value = String(short || "NS").toUpperCase();
@@ -8,44 +9,6 @@ function longStatus(short) {
   if (value === "AET") return "After Extra Time";
   if (value === "PEN") return "After Penalties";
   return "Match Finished";
-}
-
-function normalizeEvent(event, match) {
-  const minute = event?.intTime ?? event?.time ?? null;
-  const rawTeam = String(event?.strTeam || "");
-  const homeName = String(match?.teams?.home?.name || "");
-  const awayName = String(match?.teams?.away?.name || "");
-  const side = String(event?.strHome || "").toLowerCase() === "yes"
-    ? "home"
-    : String(event?.strHome || "").toLowerCase() === "no"
-      ? "away"
-      : rawTeam === homeName
-        ? "home"
-        : rawTeam === awayName
-          ? "away"
-          : "unknown";
-  const detail = event?.strTimelineDetail || event?.strTimeline || event?.type || "حدث";
-  return {
-    id: event?.idTimeline || event?.idEvent || null,
-    time: minute === null || minute === "" ? "—" : `${minute}'`,
-    minute: Number.parseInt(minute, 10) || 0,
-    team: side,
-    teamName: rawTeam || (side === "home" ? homeName : side === "away" ? awayName : ""),
-    type: detail,
-    category: String(event?.strTimeline || event?.type || "").toLowerCase(),
-    player: event?.strPlayer || event?.player || "",
-    assist: event?.strAssist || event?.assist || "",
-    comment: event?.strComment && event.strComment !== "NULL" ? event.strComment : "",
-    playerImage: event?.strCutout || null,
-  };
-}
-
-function normalizeStatistic(stat) {
-  return {
-    name: stat?.strStat || stat?.name || "إحصائية",
-    home: stat?.intHome ?? stat?.home ?? null,
-    away: stat?.intAway ?? stat?.away ?? null,
-  };
 }
 
 export async function GET(request, { params }) {
@@ -62,13 +25,7 @@ export async function GET(request, { params }) {
     );
   }
 
-  const rawEvents = Array.isArray(match.details?.events) ? match.details.events : [];
-  const rawStats = Array.isArray(match.details?.statistics) ? match.details.statistics : [];
-  const events = rawEvents
-    .map((event) => normalizeEvent(event, match))
-    .sort((a, b) => a.minute - b.minute);
-
-  const stats = rawStats.map(normalizeStatistic);
+  const { events, stats, timeline, lineup } = normalizeMatchDetails(match);
 
   return Response.json({
     response: [
@@ -83,8 +40,8 @@ export async function GET(request, { params }) {
         },
         events,
         stats,
-        lineup: [],
-        timeline: events,
+        lineup,
+        timeline,
         video: null,
         eventId: match.externalId || match.fixture?.id,
         details: {
