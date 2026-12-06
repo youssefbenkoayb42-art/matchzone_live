@@ -672,3 +672,129 @@ button:disabled { opacity:.55; }
 @media(prefers-reduced-motion:reduce) {
   *,*::before,*::after { scroll-behavior:auto !important; transition-duration:.01ms !important; animation-duration:.01ms !important; }
 }
+
+
+/* Accurate homepage selectors: align the real MatchZone components with the new score-center theme. */
+.mz-home {
+  background:
+    radial-gradient(ellipse at 50% -18%,rgba(66,104,166,.15),transparent 43%),
+    #0b1220 !important;
+  color:#f3f6fc !important;
+}
+.mz-header {
+  background:rgba(11,18,32,.97) !important;
+  border-bottom:1px solid var(--mz-border) !important;
+}
+.mz-nav a:hover,.mz-nav a.active {
+  color:#fff !important;
+  background:rgba(255,113,57,.12) !important;
+}
+.mz-nav a.active { box-shadow:inset 0 -2px var(--mz-accent); }
+.mz-container { max-width:1440px !important; }
+.mz-hero { padding-top:34px !important; padding-bottom:24px !important; }
+.eyebrow,.section-kicker { color:#ff956d !important; }
+.hero-copy h1 span { color:var(--mz-accent) !important; }
+.primary-btn { background:var(--mz-accent) !important; color:#fff !important; box-shadow:0 10px 26px rgba(255,113,57,.2) !important; }
+.ghost-btn { background:var(--mz-surface) !important; border-color:var(--mz-border) !important; color:#d0d9e8 !important; }
+.hero-match {
+  border:1px solid var(--mz-border) !important;
+  background:radial-gradient(circle at 50% 0,rgba(255,113,57,.12),transparent 58%),linear-gradient(145deg,#192840,#111c2d) !important;
+  box-shadow:0 22px 55px rgba(0,0,0,.25) !important;
+}
+.hero-match-top span,.hero-details { color:#ff9b73 !important; }
+.hero-details { border-color:rgba(255,113,57,.22) !important; background:rgba(255,113,57,.08) !important; }
+.quick-stats > div,.matchzone-pulse,.upcoming-calendar-section {
+  border:1px solid var(--mz-border) !important;
+  border-radius:15px !important;
+  background:var(--mz-surface) !important;
+  box-shadow:none !important;
+}
+.quick-stats span,.quick-stats small { color:var(--mz-muted) !important; }
+.quick-stats strong { color:#f3f6fc !important; }
+.quick-stats strong.green { color:var(--mz-green) !important; }
+.section-heading h2 { color:#f3f6fc !important; }
+.section-heading p { color:var(--mz-muted) !important; }
+.section-heading > a,.featured-results-link { color:#ff956d !important; }
+.featured-result-card,.upcoming-calendar-card,.international-home-card,
+.match-card,.news-card,.league-card,.state-box,.match-skeleton {
+  border:1px solid var(--mz-border) !important;
+  border-radius:14px !important;
+  background:var(--mz-surface) !important;
+  box-shadow:none !important;
+}
+.featured-result-card:hover,.upcoming-calendar-card:hover,
+.international-home-card:hover,.match-card:hover,.league-card:hover {
+  border-color:rgba(255,113,57,.38) !important;
+  background:var(--mz-surface-2) !important;
+}
+.match-card.live-card { border-color:rgba(255,83,100,.42) !important; }
+.match-meta span { color:#ffad88 !important; }
+.match-meta b { color:var(--mz-muted) !important; }
+.match-meta b.live-label,.score-live { color:var(--mz-live) !important; }
+.match-team strong { color:#e8edf6 !important; }
+.match-center strong { color:#fff !important; font-variant-numeric:tabular-nums; }
+.match-center span { color:var(--mz-muted) !important; }
+.match-details {
+  color:#ffad88 !important;
+  background:rgba(255,113,57,.08) !important;
+  border-color:rgba(255,113,57,.18) !important;
+}
+.featured-result-meta span,.featured-result-meta b { color:var(--mz-muted) !important; }
+.featured-result-score { color:#fff !important; }
+.featured-result-detail,.featured-results-link { color:#ff956d !important; }
+.league-card strong { color:#e8edf6 !important; }
+.league-card:hover { background:var(--mz-surface-2) !important; }
+.league-arrow { color:#ff956d !important; }
+.search-box { background:#0c1728 !important; border-color:var(--mz-border) !important; }
+.search-box > span { color:var(--mz-accent) !important; }
+.search-box input { color:#fff !important; }
+.filter-pill { background:var(--mz-surface) !important; border-color:var(--mz-border) !important; color:#aab7cc !important; }
+.filter-pill.selected { background:rgba(255,113,57,.13) !important; border-color:rgba(255,113,57,.35) !important; color:#fff !important; }
+.state-box { color:var(--mz-muted) !important; }
+.state-box.error { color:#ff8c96 !important; border-color:rgba(255,83,100,.3) !important; background:rgba(255,83,100,.07) !important; }
+.empty-state strong { color:#e8edf6 !important; }
+.news-cover { background:linear-gradient(135deg,#1a2a42,#101a2b) !important; }
+.news-source { color:#ffad88 !important; }
+.news-source time,.news-body p { color:var(--mz-muted) !important; }
+.news-body h3 { color:#f3f6fc !important; }
+.news-body a { color:#ffad88 !important; background:rgba(255,113,57,.09) !important; }
+.mz-footer { border-top:1px solid var(--mz-border) !important; }
+.mz-footer,.mobile-nav { background:#0b1220 !important; color:#aab7cc !important; }
+.footer-brand,.footer-links a { color:#e8edf6 !important; }
+.copyright { color:var(--mz-muted) !important; }
+.mobile-nav { border-top:1px solid var(--mz-border) !important; }
+.mobile-nav a.active,.mobile-nav-glyph { color:var(--mz-accent) !important; }
+
+/* The match detail page contains inline colors; enforce the shared palette at its surface boundaries. */
+.mz-match-page {
+  background:radial-gradient(ellipse at 50% 0,rgba(63,104,168,.14),transparent 40%),#0b1220 !important;
+  color:#f3f6fc !important;
+}
+.mz-match-page > div > header,
+.mz-match-page nav[aria-label="مسار التنقل"] {
+  border-color:var(--mz-border) !important;
+  background:rgba(18,28,45,.72) !important;
+}
+.mz-match-hero {
+  border-color:var(--mz-border) !important;
+  background:linear-gradient(145deg,#1b2a42,#111c2d) !important;
+}
+.mz-match-panel,.mz-match-event,.mz-stat-row {
+  border-color:var(--mz-border) !important;
+  background:#121c2d !important;
+}
+.mz-match-panel h2,.mz-event-side strong,.mz-stat-values strong { color:#f3f6fc !important; }
+.mz-match-event time { color:#ffad88 !important; background:rgba(255,113,57,.12) !important; }
+.mz-stat-bar-home { background:var(--mz-accent) !important; }
+.mz-data-unavailable { color:var(--mz-muted) !important; border-color:var(--mz-border) !important; background:#101a2b !important; }
+
+@media(max-width:760px) {
+  .mz-hero { grid-template-columns:1fr !important; gap:16px !important; }
+  .match-grid,.news-grid { grid-template-columns:1fr !important; }
+  .league-strip { grid-template-columns:repeat(2,minmax(0,1fr)) !important; }
+  .quick-stats { grid-template-columns:repeat(2,minmax(0,1fr)) !important; }
+  .mz-container { padding-inline:12px !important; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .match-card,.league-card,.featured-result-card,.upcoming-calendar-card { transition:none !important; }
+}
