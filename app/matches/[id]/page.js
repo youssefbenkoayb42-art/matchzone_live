@@ -194,7 +194,7 @@ export default async function MatchPage({ params }) {
             </div>
 
             <LiveMatchRefresh
-              matchId={match.eventId || id}
+              matchId={id}
               initialStatus={status}
               initialHome={homeScore}
               initialAway={awayScore}
