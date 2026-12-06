@@ -410,3 +410,21 @@
   .mz-search-match-list { grid-template-columns:1fr; }
   .mz-search-team-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
 }
+
+@media (max-width:900px) {
+  .mz-nav {
+    flex:1 1 auto;
+    min-width:0;
+    max-width:52vw;
+    overflow-x:auto;
+    flex-wrap:nowrap;
+    scrollbar-width:none;
+  }
+  .mz-nav::-webkit-scrollbar { display:none; }
+}
+@media (max-width:600px) {
+  .mz-header-inner { flex-wrap:nowrap; }
+  .mz-brand small { display:none; }
+  .mz-nav { max-width:48vw; }
+  .mz-nav a { flex:0 0 auto; }
+}
