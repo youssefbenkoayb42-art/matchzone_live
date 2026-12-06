@@ -127,7 +127,7 @@ function CompetitionBadge({ src, name }) {
 
 function getStatusType(status) {
   const value = String(status || "").toUpperCase();
-  if (["LIVE", "1H", "2H", "HT", "ET", "P"].includes(value)) return "live";
+  if (["LIVE", "1H", "2H", "HT", "ET", "BT", "P", "INT"].includes(value)) return "live";
   if (["FT", "AET", "PEN", "FINISHED"].includes(value)) return "finished";
   return "upcoming";
 }
@@ -393,9 +393,14 @@ export default function HomeDesign() {
             </span>
           </a>
 
-          <nav className="mz-nav">
-            <a className="active" href="#matches-section">المباريات</a>
+          <nav className="mz-nav" aria-label="التنقل الرئيسي">
+            <a className="active" href="/matches/today">المباريات</a>
+            <a href="/results">النتائج</a>
             <a href="/leagues">البطولات</a>
+            <a href="/teams">الفرق</a>
+            <a href="/international">العالمية</a>
+            <a href="/search">بحث</a>
+            <a href="/favorites">المفضلة</a>
             <a href="#news-section">الأخبار</a>
           </nav>
 
