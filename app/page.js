@@ -165,6 +165,7 @@ function normalizeMatch(item) {
     homeScore: item?.goals?.home !== undefined ? item.goals.home : null,
     awayScore: item?.goals?.away !== undefined ? item.goals.away : null,
     league: item?.league?.name || "Football",
+    country: item?.league?.country || item?.country || "",
     leagueLogo: getCompetitionLogo(item?.league?.logo, item?.league),
     competitionType: item?.competitionType || "domestic",
     arabicLeague: getArabicLeague(item?.league?.name),
@@ -174,6 +175,7 @@ function normalizeMatch(item) {
 export default function HomeDesign() {
   const [search, setSearch] = useState("");
   const [selectedLeague, setSelectedLeague] = useState("الكل");
+  const [selectedCountry, setSelectedCountry] = useState("كل البلدان");
   const [selectedStatus, setSelectedStatus] = useState("all");
   const [selectedCompetition, setSelectedCompetition] = useState("all");
   const [matches, setMatches] = useState([]);
@@ -256,6 +258,10 @@ export default function HomeDesign() {
     () => ["الكل", ...new Set(matches.map((match) => match.arabicLeague).filter(Boolean))],
     [matches]
   );
+  const countries = useMemo(
+    () => ["كل البلدان", ...new Set(matches.map((match) => match.country).filter(Boolean).sort((a, b) => a.localeCompare(b, "ar")))],
+    [matches]
+  );
 
   const filteredMatches = useMemo(() => {
     const query = search.trim().toLowerCase();
@@ -266,13 +272,14 @@ export default function HomeDesign() {
         match.away.toLowerCase().includes(query) ||
         match.arabicLeague.toLowerCase().includes(query);
       const matchesLeague = selectedLeague === "الكل" || match.arabicLeague === selectedLeague;
+      const matchesCountry = selectedCountry === "كل البلدان" || match.country === selectedCountry;
       const matchesStatus = selectedStatus === "all" || getStatusType(match.status) === selectedStatus;
       const matchesCompetition = selectedCompetition === "all" || match.competitionType === selectedCompetition;
       const matchesFavorites =
         !favoritesOnly || favoriteTeams.includes(match.home) || favoriteTeams.includes(match.away);
-      return matchesSearch && matchesLeague && matchesStatus && matchesCompetition && matchesFavorites;
+      return matchesSearch && matchesLeague && matchesCountry && matchesStatus && matchesCompetition && matchesFavorites;
     });
-  }, [matches, search, selectedLeague, selectedStatus, selectedCompetition, favoritesOnly, favoriteTeams]);
+  }, [matches, search, selectedLeague, selectedCountry, selectedStatus, selectedCompetition, favoritesOnly, favoriteTeams]);
 
   const groupedFilteredMatches = useMemo(() => {
     const groups = new Map();
@@ -759,6 +766,14 @@ export default function HomeDesign() {
               <button key={value} className={selectedStatus === value ? "filter-pill selected" : "filter-pill"} onClick={() => setSelectedStatus(value)}>{label}</button>
             ))}
           </div>
+
+          {countries.length > 1 && (
+            <div className="filter-row country-filter" aria-label="تصفية حسب البلد">
+              {countries.map((country) => (
+                <button key={country} className={selectedCountry === country ? "filter-pill selected" : "filter-pill"} onClick={() => setSelectedCountry(country)}>{country}</button>
+              ))}
+            </div>
+          )}
 
           <div className="filter-row competition-filter" aria-label="نوع المباريات">
             {[["all", "كل المسابقات"], ["international-team", "المنتخبات"], ["international-club", "الأندية الدولية"], ["domestic", "الدوريات المحلية"]].map(([value, label]) => (
