@@ -289,8 +289,8 @@ export default async function MatchPage({ params }) {
                         Number.isFinite(awayValue) ? Math.abs(awayValue) : 0,
                         1
                       );
-                      const homeWidth = Number.isFinite(homeValue) ? Math.max(0, Math.min(100, Math.abs(homeValue) / total * 100)) : 0;
-                      const awayWidth = Number.isFinite(awayValue) ? Math.max(0, Math.min(100, Math.abs(awayValue) / total * 100)) : 0;
+                      const homeWidth = Number.isFinite(homeValue) ? Math.max(0, Math.min(100, Math.abs(homeValue) / total * 50)) : 0;
+                      const awayWidth = Number.isFinite(awayValue) ? Math.max(0, Math.min(100, Math.abs(awayValue) / total * 50)) : 0;
                       return (
                         <>
                           <div className="mz-stat-values"><strong>{stat.home ?? "—"}</strong><span>{stat.name || "إحصائية"}</span><strong>{stat.away ?? "—"}</strong></div>
