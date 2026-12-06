@@ -262,7 +262,7 @@ export default async function MatchPage({ params }) {
                 {events.map((event, index) => (
                   <article className={`mz-match-event is-${event.team || "unknown"}`} key={String(event.id || event.time || "") + index}>
                     <div className="mz-event-side">
-                      {event.team === "away" ? null : <><strong>{event.type || "حدث"}</strong><span>{event.player || event.teamName || "—"}</span>{event.assist ? <small>مساعدة: {event.assist}</small> : null}</>}
+                      {event.team === "away" ? null : <><strong>{event.type || "حدث"}</strong><span>{event.player || event.teamName || "—"}</span>{event.assist ? <small>مساعدة: {event.assist}</small> : null}{event.comment ? <small>{event.comment}</small> : null}</>}
                     </div>
                     <time>{event.time || "—"}</time>
                     <div className="mz-event-side">
