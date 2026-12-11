@@ -1,10 +1,10 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-11T05:52:39.559Z",
+  "updatedAt": "2026-12-11T23:28:27.166Z",
   "source": "football-data.org + ESPN + OpenFootball + TheSportsDB enrichment",
   "coverageWindow": {
-    "from": "2026-12-09T05:51:50.973Z",
-    "to": "2026-12-11T05:51:50.973Z"
+    "from": "2026-12-09T23:27:57.124Z",
+    "to": "2026-12-11T23:27:57.124Z"
   },
   "sourcePolicy": {
     "primary": "football-data.org",
@@ -35,7 +35,7 @@
         "endDate": "2027-06-01T03:59Z",
         "displayName": "2026-27 English Premier League"
       },
-      "updatedAt": "2026-12-11T05:52:30.560Z",
+      "updatedAt": "2026-12-11T23:28:18.777Z",
       "groups": [
         {
           "name": "2026-27 English Premier League",
@@ -1904,7 +1904,7 @@
         "endDate": "2027-07-01T03:59Z",
         "displayName": "2026-27 Italian Serie A"
       },
-      "updatedAt": "2026-12-11T05:52:31.164Z",
+      "updatedAt": "2026-12-11T23:28:18.875Z",
       "groups": [
         {
           "name": "2026-2027 Italian Serie A",
@@ -2001,11 +2001,11 @@
                 "name": "Frosinone",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png"
               },
-              "played": 14,
-              "wins": 7,
+              "played": 15,
+              "wins": 8,
               "draws": 3,
               "losses": 4,
-              "points": 24,
+              "points": 27,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -2222,10 +2222,10 @@
                 "name": "Udinese",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/118.png"
               },
-              "played": 14,
+              "played": 15,
               "wins": 2,
               "draws": 3,
-              "losses": 9,
+              "losses": 10,
               "points": 9,
               "goalsFor": null,
               "goalsAgainst": null,
@@ -5977,7 +5977,7 @@
         "endDate": "2027-06-01T03:59Z",
         "displayName": "2027 MLS"
       },
-      "updatedAt": "2026-11-30T23:23:58.597Z",
+      "updatedAt": "2026-12-11T23:28:18.938Z",
       "groups": [
         {
           "name": "Eastern Conference",
@@ -6512,7 +6512,7 @@
         "endDate": "2026-06-01T03:59Z",
         "displayName": "2025-26 Scottish League Two"
       },
-      "updatedAt": "2026-11-30T23:23:58.799Z",
+      "updatedAt": "2026-12-11T23:28:19.079Z",
       "groups": [
         {
           "name": "2025-26 Scottish League Two",
@@ -6702,7 +6702,7 @@
         "endDate": "2027-06-01T03:59Z",
         "displayName": "2026-27 Spanish LALIGA"
       },
-      "updatedAt": "2026-12-11T05:52:30.610Z",
+      "updatedAt": "2026-12-11T23:28:18.800Z",
       "groups": [
         {
           "name": "2026-27 LALIGA",
@@ -6782,11 +6782,11 @@
                 "name": "Sevilla",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png"
               },
-              "played": 15,
+              "played": 16,
               "wins": 7,
-              "draws": 4,
+              "draws": 5,
               "losses": 4,
-              "points": 25,
+              "points": 26,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -7020,11 +7020,11 @@
                 "name": "Elche",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png"
               },
-              "played": 15,
+              "played": 16,
               "wins": 2,
-              "draws": 5,
+              "draws": 6,
               "losses": 8,
-              "points": 11,
+              "points": 12,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -9602,7 +9602,7 @@
         "endDate": "2027-06-01T03:59Z",
         "displayName": "2026-27 French Ligue 1"
       },
-      "updatedAt": "2026-12-11T05:52:31.222Z",
+      "updatedAt": "2026-12-11T23:28:18.905Z",
       "groups": [
         {
           "name": "French Ligue 1 2026-27",
@@ -9780,15 +9780,15 @@
             {
               "rank": 11,
               "team": {
-                "id": "175",
-                "name": "Lens",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png"
+                "id": "179",
+                "name": "Toulouse",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png"
               },
-              "played": 13,
-              "wins": 5,
-              "draws": 2,
-              "losses": 6,
-              "points": 17,
+              "played": 14,
+              "wins": 4,
+              "draws": 6,
+              "losses": 4,
+              "points": 18,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -9797,14 +9797,14 @@
             {
               "rank": 12,
               "team": {
-                "id": "179",
-                "name": "Toulouse",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png"
+                "id": "175",
+                "name": "Lens",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png"
               },
               "played": 13,
-              "wins": 4,
-              "draws": 5,
-              "losses": 4,
+              "wins": 5,
+              "draws": 2,
+              "losses": 6,
               "points": 17,
               "goalsFor": null,
               "goalsAgainst": null,
@@ -9852,11 +9852,11 @@
                 "name": "AJ Auxerre",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png"
               },
-              "played": 13,
+              "played": 14,
               "wins": 3,
-              "draws": 3,
+              "draws": 4,
               "losses": 7,
-              "points": 12,
+              "points": 13,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -11178,7 +11178,7 @@
         "endDate": "2027-07-01T03:59Z",
         "displayName": "2026-27 German Bundesliga"
       },
-      "updatedAt": "2026-12-11T05:52:30.658Z",
+      "updatedAt": "2026-12-11T23:28:18.844Z",
       "groups": [
         {
           "name": "2026-27 German Bundesliga",
@@ -11360,10 +11360,10 @@
                 "name": "Hamburg SV",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png"
               },
-              "played": 12,
+              "played": 13,
               "wins": 5,
               "draws": 1,
-              "losses": 6,
+              "losses": 7,
               "points": 16,
               "goalsFor": null,
               "goalsAgainst": null,
@@ -11445,11 +11445,11 @@
                 "name": "Schalke 04",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png"
               },
-              "played": 12,
-              "wins": 1,
+              "played": 13,
+              "wins": 2,
               "draws": 4,
               "losses": 7,
-              "points": 7,
+              "points": 10,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -15408,22 +15408,22 @@
   },
   "counts": {
     "footballData": 14,
-    "espn": 260,
-    "espnFreshRun": 214,
-    "espnRetained": 46,
-    "espnFutureRotationGroup": 2,
+    "espn": 192,
+    "espnFreshRun": 122,
+    "espnRetained": 70,
+    "espnFutureRotationGroup": 11,
     "openfootball": 1,
     "openfootballWorld": 5,
     "openfoot": 0,
     "openfootLogosEnriched": 0,
     "openfootLogoSearches": 0,
-    "total": 226,
+    "total": 135,
     "theSportsDbEnriched": 2,
     "standingsRefreshed": 7,
-    "standingsRotationGroup": 2,
+    "standingsRotationGroup": 11,
     "standingsLeagues": 41
   },
-  "matchCount": 226,
+  "matchCount": 135,
   "leagues": [
     {
       "id": "openfootball-world:north-america-major-league-soccer-2005-mls",
@@ -17351,17 +17351,6 @@
       "currentCoverage": true
     },
     {
-      "id": "espn:arg.1",
-      "name": "الدوري الأرجنتيني",
-      "region": null,
-      "season": null,
-      "source": "espn",
-      "file": null,
-      "logo": null,
-      "matchCount": 1,
-      "currentCoverage": true
-    },
-    {
       "id": "espn:ger.2",
       "name": "الدوري الألماني الدرجة الثانية",
       "region": null,
@@ -17370,6 +17359,17 @@
       "file": null,
       "logo": null,
       "matchCount": 2,
+      "currentCoverage": true
+    },
+    {
+      "id": "espn:usa.1",
+      "name": "الدوري الأمريكي MLS",
+      "region": null,
+      "season": null,
+      "source": "espn",
+      "file": null,
+      "logo": null,
+      "matchCount": 3,
       "currentCoverage": true
     },
     {
@@ -17391,7 +17391,7 @@
       "source": "espn",
       "file": null,
       "logo": null,
-      "matchCount": 32,
+      "matchCount": 3,
       "currentCoverage": true
     },
     {
@@ -17414,17 +17414,6 @@
       "file": null,
       "logo": null,
       "matchCount": 1,
-      "currentCoverage": true
-    },
-    {
-      "id": "espn:eng.4",
-      "name": "الدوري الإنجليزي الدرجة الثانية",
-      "region": null,
-      "season": null,
-      "source": "espn",
-      "file": null,
-      "logo": null,
-      "matchCount": 61,
       "currentCoverage": true
     },
     {
@@ -17611,13 +17600,13 @@
       "source": "espn",
       "file": null,
       "logo": null,
-      "matchCount": 4,
+      "matchCount": 1,
       "currentCoverage": true
     }
   ],
-  "leagueCount": 199,
-  "currentLeagueCount": 29,
-  "catalogLeagueCount": 199,
+  "leagueCount": 198,
+  "currentLeagueCount": 28,
+  "catalogLeagueCount": 198,
   "matches": [
     {
       "fixture": {
@@ -17834,7 +17823,7 @@
           }
         ],
         "statistics": [],
-        "updatedAt": "2026-12-11T05:52:32.142Z",
+        "updatedAt": "2026-12-11T23:28:19.567Z",
         "source": "primary provider + TheSportsDB enrichment",
         "theSportsDbEventId": "2505890"
       }
@@ -18156,7 +18145,7 @@
             "intAway": "15"
           }
         ],
-        "updatedAt": "2026-12-11T05:52:37.348Z",
+        "updatedAt": "2026-12-11T23:28:24.948Z",
         "source": "primary provider + TheSportsDB enrichment",
         "theSportsDbEventId": "2482276"
       }
@@ -20627,61 +20616,6 @@
     },
     {
       "fixture": {
-        "id": "fd-575422",
-        "providerMatchId": 575422,
-        "date": "2026-12-09T17:45:00Z",
-        "status": {
-          "short": "FT"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 90,
-          "footballDataId": 90,
-          "provider": "football-data.org",
-          "identity": "football-data.org:90",
-          "name": "Real Betis Balompié",
-          "logo": "https://crests.football-data.org/90.png",
-          "logoPath": "https://crests.football-data.org/90.png",
-          "logoSource": "Football-Data.org team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": 7397,
-          "footballDataId": 7397,
-          "provider": "football-data.org",
-          "identity": "football-data.org:7397",
-          "name": "Como 1907",
-          "logo": "https://crests.football-data.org/7397.png",
-          "logoPath": "https://crests.football-data.org/7397.png",
-          "logoSource": "Football-Data.org team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": 2001,
-        "name": "UEFA Champions League",
-        "logo": "https://crests.football-data.org/CL.png"
-      },
-      "competitionType": "domestic",
-      "source": "football-data.org",
-      "externalId": 575422,
-      "externalIds": {
-        "football-data.org": 575422
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "football-data.org"
-      }
-    },
-    {
-      "fixture": {
         "id": "fd-575423",
         "providerMatchId": 575423,
         "date": "2026-12-09T17:45:00Z",
@@ -20727,6 +20661,61 @@
       "externalId": 575423,
       "externalIds": {
         "football-data.org": 575423
+      },
+      "details": {
+        "events": [],
+        "statistics": [],
+        "updatedAt": null,
+        "source": "football-data.org"
+      }
+    },
+    {
+      "fixture": {
+        "id": "fd-575422",
+        "providerMatchId": 575422,
+        "date": "2026-12-09T17:45:00Z",
+        "status": {
+          "short": "FT"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 90,
+          "footballDataId": 90,
+          "provider": "football-data.org",
+          "identity": "football-data.org:90",
+          "name": "Real Betis Balompié",
+          "logo": "https://crests.football-data.org/90.png",
+          "logoPath": "https://crests.football-data.org/90.png",
+          "logoSource": "Football-Data.org team ID",
+          "logoQuality": "verified-id"
+        },
+        "away": {
+          "id": 7397,
+          "footballDataId": 7397,
+          "provider": "football-data.org",
+          "identity": "football-data.org:7397",
+          "name": "Como 1907",
+          "logo": "https://crests.football-data.org/7397.png",
+          "logoPath": "https://crests.football-data.org/7397.png",
+          "logoSource": "Football-Data.org team ID",
+          "logoQuality": "verified-id"
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 0
+      },
+      "league": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png"
+      },
+      "competitionType": "domestic",
+      "source": "football-data.org",
+      "externalId": 575422,
+      "externalIds": {
+        "football-data.org": 575422
       },
       "details": {
         "events": [],
@@ -21240,6 +21229,61 @@
     },
     {
       "fixture": {
+        "id": "fd-561999",
+        "providerMatchId": 561999,
+        "date": "2026-12-09T19:45:00Z",
+        "status": {
+          "short": "FT"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 1126,
+          "footballDataId": 1126,
+          "provider": "football-data.org",
+          "identity": "football-data.org:1126",
+          "name": "Lincoln City FC",
+          "logo": "https://crests.football-data.org/1126.png",
+          "logoPath": "https://crests.football-data.org/1126.png",
+          "logoSource": "Football-Data.org team ID",
+          "logoQuality": "verified-id"
+        },
+        "away": {
+          "id": 70,
+          "footballDataId": 70,
+          "provider": "football-data.org",
+          "identity": "football-data.org:70",
+          "name": "Stoke City FC",
+          "logo": "https://crests.football-data.org/70.png",
+          "logoPath": "https://crests.football-data.org/70.png",
+          "logoSource": "Football-Data.org team ID",
+          "logoQuality": "verified-id"
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 0
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "logo": "https://crests.football-data.org/ELC.png"
+      },
+      "competitionType": "domestic",
+      "source": "football-data.org",
+      "externalId": 561999,
+      "externalIds": {
+        "football-data.org": 561999
+      },
+      "details": {
+        "events": [],
+        "statistics": [],
+        "updatedAt": null,
+        "source": "football-data.org"
+      }
+    },
+    {
+      "fixture": {
         "id": "fd-561998",
         "providerMatchId": 561998,
         "date": "2026-12-09T19:45:00Z",
@@ -21340,61 +21384,6 @@
       "externalId": 562000,
       "externalIds": {
         "football-data.org": 562000
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "football-data.org"
-      }
-    },
-    {
-      "fixture": {
-        "id": "fd-561999",
-        "providerMatchId": 561999,
-        "date": "2026-12-09T19:45:00Z",
-        "status": {
-          "short": "FT"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 1126,
-          "footballDataId": 1126,
-          "provider": "football-data.org",
-          "identity": "football-data.org:1126",
-          "name": "Lincoln City FC",
-          "logo": "https://crests.football-data.org/1126.png",
-          "logoPath": "https://crests.football-data.org/1126.png",
-          "logoSource": "Football-Data.org team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": 70,
-          "footballDataId": 70,
-          "provider": "football-data.org",
-          "identity": "football-data.org:70",
-          "name": "Stoke City FC",
-          "logo": "https://crests.football-data.org/70.png",
-          "logoPath": "https://crests.football-data.org/70.png",
-          "logoSource": "Football-Data.org team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 2,
-        "away": 0
-      },
-      "league": {
-        "id": 2016,
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png"
-      },
-      "competitionType": "domestic",
-      "source": "football-data.org",
-      "externalId": 561999,
-      "externalIds": {
-        "football-data.org": 561999
       },
       "details": {
         "events": [],
@@ -21629,8 +21618,8 @@
     },
     {
       "fixture": {
-        "id": "fd-575317",
-        "providerMatchId": 575317,
+        "id": "fd-575290",
+        "providerMatchId": 575290,
         "date": "2026-12-09T20:00:00Z",
         "status": {
           "short": "FT"
@@ -21638,85 +21627,30 @@
       },
       "teams": {
         "home": {
-          "id": 2016,
-          "footballDataId": 2016,
+          "id": 674,
+          "footballDataId": 674,
           "provider": "football-data.org",
-          "identity": "football-data.org:2016",
-          "name": "LASK Linz",
-          "logo": "https://crests.football-data.org/2016.png",
-          "logoPath": "https://crests.football-data.org/2016.png",
+          "identity": "football-data.org:674",
+          "name": "PSV",
+          "logo": "https://crests.football-data.org/674.png",
+          "logoPath": "https://crests.football-data.org/674.png",
           "logoSource": "Football-Data.org team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": 613,
-          "footballDataId": 613,
+          "id": 78,
+          "footballDataId": 78,
           "provider": "football-data.org",
-          "identity": "football-data.org:613",
-          "name": "Fenerbahçe SK",
-          "logo": "https://crests.football-data.org/613.png",
-          "logoPath": "https://crests.football-data.org/613.png",
+          "identity": "football-data.org:78",
+          "name": "Club Atlético de Madrid",
+          "logo": "https://crests.football-data.org/78.png",
+          "logoPath": "https://crests.football-data.org/78.png",
           "logoSource": "Football-Data.org team ID",
           "logoQuality": "verified-id"
         }
       },
       "goals": {
-        "home": 2,
-        "away": 2
-      },
-      "league": {
-        "id": 2001,
-        "name": "UEFA Champions League",
-        "logo": "https://crests.football-data.org/CL.png"
-      },
-      "competitionType": "domestic",
-      "source": "football-data.org",
-      "externalId": 575317,
-      "externalIds": {
-        "football-data.org": 575317
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "football-data.org"
-      }
-    },
-    {
-      "fixture": {
-        "id": "fd-575286",
-        "providerMatchId": 575286,
-        "date": "2026-12-09T20:00:00Z",
-        "status": {
-          "short": "FT"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 4,
-          "footballDataId": 4,
-          "provider": "football-data.org",
-          "identity": "football-data.org:4",
-          "name": "Borussia Dortmund",
-          "logo": "https://crests.football-data.org/4.png",
-          "logoPath": "https://crests.football-data.org/4.png",
-          "logoSource": "Football-Data.org team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": 108,
-          "footballDataId": 108,
-          "provider": "football-data.org",
-          "identity": "football-data.org:108",
-          "name": "FC Internazionale Milano",
-          "logo": "https://crests.football-data.org/108.png",
-          "logoPath": "https://crests.football-data.org/108.png",
-          "logoSource": "Football-Data.org team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 2,
+        "home": 1,
         "away": 1
       },
       "league": {
@@ -21726,9 +21660,9 @@
       },
       "competitionType": "domestic",
       "source": "football-data.org",
-      "externalId": 575286,
+      "externalId": 575290,
       "externalIds": {
-        "football-data.org": 575286
+        "football-data.org": 575290
       },
       "details": {
         "events": [],
@@ -21739,8 +21673,8 @@
     },
     {
       "fixture": {
-        "id": "fd-575295",
-        "providerMatchId": 575295,
+        "id": "fd-575315",
+        "providerMatchId": 575315,
         "date": "2026-12-09T20:00:00Z",
         "status": {
           "short": "FT"
@@ -21748,31 +21682,31 @@
       },
       "teams": {
         "home": {
-          "id": 64,
-          "footballDataId": 64,
+          "id": 546,
+          "footballDataId": 546,
           "provider": "football-data.org",
-          "identity": "football-data.org:64",
-          "name": "Liverpool FC",
-          "logo": "https://crests.football-data.org/64.png",
-          "logoPath": "https://crests.football-data.org/64.png",
+          "identity": "football-data.org:546",
+          "name": "Racing Club de Lens",
+          "logo": "https://crests.football-data.org/546.png",
+          "logoPath": "https://crests.football-data.org/546.png",
           "logoSource": "Football-Data.org team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": 503,
-          "footballDataId": 503,
+          "id": 5721,
+          "footballDataId": 5721,
           "provider": "football-data.org",
-          "identity": "football-data.org:503",
-          "name": "FC Porto",
-          "logo": "https://crests.football-data.org/503.png",
-          "logoPath": "https://crests.football-data.org/503.png",
+          "identity": "football-data.org:5721",
+          "name": "FK Bodø/Glimt",
+          "logo": "https://crests.football-data.org/5721.png",
+          "logoPath": "https://crests.football-data.org/5721.png",
           "logoSource": "Football-Data.org team ID",
           "logoQuality": "verified-id"
         }
       },
       "goals": {
-        "home": 1,
-        "away": 2
+        "home": 4,
+        "away": 0
       },
       "league": {
         "id": 2001,
@@ -21781,9 +21715,9 @@
       },
       "competitionType": "domestic",
       "source": "football-data.org",
-      "externalId": 575295,
+      "externalId": 575315,
       "externalIds": {
-        "football-data.org": 575295
+        "football-data.org": 575315
       },
       "details": {
         "events": [],
@@ -21959,8 +21893,8 @@
     },
     {
       "fixture": {
-        "id": "fd-575290",
-        "providerMatchId": 575290,
+        "id": "fd-575295",
+        "providerMatchId": 575295,
         "date": "2026-12-09T20:00:00Z",
         "status": {
           "short": "FT"
@@ -21968,31 +21902,31 @@
       },
       "teams": {
         "home": {
-          "id": 674,
-          "footballDataId": 674,
+          "id": 64,
+          "footballDataId": 64,
           "provider": "football-data.org",
-          "identity": "football-data.org:674",
-          "name": "PSV",
-          "logo": "https://crests.football-data.org/674.png",
-          "logoPath": "https://crests.football-data.org/674.png",
+          "identity": "football-data.org:64",
+          "name": "Liverpool FC",
+          "logo": "https://crests.football-data.org/64.png",
+          "logoPath": "https://crests.football-data.org/64.png",
           "logoSource": "Football-Data.org team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": 78,
-          "footballDataId": 78,
+          "id": 503,
+          "footballDataId": 503,
           "provider": "football-data.org",
-          "identity": "football-data.org:78",
-          "name": "Club Atlético de Madrid",
-          "logo": "https://crests.football-data.org/78.png",
-          "logoPath": "https://crests.football-data.org/78.png",
+          "identity": "football-data.org:503",
+          "name": "FC Porto",
+          "logo": "https://crests.football-data.org/503.png",
+          "logoPath": "https://crests.football-data.org/503.png",
           "logoSource": "Football-Data.org team ID",
           "logoQuality": "verified-id"
         }
       },
       "goals": {
         "home": 1,
-        "away": 1
+        "away": 2
       },
       "league": {
         "id": 2001,
@@ -22001,9 +21935,9 @@
       },
       "competitionType": "domestic",
       "source": "football-data.org",
-      "externalId": 575290,
+      "externalId": 575295,
       "externalIds": {
-        "football-data.org": 575290
+        "football-data.org": 575295
       },
       "details": {
         "events": [],
@@ -22014,8 +21948,8 @@
     },
     {
       "fixture": {
-        "id": "fd-575315",
-        "providerMatchId": 575315,
+        "id": "fd-575317",
+        "providerMatchId": 575317,
         "date": "2026-12-09T20:00:00Z",
         "status": {
           "short": "FT"
@@ -22023,31 +21957,31 @@
       },
       "teams": {
         "home": {
-          "id": 546,
-          "footballDataId": 546,
+          "id": 2016,
+          "footballDataId": 2016,
           "provider": "football-data.org",
-          "identity": "football-data.org:546",
-          "name": "Racing Club de Lens",
-          "logo": "https://crests.football-data.org/546.png",
-          "logoPath": "https://crests.football-data.org/546.png",
+          "identity": "football-data.org:2016",
+          "name": "LASK Linz",
+          "logo": "https://crests.football-data.org/2016.png",
+          "logoPath": "https://crests.football-data.org/2016.png",
           "logoSource": "Football-Data.org team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": 5721,
-          "footballDataId": 5721,
+          "id": 613,
+          "footballDataId": 613,
           "provider": "football-data.org",
-          "identity": "football-data.org:5721",
-          "name": "FK Bodø/Glimt",
-          "logo": "https://crests.football-data.org/5721.png",
-          "logoPath": "https://crests.football-data.org/5721.png",
+          "identity": "football-data.org:613",
+          "name": "Fenerbahçe SK",
+          "logo": "https://crests.football-data.org/613.png",
+          "logoPath": "https://crests.football-data.org/613.png",
           "logoSource": "Football-Data.org team ID",
           "logoQuality": "verified-id"
         }
       },
       "goals": {
-        "home": 4,
-        "away": 0
+        "home": 2,
+        "away": 2
       },
       "league": {
         "id": 2001,
@@ -22056,9 +21990,64 @@
       },
       "competitionType": "domestic",
       "source": "football-data.org",
-      "externalId": 575315,
+      "externalId": 575317,
       "externalIds": {
-        "football-data.org": 575315
+        "football-data.org": 575317
+      },
+      "details": {
+        "events": [],
+        "statistics": [],
+        "updatedAt": null,
+        "source": "football-data.org"
+      }
+    },
+    {
+      "fixture": {
+        "id": "fd-575286",
+        "providerMatchId": 575286,
+        "date": "2026-12-09T20:00:00Z",
+        "status": {
+          "short": "FT"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 4,
+          "footballDataId": 4,
+          "provider": "football-data.org",
+          "identity": "football-data.org:4",
+          "name": "Borussia Dortmund",
+          "logo": "https://crests.football-data.org/4.png",
+          "logoPath": "https://crests.football-data.org/4.png",
+          "logoSource": "Football-Data.org team ID",
+          "logoQuality": "verified-id"
+        },
+        "away": {
+          "id": 108,
+          "footballDataId": 108,
+          "provider": "football-data.org",
+          "identity": "football-data.org:108",
+          "name": "FC Internazionale Milano",
+          "logo": "https://crests.football-data.org/108.png",
+          "logoPath": "https://crests.football-data.org/108.png",
+          "logoSource": "Football-Data.org team ID",
+          "logoQuality": "verified-id"
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 1
+      },
+      "league": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "logo": "https://crests.football-data.org/CL.png"
+      },
+      "competitionType": "domestic",
+      "source": "football-data.org",
+      "externalId": 575286,
+      "externalIds": {
+        "football-data.org": 575286
       },
       "details": {
         "events": [],
@@ -25258,33 +25247,33 @@
     },
     {
       "fixture": {
-        "id": "espn-eng.4-401881225",
-        "providerMatchId": "401881225",
-        "date": "2026-12-12T12:30Z",
+        "id": "espn-usa.1-401938766",
+        "providerMatchId": "401938766",
+        "date": "2026-12-12T23:30Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "343",
-          "espnId": "343",
+          "id": "189",
+          "espnId": "189",
           "provider": "espn",
-          "identity": "espn:343",
-          "name": "Chesterfield",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/343.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/343.png",
+          "identity": "espn:189",
+          "name": "New England Revolution",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "386",
-          "espnId": "386",
+          "id": "21300",
+          "espnId": "21300",
           "provider": "espn",
-          "identity": "espn:386",
-          "name": "Grimsby Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png",
+          "identity": "espn:21300",
+          "name": "Charlotte FC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21300.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/21300.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -25294,16 +25283,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
+        "id": "espn:usa.1",
+        "name": "الدوري الأمريكي MLS",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401881225",
+      "externalId": "401938766",
       "externalIds": {
-        "espn": "401881225",
-        "espn-league": "eng.4"
+        "espn": "401938766",
+        "espn-league": "usa.1"
       },
       "details": {
         "events": [],
@@ -25314,33 +25303,33 @@
     },
     {
       "fixture": {
-        "id": "espn-eng.4-401881217",
-        "providerMatchId": "401881217",
-        "date": "2026-12-12T12:30Z",
+        "id": "espn-usa.1-401938810",
+        "providerMatchId": "401938810",
+        "date": "2026-12-13T02:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "345",
-          "espnId": "345",
+          "id": "9727",
+          "espnId": "9727",
           "provider": "espn",
-          "identity": "espn:345",
-          "name": "Tranmere Rovers",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/345.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/345.png",
+          "identity": "espn:9727",
+          "name": "Vancouver Whitecaps",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9727.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/9727.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "315",
-          "espnId": "315",
+          "id": "21812",
+          "espnId": "21812",
           "provider": "espn",
-          "identity": "espn:315",
-          "name": "York City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png",
+          "identity": "espn:21812",
+          "name": "St. Louis CITY SC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -25350,16 +25339,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
+        "id": "espn:usa.1",
+        "name": "الدوري الأمريكي MLS",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401881217",
+      "externalId": "401938810",
       "externalIds": {
-        "espn": "401881217",
-        "espn-league": "eng.4"
+        "espn": "401938810",
+        "espn-league": "usa.1"
       },
       "details": {
         "events": [],
@@ -25370,5131 +25359,35 @@
     },
     {
       "fixture": {
-        "id": "espn-esp.1-401882771",
-        "providerMatchId": "401882771",
-        "date": "2026-12-12T13:00Z",
+        "id": "espn-usa.1-401938809",
+        "providerMatchId": "401938809",
+        "date": "2026-12-18T20:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "1538",
-          "espnId": "1538",
+          "id": "131556",
+          "espnId": "131556",
           "provider": "espn",
-          "identity": "espn:1538",
-          "name": "Levante",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "96",
-          "espnId": "96",
-          "provider": "espn",
-          "identity": "espn:96",
-          "name": "Alavés",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882771",
-      "externalIds": {
-        "espn": "401882771",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881228",
-        "providerMatchId": "401881228",
-        "date": "2026-12-12T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "280",
-          "espnId": "280",
-          "provider": "espn",
-          "identity": "espn:280",
-          "name": "Barnet",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "353",
-          "espnId": "353",
-          "provider": "espn",
-          "identity": "espn:353",
-          "name": "Northampton Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/353.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/353.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881228",
-      "externalIds": {
-        "espn": "401881228",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881227",
-        "providerMatchId": "401881227",
-        "date": "2026-12-12T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "308",
-          "espnId": "308",
-          "provider": "espn",
-          "identity": "espn:308",
-          "name": "Bristol Rovers",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/308.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/308.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "2731",
-          "espnId": "2731",
-          "provider": "espn",
-          "identity": "espn:2731",
-          "name": "Accrington Stanley",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2731.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2731.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881227",
-      "externalIds": {
-        "espn": "401881227",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881226",
-        "providerMatchId": "401881226",
-        "date": "2026-12-12T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "320",
-          "espnId": "320",
-          "provider": "espn",
-          "identity": "espn:320",
-          "name": "Cheltenham Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/320.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/320.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "396",
-          "espnId": "396",
-          "provider": "espn",
-          "identity": "espn:396",
-          "name": "Crewe Alexandra",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881226",
-      "externalIds": {
-        "espn": "401881226",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881224",
-        "providerMatchId": "401881224",
-        "date": "2026-12-12T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "2594",
-          "espnId": "2594",
-          "provider": "espn",
-          "identity": "espn:2594",
-          "name": "Crawley Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2594.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2594.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "635",
-          "espnId": "635",
-          "provider": "espn",
-          "identity": "espn:635",
-          "name": "Newport County",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881224",
-      "externalIds": {
-        "espn": "401881224",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881223",
-        "providerMatchId": "401881223",
-        "date": "2026-12-12T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "324",
-          "espnId": "324",
-          "provider": "espn",
-          "identity": "espn:324",
-          "name": "Exeter City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "303",
-          "espnId": "303",
-          "provider": "espn",
-          "identity": "espn:303",
-          "name": "Rochdale",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/303.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/303.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881223",
-      "externalIds": {
-        "espn": "401881223",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881222",
-        "providerMatchId": "401881222",
-        "date": "2026-12-12T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "3891",
-          "espnId": "3891",
-          "provider": "espn",
-          "identity": "espn:3891",
-          "name": "Fleetwood Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "341",
-          "espnId": "341",
-          "provider": "espn",
-          "identity": "espn:341",
-          "name": "Swindon Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/341.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/341.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881222",
-      "externalIds": {
-        "espn": "401881222",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881221",
-        "providerMatchId": "401881221",
-        "date": "2026-12-12T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "332",
-          "espnId": "332",
-          "provider": "espn",
-          "identity": "espn:332",
-          "name": "Oldham Athletic",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/332.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/332.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "389",
-          "espnId": "389",
-          "provider": "espn",
-          "identity": "espn:389",
-          "name": "Gillingham",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/389.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/389.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881221",
-      "externalIds": {
-        "espn": "401881221",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881220",
-        "providerMatchId": "401881220",
-        "date": "2026-12-12T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "402",
-          "espnId": "402",
-          "provider": "espn",
-          "identity": "espn:402",
-          "name": "Rotherham United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "401",
-          "espnId": "401",
-          "provider": "espn",
-          "identity": "espn:401",
-          "name": "Walsall",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/401.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/401.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881220",
-      "externalIds": {
-        "espn": "401881220",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881219",
-        "providerMatchId": "401881219",
-        "date": "2026-12-12T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "4703",
-          "espnId": "4703",
-          "provider": "espn",
-          "identity": "espn:4703",
-          "name": "Salford City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4703.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4703.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "339",
-          "espnId": "339",
-          "provider": "espn",
-          "identity": "espn:339",
-          "name": "Colchester United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881219",
-      "externalIds": {
-        "espn": "401881219",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881218",
-        "providerMatchId": "401881218",
-        "date": "2026-12-12T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "302",
-          "espnId": "302",
-          "provider": "espn",
-          "identity": "espn:302",
-          "name": "Shrewsbury Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/302.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/302.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "348",
-          "espnId": "348",
-          "provider": "espn",
-          "identity": "espn:348",
-          "name": "Port Vale",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881218",
-      "externalIds": {
-        "espn": "401881218",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882767",
-        "providerMatchId": "401882767",
-        "date": "2026-12-12T15:15Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "102",
-          "espnId": "102",
-          "provider": "espn",
-          "identity": "espn:102",
-          "name": "Villarreal",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "101",
-          "espnId": "101",
-          "provider": "espn",
-          "identity": "espn:101",
-          "name": "Rayo Vallecano",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882767",
-      "externalIds": {
-        "espn": "401882767",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882770",
-        "providerMatchId": "401882770",
-        "date": "2026-12-12T17:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "99",
-          "espnId": "99",
-          "provider": "espn",
-          "identity": "espn:99",
-          "name": "Málaga",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "83",
-          "espnId": "83",
-          "provider": "espn",
-          "identity": "espn:83",
-          "name": "Barcelona",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882770",
-      "externalIds": {
-        "espn": "401882770",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882775",
-        "providerMatchId": "401882775",
-        "date": "2026-12-12T20:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "244",
-          "espnId": "244",
-          "provider": "espn",
-          "identity": "espn:244",
-          "name": "Real Betis",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "87",
-          "espnId": "87",
-          "provider": "espn",
-          "identity": "espn:87",
-          "name": "Racing Santander",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882775",
-      "externalIds": {
-        "espn": "401882775",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-arg.1-401938808",
-        "providerMatchId": "401938808",
-        "date": "2026-12-12T22:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "17",
-          "espnId": "17",
-          "provider": "espn",
-          "identity": "espn:17",
-          "name": "Rosario Central",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/17.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "16",
-          "espnId": "16",
-          "provider": "espn",
-          "identity": "espn:16",
-          "name": "River Plate",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/16.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:arg.1",
-        "name": "الدوري الأرجنتيني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401938808",
-      "externalIds": {
-        "espn": "401938808",
-        "espn-league": "arg.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882776",
-        "providerMatchId": "401882776",
-        "date": "2026-12-13T13:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "1068",
-          "espnId": "1068",
-          "provider": "espn",
-          "identity": "espn:1068",
-          "name": "Atlético Madrid",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "94",
-          "espnId": "94",
-          "provider": "espn",
-          "identity": "espn:94",
-          "name": "Valencia",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882776",
-      "externalIds": {
-        "espn": "401882776",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882774",
-        "providerMatchId": "401882774",
-        "date": "2026-12-13T15:15Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "90",
-          "espnId": "90",
-          "provider": "espn",
-          "identity": "espn:90",
-          "name": "Deportivo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "93",
-          "espnId": "93",
-          "provider": "espn",
-          "identity": "espn:93",
-          "name": "Athletic Club",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882774",
-      "externalIds": {
-        "espn": "401882774",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882768",
-        "providerMatchId": "401882768",
-        "date": "2026-12-13T17:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "89",
-          "espnId": "89",
-          "provider": "espn",
-          "identity": "espn:89",
-          "name": "Real Sociedad",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "2922",
-          "espnId": "2922",
-          "provider": "espn",
-          "identity": "espn:2922",
-          "name": "Getafe",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882768",
-      "externalIds": {
-        "espn": "401882768",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882769",
-        "providerMatchId": "401882769",
-        "date": "2026-12-13T20:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "86",
-          "espnId": "86",
-          "provider": "espn",
-          "identity": "espn:86",
-          "name": "Real Madrid",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "97",
-          "espnId": "97",
-          "provider": "espn",
-          "identity": "espn:97",
-          "name": "Osasuna",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882769",
-      "externalIds": {
-        "espn": "401882769",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-fifa.friendly-401930977",
-        "providerMatchId": "401930977",
-        "date": "2026-12-13T20:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "660",
-          "espnId": "660",
-          "provider": "espn",
-          "identity": "espn:660",
-          "name": "United States",
-          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "1038",
-          "espnId": "1038",
-          "provider": "espn",
-          "identity": "espn:1038",
-          "name": "Jamaica",
-          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/jam.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/countries/500/jam.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:fifa.friendly",
-        "name": "مباريات دولية ودية",
-        "logo": null
-      },
-      "competitionType": "international-team",
-      "source": "espn",
-      "externalId": "401930977",
-      "externalIds": {
-        "espn": "401930977",
-        "espn-league": "fifa.friendly"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882772",
-        "providerMatchId": "401882772",
-        "date": "2026-12-14T20:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "88",
-          "espnId": "88",
-          "provider": "espn",
-          "identity": "espn:88",
-          "name": "Espanyol",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "85",
-          "espnId": "85",
-          "provider": "espn",
-          "identity": "espn:85",
-          "name": "Celta Vigo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882772",
-      "externalIds": {
-        "espn": "401882772",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881345",
-        "providerMatchId": "401881345",
-        "date": "2026-12-15T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "339",
-          "espnId": "339",
-          "provider": "espn",
-          "identity": "espn:339",
-          "name": "Colchester United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "348",
-          "espnId": "348",
-          "provider": "espn",
-          "identity": "espn:348",
-          "name": "Port Vale",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881345",
-      "externalIds": {
-        "espn": "401881345",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881214",
-        "providerMatchId": "401881214",
-        "date": "2026-12-17T20:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "396",
-          "espnId": "396",
-          "provider": "espn",
-          "identity": "espn:396",
-          "name": "Crewe Alexandra",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "4703",
-          "espnId": "4703",
-          "provider": "espn",
-          "identity": "espn:4703",
-          "name": "Salford City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4703.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4703.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881214",
-      "externalIds": {
-        "espn": "401881214",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881210",
-        "providerMatchId": "401881210",
-        "date": "2026-12-19T12:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "353",
-          "espnId": "353",
-          "provider": "espn",
-          "identity": "espn:353",
-          "name": "Northampton Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/353.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/353.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "324",
-          "espnId": "324",
-          "provider": "espn",
-          "identity": "espn:324",
-          "name": "Exeter City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881210",
-      "externalIds": {
-        "espn": "401881210",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882758",
-        "providerMatchId": "401882758",
-        "date": "2026-12-19T13:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "243",
-          "espnId": "243",
-          "provider": "espn",
-          "identity": "espn:243",
-          "name": "Sevilla",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "87",
-          "espnId": "87",
-          "provider": "espn",
-          "identity": "espn:87",
-          "name": "Racing Santander",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882758",
-      "externalIds": {
-        "espn": "401882758",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881216",
-        "providerMatchId": "401881216",
-        "date": "2026-12-19T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "2731",
-          "espnId": "2731",
-          "provider": "espn",
-          "identity": "espn:2731",
-          "name": "Accrington Stanley",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2731.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2731.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "343",
-          "espnId": "343",
-          "provider": "espn",
-          "identity": "espn:343",
-          "name": "Chesterfield",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/343.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/343.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881216",
-      "externalIds": {
-        "espn": "401881216",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881213",
-        "providerMatchId": "401881213",
-        "date": "2026-12-19T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "389",
-          "espnId": "389",
-          "provider": "espn",
-          "identity": "espn:389",
-          "name": "Gillingham",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/389.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/389.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "320",
-          "espnId": "320",
-          "provider": "espn",
-          "identity": "espn:320",
-          "name": "Cheltenham Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/320.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/320.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881213",
-      "externalIds": {
-        "espn": "401881213",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881212",
-        "providerMatchId": "401881212",
-        "date": "2026-12-19T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "386",
-          "espnId": "386",
-          "provider": "espn",
-          "identity": "espn:386",
-          "name": "Grimsby Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "280",
-          "espnId": "280",
-          "provider": "espn",
-          "identity": "espn:280",
-          "name": "Barnet",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881212",
-      "externalIds": {
-        "espn": "401881212",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881211",
-        "providerMatchId": "401881211",
-        "date": "2026-12-19T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "635",
-          "espnId": "635",
-          "provider": "espn",
-          "identity": "espn:635",
-          "name": "Newport County",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "332",
-          "espnId": "332",
-          "provider": "espn",
-          "identity": "espn:332",
-          "name": "Oldham Athletic",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/332.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/332.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881211",
-      "externalIds": {
-        "espn": "401881211",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881209",
-        "providerMatchId": "401881209",
-        "date": "2026-12-19T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "348",
-          "espnId": "348",
-          "provider": "espn",
-          "identity": "espn:348",
-          "name": "Port Vale",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "402",
-          "espnId": "402",
-          "provider": "espn",
-          "identity": "espn:402",
-          "name": "Rotherham United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881209",
-      "externalIds": {
-        "espn": "401881209",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881208",
-        "providerMatchId": "401881208",
-        "date": "2026-12-19T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "303",
-          "espnId": "303",
-          "provider": "espn",
-          "identity": "espn:303",
-          "name": "Rochdale",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/303.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/303.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "308",
-          "espnId": "308",
-          "provider": "espn",
-          "identity": "espn:308",
-          "name": "Bristol Rovers",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/308.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/308.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881208",
-      "externalIds": {
-        "espn": "401881208",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881207",
-        "providerMatchId": "401881207",
-        "date": "2026-12-19T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "341",
-          "espnId": "341",
-          "provider": "espn",
-          "identity": "espn:341",
-          "name": "Swindon Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/341.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/341.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "345",
-          "espnId": "345",
-          "provider": "espn",
-          "identity": "espn:345",
-          "name": "Tranmere Rovers",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/345.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/345.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881207",
-      "externalIds": {
-        "espn": "401881207",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881206",
-        "providerMatchId": "401881206",
-        "date": "2026-12-19T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "401",
-          "espnId": "401",
-          "provider": "espn",
-          "identity": "espn:401",
-          "name": "Walsall",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/401.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/401.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "302",
-          "espnId": "302",
-          "provider": "espn",
-          "identity": "espn:302",
-          "name": "Shrewsbury Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/302.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/302.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881206",
-      "externalIds": {
-        "espn": "401881206",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880701",
-        "providerMatchId": "401880701",
-        "date": "2026-12-19T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "315",
-          "espnId": "315",
-          "provider": "espn",
-          "identity": "espn:315",
-          "name": "York City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "2594",
-          "espnId": "2594",
-          "provider": "espn",
-          "identity": "espn:2594",
-          "name": "Crawley Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2594.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2594.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880701",
-      "externalIds": {
-        "espn": "401880701",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882757",
-        "providerMatchId": "401882757",
-        "date": "2026-12-19T15:15Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "94",
-          "espnId": "94",
-          "provider": "espn",
-          "identity": "espn:94",
-          "name": "Valencia",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "88",
-          "espnId": "88",
-          "provider": "espn",
-          "identity": "espn:88",
-          "name": "Espanyol",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882757",
-      "externalIds": {
-        "espn": "401882757",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882760",
-        "providerMatchId": "401882760",
-        "date": "2026-12-19T17:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "97",
-          "espnId": "97",
-          "provider": "espn",
-          "identity": "espn:97",
-          "name": "Osasuna",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "102",
-          "espnId": "102",
-          "provider": "espn",
-          "identity": "espn:102",
-          "name": "Villarreal",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882760",
-      "externalIds": {
-        "espn": "401882760",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882762",
-        "providerMatchId": "401882762",
-        "date": "2026-12-19T20:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "83",
-          "espnId": "83",
-          "provider": "espn",
-          "identity": "espn:83",
-          "name": "Barcelona",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "89",
-          "espnId": "89",
-          "provider": "espn",
-          "identity": "espn:89",
-          "name": "Real Sociedad",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882762",
-      "externalIds": {
-        "espn": "401882762",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882759",
-        "providerMatchId": "401882759",
-        "date": "2026-12-20T13:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "101",
-          "espnId": "101",
-          "provider": "espn",
-          "identity": "espn:101",
-          "name": "Rayo Vallecano",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "99",
-          "espnId": "99",
-          "provider": "espn",
-          "identity": "espn:99",
-          "name": "Málaga",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882759",
-      "externalIds": {
-        "espn": "401882759",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401881215",
-        "providerMatchId": "401881215",
-        "date": "2026-12-20T13:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "339",
-          "espnId": "339",
-          "provider": "espn",
-          "identity": "espn:339",
-          "name": "Colchester United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "3891",
-          "espnId": "3891",
-          "provider": "espn",
-          "identity": "espn:3891",
-          "name": "Fleetwood Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401881215",
-      "externalIds": {
-        "espn": "401881215",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882764",
-        "providerMatchId": "401882764",
-        "date": "2026-12-20T15:15Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "85",
-          "espnId": "85",
-          "provider": "espn",
-          "identity": "espn:85",
-          "name": "Celta Vigo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "1068",
-          "espnId": "1068",
-          "provider": "espn",
-          "identity": "espn:1068",
-          "name": "Atlético Madrid",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882764",
-      "externalIds": {
-        "espn": "401882764",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882766",
-        "providerMatchId": "401882766",
-        "date": "2026-12-20T17:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "96",
-          "espnId": "96",
-          "provider": "espn",
-          "identity": "espn:96",
-          "name": "Alavés",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "3751",
-          "espnId": "3751",
-          "provider": "espn",
-          "identity": "espn:3751",
-          "name": "Elche",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882766",
-      "externalIds": {
-        "espn": "401882766",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882761",
-        "providerMatchId": "401882761",
-        "date": "2026-12-20T17:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "2922",
-          "espnId": "2922",
-          "provider": "espn",
-          "identity": "espn:2922",
-          "name": "Getafe",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "1538",
-          "espnId": "1538",
-          "provider": "espn",
-          "identity": "espn:1538",
-          "name": "Levante",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882761",
-      "externalIds": {
-        "espn": "401882761",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882763",
-        "providerMatchId": "401882763",
-        "date": "2026-12-20T20:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "90",
-          "espnId": "90",
-          "provider": "espn",
-          "identity": "espn:90",
-          "name": "Deportivo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "86",
-          "espnId": "86",
-          "provider": "espn",
-          "identity": "espn:86",
-          "name": "Real Madrid",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882763",
-      "externalIds": {
-        "espn": "401882763",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882765",
-        "providerMatchId": "401882765",
-        "date": "2026-12-21T20:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "93",
-          "espnId": "93",
-          "provider": "espn",
-          "identity": "espn:93",
-          "name": "Athletic Club",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "244",
-          "espnId": "244",
-          "provider": "espn",
-          "identity": "espn:244",
-          "name": "Real Betis",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882765",
-      "externalIds": {
-        "espn": "401882765",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880700",
-        "providerMatchId": "401880700",
-        "date": "2026-12-26T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "280",
-          "espnId": "280",
-          "provider": "espn",
-          "identity": "espn:280",
-          "name": "Barnet",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "339",
-          "espnId": "339",
-          "provider": "espn",
-          "identity": "espn:339",
-          "name": "Colchester United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880700",
-      "externalIds": {
-        "espn": "401880700",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880699",
-        "providerMatchId": "401880699",
-        "date": "2026-12-26T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "308",
-          "espnId": "308",
-          "provider": "espn",
-          "identity": "espn:308",
-          "name": "Bristol Rovers",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/308.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/308.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "401",
-          "espnId": "401",
-          "provider": "espn",
-          "identity": "espn:401",
-          "name": "Walsall",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/401.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/401.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880699",
-      "externalIds": {
-        "espn": "401880699",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880698",
-        "providerMatchId": "401880698",
-        "date": "2026-12-26T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "320",
-          "espnId": "320",
-          "provider": "espn",
-          "identity": "espn:320",
-          "name": "Cheltenham Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/320.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/320.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "348",
-          "espnId": "348",
-          "provider": "espn",
-          "identity": "espn:348",
-          "name": "Port Vale",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880698",
-      "externalIds": {
-        "espn": "401880698",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880697",
-        "providerMatchId": "401880697",
-        "date": "2026-12-26T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "343",
-          "espnId": "343",
-          "provider": "espn",
-          "identity": "espn:343",
-          "name": "Chesterfield",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/343.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/343.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "353",
-          "espnId": "353",
-          "provider": "espn",
-          "identity": "espn:353",
-          "name": "Northampton Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/353.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/353.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880697",
-      "externalIds": {
-        "espn": "401880697",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880696",
-        "providerMatchId": "401880696",
-        "date": "2026-12-26T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "2594",
-          "espnId": "2594",
-          "provider": "espn",
-          "identity": "espn:2594",
-          "name": "Crawley Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2594.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2594.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "389",
-          "espnId": "389",
-          "provider": "espn",
-          "identity": "espn:389",
-          "name": "Gillingham",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/389.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/389.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880696",
-      "externalIds": {
-        "espn": "401880696",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880695",
-        "providerMatchId": "401880695",
-        "date": "2026-12-26T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "324",
-          "espnId": "324",
-          "provider": "espn",
-          "identity": "espn:324",
-          "name": "Exeter City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "635",
-          "espnId": "635",
-          "provider": "espn",
-          "identity": "espn:635",
-          "name": "Newport County",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880695",
-      "externalIds": {
-        "espn": "401880695",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880694",
-        "providerMatchId": "401880694",
-        "date": "2026-12-26T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "3891",
-          "espnId": "3891",
-          "provider": "espn",
-          "identity": "espn:3891",
-          "name": "Fleetwood Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "396",
-          "espnId": "396",
-          "provider": "espn",
-          "identity": "espn:396",
-          "name": "Crewe Alexandra",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880694",
-      "externalIds": {
-        "espn": "401880694",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880693",
-        "providerMatchId": "401880693",
-        "date": "2026-12-26T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "332",
-          "espnId": "332",
-          "provider": "espn",
-          "identity": "espn:332",
-          "name": "Oldham Athletic",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/332.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/332.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "315",
-          "espnId": "315",
-          "provider": "espn",
-          "identity": "espn:315",
-          "name": "York City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880693",
-      "externalIds": {
-        "espn": "401880693",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880692",
-        "providerMatchId": "401880692",
-        "date": "2026-12-26T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "402",
-          "espnId": "402",
-          "provider": "espn",
-          "identity": "espn:402",
-          "name": "Rotherham United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "303",
-          "espnId": "303",
-          "provider": "espn",
-          "identity": "espn:303",
-          "name": "Rochdale",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/303.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/303.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880692",
-      "externalIds": {
-        "espn": "401880692",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880691",
-        "providerMatchId": "401880691",
-        "date": "2026-12-26T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "4703",
-          "espnId": "4703",
-          "provider": "espn",
-          "identity": "espn:4703",
-          "name": "Salford City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4703.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4703.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "386",
-          "espnId": "386",
-          "provider": "espn",
-          "identity": "espn:386",
-          "name": "Grimsby Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880691",
-      "externalIds": {
-        "espn": "401880691",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880690",
-        "providerMatchId": "401880690",
-        "date": "2026-12-26T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "302",
-          "espnId": "302",
-          "provider": "espn",
-          "identity": "espn:302",
-          "name": "Shrewsbury Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/302.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/302.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "341",
-          "espnId": "341",
-          "provider": "espn",
-          "identity": "espn:341",
-          "name": "Swindon Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/341.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/341.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880690",
-      "externalIds": {
-        "espn": "401880690",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880689",
-        "providerMatchId": "401880689",
-        "date": "2026-12-26T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "345",
-          "espnId": "345",
-          "provider": "espn",
-          "identity": "espn:345",
-          "name": "Tranmere Rovers",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/345.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/345.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "2731",
-          "espnId": "2731",
-          "provider": "espn",
-          "identity": "espn:2731",
-          "name": "Accrington Stanley",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2731.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2731.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880689",
-      "externalIds": {
-        "espn": "401880689",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-fifa.friendly-401931475",
-        "providerMatchId": "401931475",
-        "date": "2026-12-27T15:00Z",
-        "status": {
-          "short": "FT"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "655",
-          "espnId": "655",
-          "provider": "espn",
-          "identity": "espn:655",
-          "name": "Saudi Arabia",
-          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ksa.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/countries/500/ksa.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "4398",
-          "espnId": "4398",
-          "provider": "espn",
-          "identity": "espn:4398",
-          "name": "Qatar",
-          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/qat.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/countries/500/qat.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:fifa.friendly",
-        "name": "مباريات دولية ودية",
-        "logo": null
-      },
-      "competitionType": "international-team",
-      "source": "espn",
-      "externalId": "401931475",
-      "externalIds": {
-        "espn": "401931475",
-        "espn-league": "fifa.friendly"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880688",
-        "providerMatchId": "401880688",
-        "date": "2026-12-29T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "2731",
-          "espnId": "2731",
-          "provider": "espn",
-          "identity": "espn:2731",
-          "name": "Accrington Stanley",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2731.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2731.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "402",
-          "espnId": "402",
-          "provider": "espn",
-          "identity": "espn:402",
-          "name": "Rotherham United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880688",
-      "externalIds": {
-        "espn": "401880688",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880687",
-        "providerMatchId": "401880687",
-        "date": "2026-12-29T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "339",
-          "espnId": "339",
-          "provider": "espn",
-          "identity": "espn:339",
-          "name": "Colchester United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "2594",
-          "espnId": "2594",
-          "provider": "espn",
-          "identity": "espn:2594",
-          "name": "Crawley Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2594.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2594.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880687",
-      "externalIds": {
-        "espn": "401880687",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880686",
-        "providerMatchId": "401880686",
-        "date": "2026-12-29T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "396",
-          "espnId": "396",
-          "provider": "espn",
-          "identity": "espn:396",
-          "name": "Crewe Alexandra",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "345",
-          "espnId": "345",
-          "provider": "espn",
-          "identity": "espn:345",
-          "name": "Tranmere Rovers",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/345.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/345.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880686",
-      "externalIds": {
-        "espn": "401880686",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880685",
-        "providerMatchId": "401880685",
-        "date": "2026-12-29T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "389",
-          "espnId": "389",
-          "provider": "espn",
-          "identity": "espn:389",
-          "name": "Gillingham",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/389.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/389.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "280",
-          "espnId": "280",
-          "provider": "espn",
-          "identity": "espn:280",
-          "name": "Barnet",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880685",
-      "externalIds": {
-        "espn": "401880685",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880684",
-        "providerMatchId": "401880684",
-        "date": "2026-12-29T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "386",
-          "espnId": "386",
-          "provider": "espn",
-          "identity": "espn:386",
-          "name": "Grimsby Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "332",
-          "espnId": "332",
-          "provider": "espn",
-          "identity": "espn:332",
-          "name": "Oldham Athletic",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/332.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/332.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880684",
-      "externalIds": {
-        "espn": "401880684",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880683",
-        "providerMatchId": "401880683",
-        "date": "2026-12-29T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "635",
-          "espnId": "635",
-          "provider": "espn",
-          "identity": "espn:635",
-          "name": "Newport County",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "302",
-          "espnId": "302",
-          "provider": "espn",
-          "identity": "espn:302",
-          "name": "Shrewsbury Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/302.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/302.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880683",
-      "externalIds": {
-        "espn": "401880683",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880682",
-        "providerMatchId": "401880682",
-        "date": "2026-12-29T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "353",
-          "espnId": "353",
-          "provider": "espn",
-          "identity": "espn:353",
-          "name": "Northampton Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/353.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/353.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "320",
-          "espnId": "320",
-          "provider": "espn",
-          "identity": "espn:320",
-          "name": "Cheltenham Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/320.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/320.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880682",
-      "externalIds": {
-        "espn": "401880682",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880681",
-        "providerMatchId": "401880681",
-        "date": "2026-12-29T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "348",
-          "espnId": "348",
-          "provider": "espn",
-          "identity": "espn:348",
-          "name": "Port Vale",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "308",
-          "espnId": "308",
-          "provider": "espn",
-          "identity": "espn:308",
-          "name": "Bristol Rovers",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/308.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/308.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880681",
-      "externalIds": {
-        "espn": "401880681",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880680",
-        "providerMatchId": "401880680",
-        "date": "2026-12-29T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "303",
-          "espnId": "303",
-          "provider": "espn",
-          "identity": "espn:303",
-          "name": "Rochdale",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/303.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/303.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "4703",
-          "espnId": "4703",
-          "provider": "espn",
-          "identity": "espn:4703",
-          "name": "Salford City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4703.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4703.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880680",
-      "externalIds": {
-        "espn": "401880680",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880679",
-        "providerMatchId": "401880679",
-        "date": "2026-12-29T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "341",
-          "espnId": "341",
-          "provider": "espn",
-          "identity": "espn:341",
-          "name": "Swindon Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/341.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/341.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "324",
-          "espnId": "324",
-          "provider": "espn",
-          "identity": "espn:324",
-          "name": "Exeter City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880679",
-      "externalIds": {
-        "espn": "401880679",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880678",
-        "providerMatchId": "401880678",
-        "date": "2026-12-29T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "401",
-          "espnId": "401",
-          "provider": "espn",
-          "identity": "espn:401",
-          "name": "Walsall",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/401.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/401.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "343",
-          "espnId": "343",
-          "provider": "espn",
-          "identity": "espn:343",
-          "name": "Chesterfield",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/343.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/343.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880678",
-      "externalIds": {
-        "espn": "401880678",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880677",
-        "providerMatchId": "401880677",
-        "date": "2026-12-29T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "315",
-          "espnId": "315",
-          "provider": "espn",
-          "identity": "espn:315",
-          "name": "York City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "3891",
-          "espnId": "3891",
-          "provider": "espn",
-          "identity": "espn:3891",
-          "name": "Fleetwood Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880677",
-      "externalIds": {
-        "espn": "401880677",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880676",
-        "providerMatchId": "401880676",
-        "date": "2027-01-01T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "2731",
-          "espnId": "2731",
-          "provider": "espn",
-          "identity": "espn:2731",
-          "name": "Accrington Stanley",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2731.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2731.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "302",
-          "espnId": "302",
-          "provider": "espn",
-          "identity": "espn:302",
-          "name": "Shrewsbury Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/302.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/302.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880676",
-      "externalIds": {
-        "espn": "401880676",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880675",
-        "providerMatchId": "401880675",
-        "date": "2027-01-01T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "339",
-          "espnId": "339",
-          "provider": "espn",
-          "identity": "espn:339",
-          "name": "Colchester United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/339.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "402",
-          "espnId": "402",
-          "provider": "espn",
-          "identity": "espn:402",
-          "name": "Rotherham United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/402.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880675",
-      "externalIds": {
-        "espn": "401880675",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880674",
-        "providerMatchId": "401880674",
-        "date": "2027-01-01T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "396",
-          "espnId": "396",
-          "provider": "espn",
-          "identity": "espn:396",
-          "name": "Crewe Alexandra",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/396.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "332",
-          "espnId": "332",
-          "provider": "espn",
-          "identity": "espn:332",
-          "name": "Oldham Athletic",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/332.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/332.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880674",
-      "externalIds": {
-        "espn": "401880674",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880672",
-        "providerMatchId": "401880672",
-        "date": "2027-01-01T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "386",
-          "espnId": "386",
-          "provider": "espn",
-          "identity": "espn:386",
-          "name": "Grimsby Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/386.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "345",
-          "espnId": "345",
-          "provider": "espn",
-          "identity": "espn:345",
-          "name": "Tranmere Rovers",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/345.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/345.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880672",
-      "externalIds": {
-        "espn": "401880672",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880671",
-        "providerMatchId": "401880671",
-        "date": "2027-01-01T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "635",
-          "espnId": "635",
-          "provider": "espn",
-          "identity": "espn:635",
-          "name": "Newport County",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/635.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "280",
-          "espnId": "280",
-          "provider": "espn",
-          "identity": "espn:280",
-          "name": "Barnet",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/280.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880671",
-      "externalIds": {
-        "espn": "401880671",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880669",
-        "providerMatchId": "401880669",
-        "date": "2027-01-01T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "348",
-          "espnId": "348",
-          "provider": "espn",
-          "identity": "espn:348",
-          "name": "Port Vale",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/348.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "3891",
-          "espnId": "3891",
-          "provider": "espn",
-          "identity": "espn:3891",
-          "name": "Fleetwood Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3891.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880669",
-      "externalIds": {
-        "espn": "401880669",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880668",
-        "providerMatchId": "401880668",
-        "date": "2027-01-01T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "303",
-          "espnId": "303",
-          "provider": "espn",
-          "identity": "espn:303",
-          "name": "Rochdale",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/303.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/303.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "343",
-          "espnId": "343",
-          "provider": "espn",
-          "identity": "espn:343",
-          "name": "Chesterfield",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/343.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/343.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880668",
-      "externalIds": {
-        "espn": "401880668",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880667",
-        "providerMatchId": "401880667",
-        "date": "2027-01-01T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "341",
-          "espnId": "341",
-          "provider": "espn",
-          "identity": "espn:341",
-          "name": "Swindon Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/341.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/341.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "2594",
-          "espnId": "2594",
-          "provider": "espn",
-          "identity": "espn:2594",
-          "name": "Crawley Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2594.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2594.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880667",
-      "externalIds": {
-        "espn": "401880667",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880666",
-        "providerMatchId": "401880666",
-        "date": "2027-01-01T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "401",
-          "espnId": "401",
-          "provider": "espn",
-          "identity": "espn:401",
-          "name": "Walsall",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/401.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/401.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "320",
-          "espnId": "320",
-          "provider": "espn",
-          "identity": "espn:320",
-          "name": "Cheltenham Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/320.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/320.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880666",
-      "externalIds": {
-        "espn": "401880666",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880665",
-        "providerMatchId": "401880665",
-        "date": "2027-01-01T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "315",
-          "espnId": "315",
-          "provider": "espn",
-          "identity": "espn:315",
-          "name": "York City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/315.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "4703",
-          "espnId": "4703",
-          "provider": "espn",
-          "identity": "espn:4703",
-          "name": "Salford City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4703.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4703.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880665",
-      "externalIds": {
-        "espn": "401880665",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882750",
-        "providerMatchId": "401882750",
-        "date": "2027-01-02T13:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "101",
-          "espnId": "101",
-          "provider": "espn",
-          "identity": "espn:101",
-          "name": "Rayo Vallecano",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "1068",
-          "espnId": "1068",
-          "provider": "espn",
-          "identity": "espn:1068",
-          "name": "Atlético Madrid",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882750",
-      "externalIds": {
-        "espn": "401882750",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880673",
-        "providerMatchId": "401880673",
-        "date": "2027-01-02T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "389",
-          "espnId": "389",
-          "provider": "espn",
-          "identity": "espn:389",
-          "name": "Gillingham",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/389.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/389.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "324",
-          "espnId": "324",
-          "provider": "espn",
-          "identity": "espn:324",
-          "name": "Exeter City",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/324.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880673",
-      "externalIds": {
-        "espn": "401880673",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-eng.4-401880670",
-        "providerMatchId": "401880670",
-        "date": "2027-01-02T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "353",
-          "espnId": "353",
-          "provider": "espn",
-          "identity": "espn:353",
-          "name": "Northampton Town",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/353.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/353.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "308",
-          "espnId": "308",
-          "provider": "espn",
-          "identity": "espn:308",
-          "name": "Bristol Rovers",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/308.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/308.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:eng.4",
-        "name": "الدوري الإنجليزي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401880670",
-      "externalIds": {
-        "espn": "401880670",
-        "espn-league": "eng.4"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-fifa.friendly-401931515",
-        "providerMatchId": "401931515",
-        "date": "2027-01-02T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "655",
-          "espnId": "655",
-          "provider": "espn",
-          "identity": "espn:655",
-          "name": "Saudi Arabia",
-          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/ksa.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/countries/500/ksa.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "2917",
-          "espnId": "2917",
-          "provider": "espn",
-          "identity": "espn:2917",
-          "name": "Jordan",
-          "logo": "https://a.espncdn.com/i/teamlogos/countries/500/jor.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/countries/500/jor.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:fifa.friendly",
-        "name": "مباريات دولية ودية",
-        "logo": null
-      },
-      "competitionType": "international-team",
-      "source": "espn",
-      "externalId": "401931515",
-      "externalIds": {
-        "espn": "401931515",
-        "espn-league": "fifa.friendly"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882753",
-        "providerMatchId": "401882753",
-        "date": "2027-01-02T15:15Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "1538",
-          "espnId": "1538",
-          "provider": "espn",
-          "identity": "espn:1538",
-          "name": "Levante",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "94",
-          "espnId": "94",
-          "provider": "espn",
-          "identity": "espn:94",
-          "name": "Valencia",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882753",
-      "externalIds": {
-        "espn": "401882753",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882748",
-        "providerMatchId": "401882748",
-        "date": "2027-01-02T17:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "89",
-          "espnId": "89",
-          "provider": "espn",
-          "identity": "espn:89",
-          "name": "Real Sociedad",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "97",
-          "espnId": "97",
-          "provider": "espn",
-          "identity": "espn:97",
-          "name": "Osasuna",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882748",
-      "externalIds": {
-        "espn": "401882748",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882754",
-        "providerMatchId": "401882754",
-        "date": "2027-01-02T20:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "88",
-          "espnId": "88",
-          "provider": "espn",
-          "identity": "espn:88",
-          "name": "Espanyol",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "83",
-          "espnId": "83",
-          "provider": "espn",
-          "identity": "espn:83",
-          "name": "Barcelona",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882754",
-      "externalIds": {
-        "espn": "401882754",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882747",
-        "providerMatchId": "401882747",
-        "date": "2027-01-03T13:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "102",
-          "espnId": "102",
-          "provider": "espn",
-          "identity": "espn:102",
-          "name": "Villarreal",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "243",
-          "espnId": "243",
-          "provider": "espn",
-          "identity": "espn:243",
-          "name": "Sevilla",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882747",
-      "externalIds": {
-        "espn": "401882747",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882749",
-        "providerMatchId": "401882749",
-        "date": "2027-01-03T15:15Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "86",
-          "espnId": "86",
-          "provider": "espn",
-          "identity": "espn:86",
-          "name": "Real Madrid",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "2922",
-          "espnId": "2922",
-          "provider": "espn",
-          "identity": "espn:2922",
-          "name": "Getafe",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882749",
-      "externalIds": {
-        "espn": "401882749",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882752",
-        "providerMatchId": "401882752",
-        "date": "2027-01-03T17:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "99",
-          "espnId": "99",
-          "provider": "espn",
-          "identity": "espn:99",
-          "name": "Málaga",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "3751",
-          "espnId": "3751",
-          "provider": "espn",
-          "identity": "espn:3751",
-          "name": "Elche",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882752",
-      "externalIds": {
-        "espn": "401882752",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882751",
-        "providerMatchId": "401882751",
-        "date": "2027-01-03T17:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "87",
-          "espnId": "87",
-          "provider": "espn",
-          "identity": "espn:87",
-          "name": "Racing Santander",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "93",
-          "espnId": "93",
-          "provider": "espn",
-          "identity": "espn:93",
-          "name": "Athletic Club",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882751",
-      "externalIds": {
-        "espn": "401882751",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882755",
-        "providerMatchId": "401882755",
-        "date": "2027-01-03T20:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "85",
-          "espnId": "85",
-          "provider": "espn",
-          "identity": "espn:85",
-          "name": "Celta Vigo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "90",
-          "espnId": "90",
-          "provider": "espn",
-          "identity": "espn:90",
-          "name": "Deportivo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401882755",
-      "externalIds": {
-        "espn": "401882755",
-        "espn-league": "esp.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-esp.1-401882756",
-        "providerMatchId": "401882756",
-        "date": "2027-01-04T20:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "244",
-          "espnId": "244",
-          "provider": "espn",
-          "identity": "espn:244",
-          "name": "Real Betis",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
+          "identity": "espn:131556",
+          "name": "TBD Home",
+          "logo": "https://ui-avatars.com/api/?name=TBD%20Home&length=1&size=128&background=07100d&color=ffffff&bold=true&format=svg",
+          "logoPath": "https://ui-avatars.com/api/?name=TBD%20Home&length=1&size=128&background=07100d&color=ffffff&bold=true&format=svg",
+          "logoSource": "UI Avatars",
+          "logoQuality": "avatar"
         },
         "away": {
-          "id": "96",
-          "espnId": "96",
+          "id": "131554",
+          "espnId": "131554",
           "provider": "espn",
-          "identity": "espn:96",
-          "name": "Alavés",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
+          "identity": "espn:131554",
+          "name": "TBD Away",
+          "logo": "https://ui-avatars.com/api/?name=TBD%20Away&length=1&size=128&background=07100d&color=ffffff&bold=true&format=svg",
+          "logoPath": "https://ui-avatars.com/api/?name=TBD%20Away&length=1&size=128&background=07100d&color=ffffff&bold=true&format=svg",
+          "logoSource": "UI Avatars",
+          "logoQuality": "avatar"
         }
       },
       "goals": {
@@ -30502,16 +25395,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:esp.1",
-        "name": "الدوري الإسباني",
+        "id": "espn:usa.1",
+        "name": "الدوري الأمريكي MLS",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401882756",
+      "externalId": "401938809",
       "externalIds": {
-        "espn": "401882756",
-        "espn-league": "esp.1"
+        "espn": "401938809",
+        "espn-league": "usa.1"
       },
       "details": {
         "events": [],
