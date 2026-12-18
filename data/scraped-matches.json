@@ -1,10 +1,10 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-18T12:43:43.548Z",
+  "updatedAt": "2026-12-18T18:54:17.300Z",
   "source": "football-data.org + ESPN + OpenFootball + TheSportsDB enrichment",
   "coverageWindow": {
-    "from": "2026-12-16T12:43:15.813Z",
-    "to": "2026-12-18T12:43:15.813Z"
+    "from": "2026-12-16T18:53:41.575Z",
+    "to": "2026-12-18T18:53:41.575Z"
   },
   "sourcePolicy": {
     "primary": "football-data.org",
@@ -35,7 +35,7 @@
         "endDate": "2027-06-01T03:59Z",
         "displayName": "2026-27 English Premier League"
       },
-      "updatedAt": "2026-12-18T12:43:35.201Z",
+      "updatedAt": "2026-12-18T18:54:08.261Z",
       "groups": [
         {
           "name": "2026-27 English Premier League",
@@ -1904,7 +1904,7 @@
         "endDate": "2027-07-01T03:59Z",
         "displayName": "2026-27 Italian Serie A"
       },
-      "updatedAt": "2026-12-18T12:43:35.282Z",
+      "updatedAt": "2026-12-18T18:54:08.357Z",
       "groups": [
         {
           "name": "2026-2027 Italian Serie A",
@@ -4526,7 +4526,7 @@
         "endDate": "2027-07-01T03:59Z",
         "displayName": "2026-27 Turkish Super Lig"
       },
-      "updatedAt": "2026-12-17T19:00:13.274Z",
+      "updatedAt": "2026-12-18T18:54:08.578Z",
       "groups": [
         {
           "name": "2026/2027 Turkish Super Lig",
@@ -4852,7 +4852,7 @@
         "endDate": "2027-07-01T03:59Z",
         "displayName": "2026-27 Greek Super League"
       },
-      "updatedAt": "2026-12-17T19:00:13.329Z",
+      "updatedAt": "2026-12-18T18:54:08.625Z",
       "groups": [
         {
           "name": "2026-27 Greek Super League",
@@ -5110,7 +5110,7 @@
         "endDate": "2027-06-01T03:59Z",
         "displayName": "2026-27 Scottish Championship"
       },
-      "updatedAt": "2026-12-17T19:00:13.386Z",
+      "updatedAt": "2026-12-18T18:54:08.712Z",
       "groups": [
         {
           "name": "2026-2027 Scottish Championship",
@@ -6702,7 +6702,7 @@
         "endDate": "2027-06-01T03:59Z",
         "displayName": "2026-27 Spanish LALIGA"
       },
-      "updatedAt": "2026-12-18T12:43:35.230Z",
+      "updatedAt": "2026-12-18T18:54:08.280Z",
       "groups": [
         {
           "name": "2026-27 LALIGA",
@@ -9602,7 +9602,7 @@
         "endDate": "2027-06-01T03:59Z",
         "displayName": "2026-27 French Ligue 1"
       },
-      "updatedAt": "2026-12-18T12:43:35.333Z",
+      "updatedAt": "2026-12-18T18:54:08.378Z",
       "groups": [
         {
           "name": "French Ligue 1 2026-27",
@@ -11178,7 +11178,7 @@
         "endDate": "2027-07-01T03:59Z",
         "displayName": "2026-27 German Bundesliga"
       },
-      "updatedAt": "2026-12-18T12:43:35.253Z",
+      "updatedAt": "2026-12-18T18:54:08.303Z",
       "groups": [
         {
           "name": "2026-27 German Bundesliga",
@@ -15408,2388 +15408,23 @@
   },
   "counts": {
     "footballData": 0,
-    "espn": 120,
-    "espnFreshRun": 94,
-    "espnRetained": 26,
-    "espnFutureRotationGroup": 6,
-    "openfootball": 2,
-    "openfootballWorld": 2,
+    "espn": 119,
+    "espnFreshRun": 91,
+    "espnRetained": 28,
+    "espnFutureRotationGroup": 9,
+    "openfootball": 0,
+    "openfootballWorld": 0,
     "openfoot": 0,
     "openfootLogosEnriched": 0,
     "openfootLogoSearches": 0,
-    "total": 96,
+    "total": 93,
     "theSportsDbEnriched": 1,
-    "standingsRefreshed": 9,
-    "standingsRotationGroup": 6,
+    "standingsRefreshed": 8,
+    "standingsRotationGroup": 9,
     "standingsLeagues": 41
   },
-  "matchCount": 96,
+  "matchCount": 93,
   "leagues": [
-    {
-      "id": "openfootball-world:africa-ghana-2000-gh1",
-      "name": "2000_gh1",
-      "region": "أفريقيا",
-      "season": "2000",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2000_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2000-01-eg1",
-      "name": "2000-01_eg1",
-      "region": "أفريقيا",
-      "season": "2000-01",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2000-01_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2001-02-eg1",
-      "name": "2001-02_eg1",
-      "region": "أفريقيا",
-      "season": "2001-02",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2001-02_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2002-gh1",
-      "name": "2002_gh1",
-      "region": "أفريقيا",
-      "season": "2002",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2002_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2002-03-eg1",
-      "name": "2002-03_eg1",
-      "region": "أفريقيا",
-      "season": "2002-03",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2002-03_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2003-gh1",
-      "name": "2003_gh1",
-      "region": "أفريقيا",
-      "season": "2003",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2003_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2003-ng1",
-      "name": "2003_ng1",
-      "region": "أفريقيا",
-      "season": "2003",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2003_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2003-04-eg1",
-      "name": "2003-04_eg1",
-      "region": "أفريقيا",
-      "season": "2003-04",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2003-04_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2004-ng1",
-      "name": "2004_ng1",
-      "region": "أفريقيا",
-      "season": "2004",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2004_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2004-05-eg1",
-      "name": "2004-05_eg1",
-      "region": "أفريقيا",
-      "season": "2004-05",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2004-05_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2005-gh1",
-      "name": "2005_gh1",
-      "region": "أفريقيا",
-      "season": "2005",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2005_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2005-mls",
-      "name": "2005_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2005",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2005_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2005-ng1",
-      "name": "2005_ng1",
-      "region": "أفريقيا",
-      "season": "2005",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2005_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2005-06-eg1",
-      "name": "2005-06_eg1",
-      "region": "أفريقيا",
-      "season": "2005-06",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2005-06_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2006-mls",
-      "name": "2006_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2006",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2006_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2006-07-eg1",
-      "name": "2006-07_eg1",
-      "region": "أفريقيا",
-      "season": "2006-07",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2006-07_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2006-07-gh1",
-      "name": "2006-07_gh1",
-      "region": "أفريقيا",
-      "season": "2006-07",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2006-07_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2007-mls",
-      "name": "2007_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2007",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2007_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2007-08-eg1",
-      "name": "2007-08_eg1",
-      "region": "أفريقيا",
-      "season": "2007-08",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2007-08_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2007-08-gh1",
-      "name": "2007-08_gh1",
-      "region": "أفريقيا",
-      "season": "2007-08",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2007-08_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2007-08-ng1",
-      "name": "2007-08_ng1",
-      "region": "أفريقيا",
-      "season": "2007-08",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2007-08_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2008-mls",
-      "name": "2008_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2008",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2008_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2008-09-eg1",
-      "name": "2008-09_eg1",
-      "region": "أفريقيا",
-      "season": "2008-09",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2008-09_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2008-09-gh1",
-      "name": "2008-09_gh1",
-      "region": "أفريقيا",
-      "season": "2008-09",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2008-09_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2008-09-ng1",
-      "name": "2008-09_ng1",
-      "region": "أفريقيا",
-      "season": "2008-09",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2008-09_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2009-mls",
-      "name": "2009_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2009",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2009_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2009-10-eg1",
-      "name": "2009-10_eg1",
-      "region": "أفريقيا",
-      "season": "2009-10",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2009-10_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2009-10-gh1",
-      "name": "2009-10_gh1",
-      "region": "أفريقيا",
-      "season": "2009-10",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2009-10_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2009-10-ng1",
-      "name": "2009-10_ng1",
-      "region": "أفريقيا",
-      "season": "2009-10",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2009-10_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2010-mls",
-      "name": "2010_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2010",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2010_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-champions-league-2010-11-concacafcl",
-      "name": "2010-11_concacafcl",
-      "region": "أمريكا الشمالية",
-      "season": "2010-11",
-      "source": "openfootball-world",
-      "file": "north-america/champions-league/2010-11_concacafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2010-11-mx1",
-      "name": "2010-11_mx1",
-      "region": "أمريكا الشمالية",
-      "season": "2010-11",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2010-11_mx1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2010-11-mx2ascenso",
-      "name": "2010-11_mx2ascenso",
-      "region": "أمريكا الشمالية",
-      "season": "2010-11",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2010-11_mx2ascenso.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2010-11-ng1",
-      "name": "2010-11_ng1",
-      "region": "أفريقيا",
-      "season": "2010-11",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2010-11_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2011-mls",
-      "name": "2011_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2011",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2011_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-champions-league-2011-12-concacafcl",
-      "name": "2011-12_concacafcl",
-      "region": "أمريكا الشمالية",
-      "season": "2011-12",
-      "source": "openfootball-world",
-      "file": "north-america/champions-league/2011-12_concacafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2011-12-mx1",
-      "name": "2011-12_mx1",
-      "region": "أمريكا الشمالية",
-      "season": "2011-12",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2011-12_mx1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2011-12-mx2ascenso",
-      "name": "2011-12_mx2ascenso",
-      "region": "أمريكا الشمالية",
-      "season": "2011-12",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2011-12_mx2ascenso.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2011-12-ng1",
-      "name": "2011-12_ng1",
-      "region": "أفريقيا",
-      "season": "2011-12",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2011-12_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2012-mls",
-      "name": "2012_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2012",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2012_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-champions-league-2012-13-concacafcl",
-      "name": "2012-13_concacafcl",
-      "region": "أمريكا الشمالية",
-      "season": "2012-13",
-      "source": "openfootball-world",
-      "file": "north-america/champions-league/2012-13_concacafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2012-13-gh1",
-      "name": "2012-13_gh1",
-      "region": "أفريقيا",
-      "season": "2012-13",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2012-13_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2012-13-mx1",
-      "name": "2012-13_mx1",
-      "region": "أمريكا الشمالية",
-      "season": "2012-13",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2012-13_mx1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2012-13-mx2ascenso",
-      "name": "2012-13_mx2ascenso",
-      "region": "أمريكا الشمالية",
-      "season": "2012-13",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2012-13_mx2ascenso.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2012-13-ng1",
-      "name": "2012-13_ng1",
-      "region": "أفريقيا",
-      "season": "2012-13",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2012-13_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2013-mls",
-      "name": "2013_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2013",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2013_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-champions-league-2013-14-concacafcl",
-      "name": "2013-14_concacafcl",
-      "region": "أمريكا الشمالية",
-      "season": "2013-14",
-      "source": "openfootball-world",
-      "file": "north-america/champions-league/2013-14_concacafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2013-14-eg1",
-      "name": "2013-14_eg1",
-      "region": "أفريقيا",
-      "season": "2013-14",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2013-14_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2013-14-gh1",
-      "name": "2013-14_gh1",
-      "region": "أفريقيا",
-      "season": "2013-14",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2013-14_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2013-14-mx1",
-      "name": "2013-14_mx1",
-      "region": "أمريكا الشمالية",
-      "season": "2013-14",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2013-14_mx1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2013-14-mx2ascenso",
-      "name": "2013-14_mx2ascenso",
-      "region": "أمريكا الشمالية",
-      "season": "2013-14",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2013-14_mx2ascenso.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2013-14-ng1",
-      "name": "2013-14_ng1",
-      "region": "أفريقيا",
-      "season": "2013-14",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2013-14_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2014-mls",
-      "name": "2014_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2014",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2014_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-champions-league-2014-15-concacafcl",
-      "name": "2014-15_concacafcl",
-      "region": "أمريكا الشمالية",
-      "season": "2014-15",
-      "source": "openfootball-world",
-      "file": "north-america/champions-league/2014-15_concacafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2014-15-eg1",
-      "name": "2014-15_eg1",
-      "region": "أفريقيا",
-      "season": "2014-15",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2014-15_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2014-15-mx1",
-      "name": "2014-15_mx1",
-      "region": "أمريكا الشمالية",
-      "season": "2014-15",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2014-15_mx1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2014-15-mx2ascenso",
-      "name": "2014-15_mx2ascenso",
-      "region": "أمريكا الشمالية",
-      "season": "2014-15",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2014-15_mx2ascenso.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2014-15-ng1",
-      "name": "2014-15_ng1",
-      "region": "أفريقيا",
-      "season": "2014-15",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2014-15_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2015-gh1",
-      "name": "2015_gh1",
-      "region": "أفريقيا",
-      "season": "2015",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2015_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2015-mls",
-      "name": "2015_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2015",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2015_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-champions-league-2015-16-concacafcl",
-      "name": "2015-16_concacafcl",
-      "region": "أمريكا الشمالية",
-      "season": "2015-16",
-      "source": "openfootball-world",
-      "file": "north-america/champions-league/2015-16_concacafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2015-16-eg1",
-      "name": "2015-16_eg1",
-      "region": "أفريقيا",
-      "season": "2015-16",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2015-16_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2015-16-mx1",
-      "name": "2015-16_mx1",
-      "region": "أمريكا الشمالية",
-      "season": "2015-16",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2015-16_mx1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2015-16-mx2ascenso",
-      "name": "2015-16_mx2ascenso",
-      "region": "أمريكا الشمالية",
-      "season": "2015-16",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2015-16_mx2ascenso.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2015-16-ng1",
-      "name": "2015-16_ng1",
-      "region": "أفريقيا",
-      "season": "2015-16",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2015-16_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2016-gh1",
-      "name": "2016_gh1",
-      "region": "أفريقيا",
-      "season": "2016",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2016_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2016-mls",
-      "name": "2016_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2016",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2016_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-champions-league-2016-17-concacafcl",
-      "name": "2016-17_concacafcl",
-      "region": "أمريكا الشمالية",
-      "season": "2016-17",
-      "source": "openfootball-world",
-      "file": "north-america/champions-league/2016-17_concacafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2016-17-eg1",
-      "name": "2016-17_eg1",
-      "region": "أفريقيا",
-      "season": "2016-17",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2016-17_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2016-17-mx1",
-      "name": "2016-17_mx1",
-      "region": "أمريكا الشمالية",
-      "season": "2016-17",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2016-17_mx1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2016-17-mx2ascenso",
-      "name": "2016-17_mx2ascenso",
-      "region": "أمريكا الشمالية",
-      "season": "2016-17",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2016-17_mx2ascenso.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2016-17-ng1",
-      "name": "2016-17_ng1",
-      "region": "أفريقيا",
-      "season": "2016-17",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2016-17_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2017-gh1",
-      "name": "2017_gh1",
-      "region": "أفريقيا",
-      "season": "2017",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2017_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2017-mls",
-      "name": "2017_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2017",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2017_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2017-18-eg1",
-      "name": "2017-18_eg1",
-      "region": "أفريقيا",
-      "season": "2017-18",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2017-18_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2017-18-mx1",
-      "name": "2017-18_mx1",
-      "region": "أمريكا الشمالية",
-      "season": "2017-18",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2017-18_mx1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2017-18-mx2ascenso",
-      "name": "2017-18_mx2ascenso",
-      "region": "أمريكا الشمالية",
-      "season": "2017-18",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2017-18_mx2ascenso.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2017-18-ng1",
-      "name": "2017-18_ng1",
-      "region": "أفريقيا",
-      "season": "2017-18",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2017-18_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2017-18-ng2",
-      "name": "2017-18_ng2",
-      "region": "أفريقيا",
-      "season": "2017-18",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2017-18_ng2.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-china-2018-cn1",
-      "name": "2018_cn1",
-      "region": "آسيا",
-      "season": "2018",
-      "source": "openfootball-world",
-      "file": "asia/china/2018_cn1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-champions-league-2018-concacafcl",
-      "name": "2018_concacafcl",
-      "region": "أمريكا الشمالية",
-      "season": "2018",
-      "source": "openfootball-world",
-      "file": "north-america/champions-league/2018_concacafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2018-mls",
-      "name": "2018_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2018",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2018_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:pacific-australia-2018-19-au1",
-      "name": "2018-19_au1",
-      "region": "المحيط الهادئ",
-      "season": "2018-19",
-      "source": "openfootball-world",
-      "file": "pacific/australia/2018-19_au1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2018-19-eg1",
-      "name": "2018-19_eg1",
-      "region": "أفريقيا",
-      "season": "2018-19",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2018-19_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2018-19-mx1",
-      "name": "2018-19_mx1",
-      "region": "أمريكا الشمالية",
-      "season": "2018-19",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2018-19_mx1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2018-19-mx2ascenso",
-      "name": "2018-19_mx2ascenso",
-      "region": "أمريكا الشمالية",
-      "season": "2018-19",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2018-19_mx2ascenso.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2018-19-ng1",
-      "name": "2018-19_ng1",
-      "region": "أفريقيا",
-      "season": "2018-19",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2018-19_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2018-19-ng2",
-      "name": "2018-19_ng2",
-      "region": "أفريقيا",
-      "season": "2018-19",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2018-19_ng2.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-china-2019-cn1",
-      "name": "2019_cn1",
-      "region": "آسيا",
-      "season": "2019",
-      "source": "openfootball-world",
-      "file": "asia/china/2019_cn1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-champions-league-2019-concacafcl",
-      "name": "2019_concacafcl",
-      "region": "أمريكا الشمالية",
-      "season": "2019",
-      "source": "openfootball-world",
-      "file": "north-america/champions-league/2019_concacafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2019-gh1",
-      "name": "2019_gh1",
-      "region": "أفريقيا",
-      "season": "2019",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2019_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-japan-2019-jp1",
-      "name": "2019_jp1",
-      "region": "آسيا",
-      "season": "2019",
-      "source": "openfootball-world",
-      "file": "asia/japan/2019_jp1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2019-mls",
-      "name": "2019_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2019",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2019_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:pacific-australia-2019-20-au1",
-      "name": "2019-20_au1",
-      "region": "المحيط الهادئ",
-      "season": "2019-20",
-      "source": "openfootball-world",
-      "file": "pacific/australia/2019-20_au1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2019-20-eg1",
-      "name": "2019-20_eg1",
-      "region": "أفريقيا",
-      "season": "2019-20",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2019-20_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2019-20-mx1",
-      "name": "2019-20_mx1",
-      "region": "أمريكا الشمالية",
-      "season": "2019-20",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2019-20_mx1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2019-20-mx2ascenso",
-      "name": "2019-20_mx2ascenso",
-      "region": "أمريكا الشمالية",
-      "season": "2019-20",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2019-20_mx2ascenso.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-china-2020-cn1",
-      "name": "2020_cn1",
-      "region": "آسيا",
-      "season": "2020",
-      "source": "openfootball-world",
-      "file": "asia/china/2020_cn1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-champions-league-2020-concacafcl",
-      "name": "2020_concacafcl",
-      "region": "أمريكا الشمالية",
-      "season": "2020",
-      "source": "openfootball-world",
-      "file": "north-america/champions-league/2020_concacafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-japan-2020-jp1",
-      "name": "2020_jp1",
-      "region": "آسيا",
-      "season": "2020",
-      "source": "openfootball-world",
-      "file": "asia/japan/2020_jp1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2020-mls",
-      "name": "2020_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2020",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2020_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:pacific-australia-2020-21-au1",
-      "name": "2020-21_au1",
-      "region": "المحيط الهادئ",
-      "season": "2020-21",
-      "source": "openfootball-world",
-      "file": "pacific/australia/2020-21_au1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2020-21-eg1",
-      "name": "2020-21_eg1",
-      "region": "أفريقيا",
-      "season": "2020-21",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2020-21_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2020-21-gh1",
-      "name": "2020-21_gh1",
-      "region": "أفريقيا",
-      "season": "2020-21",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2020-21_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2020-21-mx1",
-      "name": "2020-21_mx1",
-      "region": "أمريكا الشمالية",
-      "season": "2020-21",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2020-21_mx1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2020-21-mx2expansion",
-      "name": "2020-21_mx2expansion",
-      "region": "أمريكا الشمالية",
-      "season": "2020-21",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2020-21_mx2expansion.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2020-21-ng1",
-      "name": "2020-21_ng1",
-      "region": "أفريقيا",
-      "season": "2020-21",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2020-21_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2020-21-ng2",
-      "name": "2020-21_ng2",
-      "region": "أفريقيا",
-      "season": "2020-21",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2020-21_ng2.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-senegal-2020-21-sn1",
-      "name": "2020-21_sn1",
-      "region": "أفريقيا",
-      "season": "2020-21",
-      "source": "openfootball-world",
-      "file": "africa/senegal/2020-21_sn1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-tanzania-2020-21-tz1",
-      "name": "2020-21_tz1",
-      "region": "أفريقيا",
-      "season": "2020-21",
-      "source": "openfootball-world",
-      "file": "africa/tanzania/2020-21_tz1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-china-2021-cn1",
-      "name": "2021_cn1",
-      "region": "آسيا",
-      "season": "2021",
-      "source": "openfootball-world",
-      "file": "asia/china/2021_cn1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-champions-league-2021-concacafcl",
-      "name": "2021_concacafcl",
-      "region": "أمريكا الشمالية",
-      "season": "2021",
-      "source": "openfootball-world",
-      "file": "north-america/champions-league/2021_concacafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-japan-2021-jp1",
-      "name": "2021_jp1",
-      "region": "آسيا",
-      "season": "2021",
-      "source": "openfootball-world",
-      "file": "asia/japan/2021_jp1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2021-mls",
-      "name": "2021_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2021",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2021_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:pacific-australia-2021-22-au1",
-      "name": "2021-22_au1",
-      "region": "المحيط الهادئ",
-      "season": "2021-22",
-      "source": "openfootball-world",
-      "file": "pacific/australia/2021-22_au1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2021-22-eg1",
-      "name": "2021-22_eg1",
-      "region": "أفريقيا",
-      "season": "2021-22",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2021-22_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2021-22-gh1",
-      "name": "2021-22_gh1",
-      "region": "أفريقيا",
-      "season": "2021-22",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2021-22_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2021-22-mx1",
-      "name": "2021-22_mx1",
-      "region": "أمريكا الشمالية",
-      "season": "2021-22",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2021-22_mx1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2021-22-mx2expansion",
-      "name": "2021-22_mx2expansion",
-      "region": "أمريكا الشمالية",
-      "season": "2021-22",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2021-22_mx2expansion.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2021-22-ng1",
-      "name": "2021-22_ng1",
-      "region": "أفريقيا",
-      "season": "2021-22",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2021-22_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2021-22-ng2",
-      "name": "2021-22_ng2",
-      "region": "أفريقيا",
-      "season": "2021-22",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2021-22_ng2.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-rwanda-2021-22-rw1",
-      "name": "2021-22_rw1",
-      "region": "أفريقيا",
-      "season": "2021-22",
-      "source": "openfootball-world",
-      "file": "africa/rwanda/2021-22_rw1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-senegal-2021-22-sn1",
-      "name": "2021-22_sn1",
-      "region": "أفريقيا",
-      "season": "2021-22",
-      "source": "openfootball-world",
-      "file": "africa/senegal/2021-22_sn1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-tanzania-2021-22-tz1",
-      "name": "2021-22_tz1",
-      "region": "أفريقيا",
-      "season": "2021-22",
-      "source": "openfootball-world",
-      "file": "africa/tanzania/2021-22_tz1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-zambia-2021-22-zm1",
-      "name": "2021-22_zm1",
-      "region": "أفريقيا",
-      "season": "2021-22",
-      "source": "openfootball-world",
-      "file": "africa/zambia/2021-22_zm1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-zimbabwe-2021-22-zw1",
-      "name": "2021-22_zw1",
-      "region": "أفريقيا",
-      "season": "2021-22",
-      "source": "openfootball-world",
-      "file": "africa/zimbabwe/2021-22_zw1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-china-2022-cn1",
-      "name": "2022_cn1",
-      "region": "آسيا",
-      "season": "2022",
-      "source": "openfootball-world",
-      "file": "asia/china/2022_cn1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-champions-league-2022-concacafcl",
-      "name": "2022_concacafcl",
-      "region": "أمريكا الشمالية",
-      "season": "2022",
-      "source": "openfootball-world",
-      "file": "north-america/champions-league/2022_concacafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-japan-2022-jp1",
-      "name": "2022_jp1",
-      "region": "آسيا",
-      "season": "2022",
-      "source": "openfootball-world",
-      "file": "asia/japan/2022_jp1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2022-mls",
-      "name": "2022_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2022",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2022_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:pacific-australia-2022-23-au1",
-      "name": "2022-23_au1",
-      "region": "المحيط الهادئ",
-      "season": "2022-23",
-      "source": "openfootball-world",
-      "file": "pacific/australia/2022-23_au1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2022-23-eg1",
-      "name": "2022-23_eg1",
-      "region": "أفريقيا",
-      "season": "2022-23",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2022-23_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2022-23-gh1",
-      "name": "2022-23_gh1",
-      "region": "أفريقيا",
-      "season": "2022-23",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2022-23_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-kenya-2022-23-ke1",
-      "name": "2022-23_ke1",
-      "region": "أفريقيا",
-      "season": "2022-23",
-      "source": "openfootball-world",
-      "file": "africa/kenya/2022-23_ke1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2022-23-mx1",
-      "name": "2022-23_mx1",
-      "region": "أمريكا الشمالية",
-      "season": "2022-23",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2022-23_mx1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2022-23-mx2expansion",
-      "name": "2022-23_mx2expansion",
-      "region": "أمريكا الشمالية",
-      "season": "2022-23",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2022-23_mx2expansion.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2022-23-ng1",
-      "name": "2022-23_ng1",
-      "region": "أفريقيا",
-      "season": "2022-23",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2022-23_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2022-23-ng2",
-      "name": "2022-23_ng2",
-      "region": "أفريقيا",
-      "season": "2022-23",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2022-23_ng2.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-rwanda-2022-23-rw1",
-      "name": "2022-23_rw1",
-      "region": "أفريقيا",
-      "season": "2022-23",
-      "source": "openfootball-world",
-      "file": "africa/rwanda/2022-23_rw1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-senegal-2022-23-sn1",
-      "name": "2022-23_sn1",
-      "region": "أفريقيا",
-      "season": "2022-23",
-      "source": "openfootball-world",
-      "file": "africa/senegal/2022-23_sn1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-african-football-league-2023-afl",
-      "name": "2023_afl",
-      "region": "أفريقيا",
-      "season": "2023",
-      "source": "openfootball-world",
-      "file": "africa/african-football-league/2023_afl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-china-2023-cn1",
-      "name": "2023_cn1",
-      "region": "آسيا",
-      "season": "2023",
-      "source": "openfootball-world",
-      "file": "asia/china/2023_cn1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-champions-league-2023-concacafcl",
-      "name": "2023_concacafcl",
-      "region": "أمريكا الشمالية",
-      "season": "2023",
-      "source": "openfootball-world",
-      "file": "north-america/champions-league/2023_concacafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-japan-2023-jp1",
-      "name": "2023_jp1",
-      "region": "آسيا",
-      "season": "2023",
-      "source": "openfootball-world",
-      "file": "asia/japan/2023_jp1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-kazakhstan-2023-kz1",
-      "name": "2023_kz1",
-      "region": "آسيا",
-      "season": "2023",
-      "source": "openfootball-world",
-      "file": "asia/kazakhstan/2023_kz1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2023-mls",
-      "name": "2023_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2023",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2023_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-malawi-2023-mw1",
-      "name": "2023_mw1",
-      "region": "أفريقيا",
-      "season": "2023",
-      "source": "openfootball-world",
-      "file": "africa/malawi/2023_mw1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-zimbabwe-2023-zw1",
-      "name": "2023_zw1",
-      "region": "أفريقيا",
-      "season": "2023",
-      "source": "openfootball-world",
-      "file": "africa/zimbabwe/2023_zw1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:pacific-australia-2023-24-au1",
-      "name": "2023-24_au1",
-      "region": "المحيط الهادئ",
-      "season": "2023-24",
-      "source": "openfootball-world",
-      "file": "pacific/australia/2023-24_au1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-champions-league-2023-24-cafcl",
-      "name": "2023-24_cafcl",
-      "region": "أفريقيا",
-      "season": "2023-24",
-      "source": "openfootball-world",
-      "file": "africa/champions-league/2023-24_cafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-algeria-2023-24-dz1",
-      "name": "2023-24_dz1",
-      "region": "أفريقيا",
-      "season": "2023-24",
-      "source": "openfootball-world",
-      "file": "africa/algeria/2023-24_dz1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2023-24-eg1",
-      "name": "2023-24_eg1",
-      "region": "أفريقيا",
-      "season": "2023-24",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2023-24_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2023-24-gh1",
-      "name": "2023-24_gh1",
-      "region": "أفريقيا",
-      "season": "2023-24",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2023-24_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:middle-east-israel-2023-24-il1",
-      "name": "2023-24_il1",
-      "region": "الشرق الأوسط",
-      "season": "2023-24",
-      "source": "openfootball-world",
-      "file": "middle-east/israel/2023-24_il1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-kenya-2023-24-ke1",
-      "name": "2023-24_ke1",
-      "region": "أفريقيا",
-      "season": "2023-24",
-      "source": "openfootball-world",
-      "file": "africa/kenya/2023-24_ke1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-morocco-2023-24-ma1",
-      "name": "2023-24_ma1",
-      "region": "أفريقيا",
-      "season": "2023-24",
-      "source": "openfootball-world",
-      "file": "africa/morocco/2023-24_ma1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2023-24-mx1",
-      "name": "2023-24_mx1",
-      "region": "أمريكا الشمالية",
-      "season": "2023-24",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2023-24_mx1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2023-24-mx2expansion",
-      "name": "2023-24_mx2expansion",
-      "region": "أمريكا الشمالية",
-      "season": "2023-24",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2023-24_mx2expansion.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2023-24-ng1",
-      "name": "2023-24_ng1",
-      "region": "أفريقيا",
-      "season": "2023-24",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2023-24_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2023-24-ng2",
-      "name": "2023-24_ng2",
-      "region": "أفريقيا",
-      "season": "2023-24",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2023-24_ng2.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-rwanda-2023-24-rw1",
-      "name": "2023-24_rw1",
-      "region": "أفريقيا",
-      "season": "2023-24",
-      "source": "openfootball-world",
-      "file": "africa/rwanda/2023-24_rw1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-tanzania-2023-24-tz1",
-      "name": "2023-24_tz1",
-      "region": "أفريقيا",
-      "season": "2023-24",
-      "source": "openfootball-world",
-      "file": "africa/tanzania/2023-24_tz1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-uganda-2023-24-ug1",
-      "name": "2023-24_ug1",
-      "region": "أفريقيا",
-      "season": "2023-24",
-      "source": "openfootball-world",
-      "file": "africa/uganda/2023-24_ug1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-zambia-2023-24-zm1",
-      "name": "2023-24_zm1",
-      "region": "أفريقيا",
-      "season": "2023-24",
-      "source": "openfootball-world",
-      "file": "africa/zambia/2023-24_zm1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-china-2024-cn1",
-      "name": "2024_cn1",
-      "region": "آسيا",
-      "season": "2024",
-      "source": "openfootball-world",
-      "file": "asia/china/2024_cn1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-champions-league-2024-concacafcl",
-      "name": "2024_concacafcl",
-      "region": "أمريكا الشمالية",
-      "season": "2024",
-      "source": "openfootball-world",
-      "file": "north-america/champions-league/2024_concacafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-japan-2024-jp1",
-      "name": "2024_jp1",
-      "region": "آسيا",
-      "season": "2024",
-      "source": "openfootball-world",
-      "file": "asia/japan/2024_jp1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-kazakhstan-2024-kz1",
-      "name": "2024_kz1",
-      "region": "آسيا",
-      "season": "2024",
-      "source": "openfootball-world",
-      "file": "asia/kazakhstan/2024_kz1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2024-mls",
-      "name": "2024_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2024",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2024_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-malawi-2024-mw1",
-      "name": "2024_mw1",
-      "region": "أفريقيا",
-      "season": "2024",
-      "source": "openfootball-world",
-      "file": "africa/malawi/2024_mw1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-zimbabwe-2024-zw1",
-      "name": "2024_zw1",
-      "region": "أفريقيا",
-      "season": "2024",
-      "source": "openfootball-world",
-      "file": "africa/zimbabwe/2024_zw1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:pacific-australia-2024-25-au1",
-      "name": "2024-25_au1",
-      "region": "المحيط الهادئ",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "pacific/australia/2024-25_au1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-champions-league-2024-25-cafcl",
-      "name": "2024-25_cafcl",
-      "region": "أفريقيا",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "africa/champions-league/2024-25_cafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:central-america-costa-rica-2024-25-cr1",
-      "name": "2024-25_cr1",
-      "region": "أمريكا الوسطى",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "central-america/costa-rica/2024-25_cr1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-algeria-2024-25-dz1",
-      "name": "2024-25_dz1",
-      "region": "أفريقيا",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "africa/algeria/2024-25_dz1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-2024-25-eg1",
-      "name": "2024-25_eg1",
-      "region": "أفريقيا",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "africa/egypt/2024-25_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2024-25-gh1",
-      "name": "2024-25_gh1",
-      "region": "أفريقيا",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2024-25_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:middle-east-israel-2024-25-il1",
-      "name": "2024-25_il1",
-      "region": "الشرق الأوسط",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "middle-east/israel/2024-25_il1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:middle-east-israel-2024-25-il2",
-      "name": "2024-25_il2",
-      "region": "الشرق الأوسط",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "middle-east/israel/2024-25_il2.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:middle-east-israel-2024-25-ilcup",
-      "name": "2024-25_ilcup",
-      "region": "الشرق الأوسط",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "middle-east/israel/2024-25_ilcup.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-kenya-2024-25-ke1",
-      "name": "2024-25_ke1",
-      "region": "أفريقيا",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "africa/kenya/2024-25_ke1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-morocco-2024-25-ma1",
-      "name": "2024-25_ma1",
-      "region": "أفريقيا",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "africa/morocco/2024-25_ma1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2024-25-mx1",
-      "name": "2024-25_mx1",
-      "region": "أمريكا الشمالية",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2024-25_mx1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-mexico-2024-25-mx2expansion",
-      "name": "2024-25_mx2expansion",
-      "region": "أمريكا الشمالية",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "north-america/mexico/2024-25_mx2expansion.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2024-25-ng1",
-      "name": "2024-25_ng1",
-      "region": "أفريقيا",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2024-25_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2024-25-ng2",
-      "name": "2024-25_ng2",
-      "region": "أفريقيا",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2024-25_ng2.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-rwanda-2024-25-rw1",
-      "name": "2024-25_rw1",
-      "region": "أفريقيا",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "africa/rwanda/2024-25_rw1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:middle-east-saudi-arabia-2024-25-sa1",
-      "name": "2024-25_sa1",
-      "region": "الشرق الأوسط",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "middle-east/saudi-arabia/2024-25_sa1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-senegal-2024-25-sn1",
-      "name": "2024-25_sn1",
-      "region": "أفريقيا",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "africa/senegal/2024-25_sn1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-tanzania-2024-25-tz1",
-      "name": "2024-25_tz1",
-      "region": "أفريقيا",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "africa/tanzania/2024-25_tz1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-uganda-2024-25-ug1",
-      "name": "2024-25_ug1",
-      "region": "أفريقيا",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "africa/uganda/2024-25_ug1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-south-africa-2024-25-za1",
-      "name": "2024-25_za1",
-      "region": "أفريقيا",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "africa/south-africa/2024-25_za1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-zambia-2024-25-zm1",
-      "name": "2024-25_zm1",
-      "region": "أفريقيا",
-      "season": "2024-25",
-      "source": "openfootball-world",
-      "file": "africa/zambia/2024-25_zm1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-china-2025-cn1",
-      "name": "2025_cn1",
-      "region": "آسيا",
-      "season": "2025",
-      "source": "openfootball-world",
-      "file": "asia/china/2025_cn1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-champions-league-2025-concacafcl",
-      "name": "2025_concacafcl",
-      "region": "أمريكا الشمالية",
-      "season": "2025",
-      "source": "openfootball-world",
-      "file": "north-america/champions-league/2025_concacafcl.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-japan-2025-jp1",
-      "name": "2025_jp1",
-      "region": "آسيا",
-      "season": "2025",
-      "source": "openfootball-world",
-      "file": "asia/japan/2025_jp1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:asia-kazakhstan-2025-kz1",
-      "name": "2025_kz1",
-      "region": "آسيا",
-      "season": "2025",
-      "source": "openfootball-world",
-      "file": "asia/kazakhstan/2025_kz1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:north-america-major-league-soccer-2025-mls",
-      "name": "2025_mls",
-      "region": "أمريكا الشمالية",
-      "season": "2025",
-      "source": "openfootball-world",
-      "file": "north-america/major-league-soccer/2025_mls.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-malawi-2025-mw1",
-      "name": "2025_mw1",
-      "region": "أفريقيا",
-      "season": "2025",
-      "source": "openfootball-world",
-      "file": "africa/malawi/2025_mw1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-zimbabwe-2025-zw1",
-      "name": "2025_zw1",
-      "region": "أفريقيا",
-      "season": "2025",
-      "source": "openfootball-world",
-      "file": "africa/zimbabwe/2025_zw1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-1997-98-eg1",
-      "name": "Egypt | Premier League 1997/1998",
-      "region": "أفريقيا",
-      "season": null,
-      "source": "openfootball-world",
-      "file": "africa/egypt/1997-98_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-1998-99-eg1",
-      "name": "Egypt | Premier League 1998/1999",
-      "region": "أفريقيا",
-      "season": null,
-      "source": "openfootball-world",
-      "file": "africa/egypt/1998-99_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-egypt-1999-00-eg1",
-      "name": "Egypt | Premier League 1999/2000",
-      "region": "أفريقيا",
-      "season": null,
-      "source": "openfootball-world",
-      "file": "africa/egypt/1999-00_eg1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball:en.2",
-      "name": "English Championship 2026/27",
-      "region": null,
-      "season": null,
-      "source": "openfootball",
-      "file": null,
-      "logo": null,
-      "matchCount": 1,
-      "currentCoverage": true
-    },
-    {
-      "id": "openfootball-world:africa-ghana-1999-gh1",
-      "name": "Ghana | Premier League 1999",
-      "region": "أفريقيا",
-      "season": null,
-      "source": "openfootball-world",
-      "file": "africa/ghana/1999_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-ghana-2025-26-gh1",
-      "name": "Ghana | Premier League 2025/2026",
-      "region": "أفريقيا",
-      "season": "2025-26",
-      "source": "openfootball-world",
-      "file": "africa/ghana/2025-26_gh1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-kenya-2025-26-ke1",
-      "name": "Kenya | Premier League 2025/26",
-      "region": "أفريقيا",
-      "season": "2025-26",
-      "source": "openfootball-world",
-      "file": "africa/kenya/2025-26_ke1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball:nl.1",
-      "name": "Netherlands Eredivisie 2026/27",
-      "region": null,
-      "season": null,
-      "source": "openfootball",
-      "file": null,
-      "logo": null,
-      "matchCount": 1,
-      "currentCoverage": true
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2025-26-ng2",
-      "name": "Nigeria National League 2025/2026",
-      "region": "أفريقيا",
-      "season": "2025-26",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2025-26_ng2.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-nigeria-2025-26-ng1",
-      "name": "Nigeria Professional League 2025/2026",
-      "region": "أفريقيا",
-      "season": "2025-26",
-      "source": "openfootball-world",
-      "file": "africa/nigeria/2025-26_ng1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-rwanda-2025-26-rw1",
-      "name": "Rwanda | Premier League 2025/26",
-      "region": "أفريقيا",
-      "season": "2025-26",
-      "source": "openfootball-world",
-      "file": "africa/rwanda/2025-26_rw1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-senegal-2025-26-sn1",
-      "name": "Senegal | Ligue 1 2025/26",
-      "region": "أفريقيا",
-      "season": "2025-26",
-      "source": "openfootball-world",
-      "file": "africa/senegal/2025-26_sn1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-tanzania-2025-26-tz1",
-      "name": "Tanzania | Premier League 2025/26",
-      "region": "أفريقيا",
-      "season": "2025-26",
-      "source": "openfootball-world",
-      "file": "africa/tanzania/2025-26_tz1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-uganda-2025-26-ug1",
-      "name": "Uganda Premier League 2025/2026",
-      "region": "أفريقيا",
-      "season": "2025-26",
-      "source": "openfootball-world",
-      "file": "africa/uganda/2025-26_ug1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
-    {
-      "id": "openfootball-world:africa-zambia-2025-26-zm1",
-      "name": "Zambia Super League 2025/2026",
-      "region": "أفريقيا",
-      "season": "2025-26",
-      "source": "openfootball-world",
-      "file": "africa/zambia/2025-26_zm1.txt",
-      "logo": null,
-      "matchCount": 0,
-      "currentCoverage": false
-    },
     {
       "id": "espn:esp.1",
       "name": "الدوري الإسباني",
@@ -17875,7 +15510,7 @@
       "source": "espn",
       "file": null,
       "logo": null,
-      "matchCount": 31,
+      "matchCount": 1,
       "currentCoverage": true
     },
     {
@@ -17886,7 +15521,7 @@
       "source": "espn",
       "file": null,
       "logo": null,
-      "matchCount": 1,
+      "matchCount": 22,
       "currentCoverage": true
     },
     {
@@ -17908,7 +15543,7 @@
       "source": "espn",
       "file": null,
       "logo": null,
-      "matchCount": 1,
+      "matchCount": 11,
       "currentCoverage": true
     },
     {
@@ -17952,7 +15587,7 @@
       "source": "espn",
       "file": null,
       "logo": null,
-      "matchCount": 18,
+      "matchCount": 1,
       "currentCoverage": true
     },
     {
@@ -17974,7 +15609,7 @@
       "source": "espn",
       "file": null,
       "logo": null,
-      "matchCount": 2,
+      "matchCount": 17,
       "currentCoverage": true
     },
     {
@@ -17989,9 +15624,9 @@
       "currentCoverage": true
     }
   ],
-  "leagueCount": 233,
-  "currentLeagueCount": 20,
-  "catalogLeagueCount": 233,
+  "leagueCount": 18,
+  "currentLeagueCount": 18,
+  "catalogLeagueCount": 18,
   "matches": [
     {
       "fixture": {
@@ -18310,7 +15945,7 @@
             "intAway": "8"
           }
         ],
-        "updatedAt": "2026-12-18T12:43:36.273Z",
+        "updatedAt": "2026-12-18T18:54:09.802Z",
         "source": "primary provider + TheSportsDB enrichment",
         "theSportsDbEventId": "2482283"
       }
@@ -20669,6 +18304,118 @@
     },
     {
       "fixture": {
+        "id": "espn-tur.1-401888363",
+        "providerMatchId": "401888363",
+        "date": "2026-12-18T17:00Z",
+        "status": {
+          "short": "FT"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": "132335",
+          "espnId": "132335",
+          "provider": "espn",
+          "identity": "espn:132335",
+          "name": "Amed SFK",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/132335.png",
+          "logoSource": "ESPN team ID",
+          "logoQuality": "verified-id"
+        },
+        "away": {
+          "id": "789",
+          "espnId": "789",
+          "provider": "espn",
+          "identity": "espn:789",
+          "name": "Goztepe",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/789.png",
+          "logoSource": "ESPN team ID",
+          "logoQuality": "verified-id"
+        }
+      },
+      "goals": {
+        "home": 3,
+        "away": 0
+      },
+      "league": {
+        "id": "espn:tur.1",
+        "name": "الدوري التركي",
+        "logo": null
+      },
+      "competitionType": "domestic",
+      "source": "espn",
+      "externalId": "401888363",
+      "externalIds": {
+        "espn": "401888363",
+        "espn-league": "tur.1"
+      },
+      "details": {
+        "events": [],
+        "statistics": [],
+        "updatedAt": null,
+        "source": "espn"
+      }
+    },
+    {
+      "fixture": {
+        "id": "espn-tur.1-401888219",
+        "providerMatchId": "401888219",
+        "date": "2026-12-18T17:00Z",
+        "status": {
+          "short": "LIVE"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": "6870",
+          "espnId": "6870",
+          "provider": "espn",
+          "identity": "espn:6870",
+          "name": "Kasimpasa",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/6870.png",
+          "logoSource": "ESPN team ID",
+          "logoQuality": "verified-id"
+        },
+        "away": {
+          "id": "436",
+          "espnId": "436",
+          "provider": "espn",
+          "identity": "espn:436",
+          "name": "Fenerbahce",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+          "logoSource": "ESPN team ID",
+          "logoQuality": "verified-id"
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 0
+      },
+      "league": {
+        "id": "espn:tur.1",
+        "name": "الدوري التركي",
+        "logo": null
+      },
+      "competitionType": "domestic",
+      "source": "espn",
+      "externalId": "401888219",
+      "externalIds": {
+        "espn": "401888219",
+        "espn-league": "tur.1"
+      },
+      "details": {
+        "events": [],
+        "statistics": [],
+        "updatedAt": null,
+        "source": "espn"
+      }
+    },
+    {
+      "fixture": {
         "id": "espn-ned.1-401875503",
         "providerMatchId": "401875503",
         "date": "2026-12-18T19:00Z",
@@ -20781,139 +18528,33 @@
     },
     {
       "fixture": {
-        "id": "openfootball-en.2-2026-12-18-west%20bromwich%20albion-sheffield%20united",
-        "providerMatchId": "en.2.json:2026-12-18:West Bromwich Albion FC:Sheffield United FC",
-        "date": "2026-12-18T20:00:00Z",
+        "id": "espn-sco.2-401878503",
+        "providerMatchId": "401878503",
+        "date": "2026-12-18T19:30Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "openfootball:west-bromwich-albion",
-          "provider": "openfootball",
-          "identity": "openfootball:west-bromwich-albion",
-          "name": "West Bromwich Albion FC",
-          "logo": "https://ui-avatars.com/api/?name=West%20Bromwich%20Albion%20FC&length=1&size=128&background=07100d&color=ffffff&bold=true&format=svg",
-          "logoPath": "https://ui-avatars.com/api/?name=West%20Bromwich%20Albion%20FC&length=1&size=128&background=07100d&color=ffffff&bold=true&format=svg",
-          "logoSource": "UI Avatars",
-          "logoQuality": "schedule-only"
-        },
-        "away": {
-          "id": "openfootball:sheffield-united",
-          "provider": "openfootball",
-          "identity": "openfootball:sheffield-united",
-          "name": "Sheffield United FC",
-          "logo": "https://ui-avatars.com/api/?name=Sheffield%20United%20FC&length=1&size=128&background=07100d&color=ffffff&bold=true&format=svg",
-          "logoPath": "https://ui-avatars.com/api/?name=Sheffield%20United%20FC&length=1&size=128&background=07100d&color=ffffff&bold=true&format=svg",
-          "logoSource": "UI Avatars",
-          "logoQuality": "schedule-only"
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "league": {
-        "id": "openfootball:en.2",
-        "name": "English Championship 2026/27",
-        "logo": null
-      },
-      "competitionType": "open-data",
-      "source": "openfootball",
-      "externalId": "en.2.json:2026-12-18:West Bromwich Albion FC:Sheffield United FC",
-      "externalIds": {
-        "openfootball": "en.2.json"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "openfootball"
-      }
-    },
-    {
-      "fixture": {
-        "id": "openfootball-nl.1-2026-12-18-telstar%201963-willem%20ii%20tilburg",
-        "providerMatchId": "nl.1.json:2026-12-18:Telstar 1963:Willem II Tilburg",
-        "date": "2026-12-18T20:00:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "openfootball:telstar-1963",
-          "provider": "openfootball",
-          "identity": "openfootball:telstar-1963",
-          "name": "Telstar 1963",
-          "logo": "https://ui-avatars.com/api/?name=Telstar%201963&length=1&size=128&background=07100d&color=ffffff&bold=true&format=svg",
-          "logoPath": "https://ui-avatars.com/api/?name=Telstar%201963&length=1&size=128&background=07100d&color=ffffff&bold=true&format=svg",
-          "logoSource": "UI Avatars",
-          "logoQuality": "schedule-only"
-        },
-        "away": {
-          "id": "openfootball:willem-ii-tilburg",
-          "provider": "openfootball",
-          "identity": "openfootball:willem-ii-tilburg",
-          "name": "Willem II Tilburg",
-          "logo": "https://ui-avatars.com/api/?name=Willem%20II%20Tilburg&length=1&size=128&background=07100d&color=ffffff&bold=true&format=svg",
-          "logoPath": "https://ui-avatars.com/api/?name=Willem%20II%20Tilburg&length=1&size=128&background=07100d&color=ffffff&bold=true&format=svg",
-          "logoSource": "UI Avatars",
-          "logoQuality": "schedule-only"
-        }
-      },
-      "goals": {
-        "home": null,
-        "away": null
-      },
-      "league": {
-        "id": "openfootball:nl.1",
-        "name": "Netherlands Eredivisie 2026/27",
-        "logo": null
-      },
-      "competitionType": "open-data",
-      "source": "openfootball",
-      "externalId": "nl.1.json:2026-12-18:Telstar 1963:Willem II Tilburg",
-      "externalIds": {
-        "openfootball": "nl.1.json"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "openfootball"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ita.2-401899488",
-        "providerMatchId": "401899488",
-        "date": "2026-12-19T14:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "4059",
-          "espnId": "4059",
+          "id": "422",
+          "espnId": "422",
           "provider": "espn",
-          "identity": "espn:4059",
-          "name": "Benevento",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4059.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4059.png",
+          "identity": "espn:422",
+          "name": "Queen's Park",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/422.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/422.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3956",
-          "espnId": "3956",
+          "id": "249",
+          "espnId": "249",
           "provider": "espn",
-          "identity": "espn:3956",
-          "name": "Pisa",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
+          "identity": "espn:249",
+          "name": "Raith Rovers",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/249.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/249.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -20923,16 +18564,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899488",
+      "externalId": "401878503",
       "externalIds": {
-        "espn": "401899488",
-        "espn-league": "ita.2"
+        "espn": "401878503",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -20943,33 +18584,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899487",
-        "providerMatchId": "401899487",
-        "date": "2026-12-19T14:00Z",
+        "id": "espn-tur.1-401888217",
+        "providerMatchId": "401888217",
+        "date": "2026-12-19T10:30Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3988",
-          "espnId": "3988",
+          "id": "7648",
+          "espnId": "7648",
           "provider": "espn",
-          "identity": "espn:3988",
-          "name": "Carrarese",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3988.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3988.png",
+          "identity": "espn:7648",
+          "name": "Konyaspor",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "4055",
-          "espnId": "4055",
+          "id": "20729",
+          "espnId": "20729",
           "provider": "espn",
-          "identity": "espn:4055",
-          "name": "US Avellino",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
+          "identity": "espn:20729",
+          "name": "Eyupspor",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -20979,16 +18620,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:tur.1",
+        "name": "الدوري التركي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899487",
+      "externalId": "401888217",
       "externalIds": {
-        "espn": "401899487",
-        "espn-league": "ita.2"
+        "espn": "401888217",
+        "espn-league": "tur.1"
       },
       "details": {
         "events": [],
@@ -20999,33 +18640,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899483",
-        "providerMatchId": "401899483",
-        "date": "2026-12-19T14:00Z",
+        "id": "espn-tur.1-401888218",
+        "providerMatchId": "401888218",
+        "date": "2026-12-19T13:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3975",
-          "espnId": "3975",
+          "id": "7914",
+          "espnId": "7914",
           "provider": "espn",
-          "identity": "espn:3975",
-          "name": "Juve Stabia",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3975.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3975.png",
+          "identity": "espn:7914",
+          "name": "Istanbul Basaksehir",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3991",
-          "espnId": "3991",
+          "id": "19267",
+          "espnId": "19267",
           "provider": "espn",
-          "identity": "espn:3991",
-          "name": "Mantova",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
+          "identity": "espn:19267",
+          "name": "Erzurum BB",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/19267.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21035,16 +18676,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:tur.1",
+        "name": "الدوري التركي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899483",
+      "externalId": "401888218",
       "externalIds": {
-        "espn": "401899483",
-        "espn-league": "ita.2"
+        "espn": "401888218",
+        "espn-league": "tur.1"
       },
       "details": {
         "events": [],
@@ -21055,33 +18696,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899481",
-        "providerMatchId": "401899481",
-        "date": "2026-12-19T14:00Z",
+        "id": "espn-gre.1-401896706",
+        "providerMatchId": "401896706",
+        "date": "2026-12-19T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3952",
-          "espnId": "3952",
+          "id": "20043",
+          "espnId": "20043",
           "provider": "espn",
-          "identity": "espn:3952",
-          "name": "Padova",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3952.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3952.png",
+          "identity": "espn:20043",
+          "name": "Volos NFC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20043.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/20043.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3337",
-          "espnId": "3337",
+          "id": "5276",
+          "espnId": "5276",
           "provider": "espn",
-          "identity": "espn:3337",
-          "name": "Cesena",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3337.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3337.png",
+          "identity": "espn:5276",
+          "name": "Levadiakos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5276.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/5276.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21091,16 +18732,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:gre.1",
+        "name": "الدوري اليوناني",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899481",
+      "externalId": "401896706",
       "externalIds": {
-        "espn": "401899481",
-        "espn-league": "ita.2"
+        "espn": "401896706",
+        "espn-league": "gre.1"
       },
       "details": {
         "events": [],
@@ -21111,33 +18752,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899482",
-        "providerMatchId": "401899482",
-        "date": "2026-12-19T14:00Z",
+        "id": "espn-sco.2-401878506",
+        "providerMatchId": "401878506",
+        "date": "2026-12-19T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "120",
-          "espnId": "120",
+          "id": "411",
+          "espnId": "411",
           "provider": "espn",
-          "identity": "espn:120",
-          "name": "Vicenza",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/120.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/120.png",
+          "identity": "espn:411",
+          "name": "Greenock Morton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/411.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/411.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "11139",
-          "espnId": "11139",
+          "id": "252",
+          "espnId": "252",
           "provider": "espn",
-          "identity": "espn:11139",
-          "name": "Sudtirol",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11139.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11139.png",
+          "identity": "espn:252",
+          "name": "Arbroath",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/252.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/252.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21147,16 +18788,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899482",
+      "externalId": "401878506",
       "externalIds": {
-        "espn": "401899482",
-        "espn-league": "ita.2"
+        "espn": "401878506",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -21167,33 +18808,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875511",
-        "providerMatchId": "401875511",
-        "date": "2026-12-19T15:30Z",
+        "id": "espn-sco.2-401878505",
+        "providerMatchId": "401878505",
+        "date": "2026-12-19T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "2566",
-          "espnId": "2566",
+          "id": "259",
+          "espnId": "259",
           "provider": "espn",
-          "identity": "espn:2566",
-          "name": "Excelsior",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
+          "identity": "espn:259",
+          "name": "Livingston",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/259.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/259.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "140",
-          "espnId": "140",
+          "id": "265",
+          "espnId": "265",
           "provider": "espn",
-          "identity": "espn:140",
-          "name": "AZ Alkmaar",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+          "identity": "espn:265",
+          "name": "Dunfermline Athletic",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/265.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/265.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21203,16 +18844,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875511",
+      "externalId": "401878505",
       "externalIds": {
-        "espn": "401875511",
-        "espn-league": "ned.1"
+        "espn": "401878505",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -21223,33 +18864,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899485",
-        "providerMatchId": "401899485",
-        "date": "2026-12-19T16:15Z",
+        "id": "espn-sco.2-401878504",
+        "providerMatchId": "401878504",
+        "date": "2026-12-19T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "2574",
-          "espnId": "2574",
+          "id": "247",
+          "espnId": "247",
           "provider": "espn",
-          "identity": "espn:2574",
-          "name": "Empoli",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
+          "identity": "espn:247",
+          "name": "Partick Thistle",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/247.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/247.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "2734",
-          "espnId": "2734",
+          "id": "248",
+          "espnId": "248",
           "provider": "espn",
-          "identity": "espn:2734",
-          "name": "Sampdoria",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
+          "identity": "espn:248",
+          "name": "Ayr United",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/248.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/248.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21259,16 +18900,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899485",
+      "externalId": "401878504",
       "externalIds": {
-        "espn": "401899485",
-        "espn-league": "ita.2"
+        "espn": "401878504",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -21279,33 +18920,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875508",
-        "providerMatchId": "401875508",
-        "date": "2026-12-19T17:45Z",
+        "id": "espn-sco.2-401878502",
+        "providerMatchId": "401878502",
+        "date": "2026-12-19T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "143",
-          "espnId": "143",
+          "id": "405",
+          "espnId": "405",
           "provider": "espn",
-          "identity": "espn:143",
-          "name": "Fortuna Sittard",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+          "identity": "espn:405",
+          "name": "Stenhousemuir",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/405.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/405.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "151",
-          "espnId": "151",
+          "id": "253",
+          "espnId": "253",
           "provider": "espn",
-          "identity": "espn:151",
-          "name": "Sparta Rotterdam",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
+          "identity": "espn:253",
+          "name": "Inverness Caledonian Thistle",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/253.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/253.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21315,16 +18956,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875508",
+      "externalId": "401878502",
       "externalIds": {
-        "espn": "401875508",
-        "espn-league": "ned.1"
+        "espn": "401878502",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -21335,33 +18976,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899489",
-        "providerMatchId": "401899489",
-        "date": "2026-12-19T18:30Z",
+        "id": "espn-tur.1-401888216",
+        "providerMatchId": "401888216",
+        "date": "2026-12-19T16:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3346",
-          "espnId": "3346",
+          "id": "432",
+          "espnId": "432",
           "provider": "espn",
-          "identity": "espn:3346",
-          "name": "Ascoli",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3346.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3346.png",
+          "identity": "espn:432",
+          "name": "Galatasaray",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "2573",
-          "espnId": "2573",
+          "id": "9078",
+          "espnId": "9078",
           "provider": "espn",
-          "identity": "espn:2573",
-          "name": "Modena",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2573.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2573.png",
+          "identity": "espn:9078",
+          "name": "Alanyaspor",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21371,16 +19012,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:tur.1",
+        "name": "الدوري التركي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899489",
+      "externalId": "401888216",
       "externalIds": {
-        "espn": "401899489",
-        "espn-league": "ita.2"
+        "espn": "401888216",
+        "espn-league": "tur.1"
       },
       "details": {
         "events": [],
@@ -21391,33 +19032,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875510",
-        "providerMatchId": "401875510",
-        "date": "2026-12-19T20:00Z",
+        "id": "espn-gre.1-401896708",
+        "providerMatchId": "401896708",
+        "date": "2026-12-19T17:30Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "153",
-          "espnId": "153",
+          "id": "8354",
+          "espnId": "8354",
           "provider": "espn",
-          "identity": "espn:153",
-          "name": "FC Utrecht",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+          "identity": "espn:8354",
+          "name": "Asteras Tripoli",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8354.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/8354.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "146",
-          "espnId": "146",
+          "id": "605",
+          "espnId": "605",
           "provider": "espn",
-          "identity": "espn:146",
-          "name": "Heerenveen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+          "identity": "espn:605",
+          "name": "PAOK",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/605.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/605.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21427,16 +19068,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:gre.1",
+        "name": "الدوري اليوناني",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875510",
+      "externalId": "401896708",
       "externalIds": {
-        "espn": "401875510",
-        "espn-league": "ned.1"
+        "espn": "401896708",
+        "espn-league": "gre.1"
       },
       "details": {
         "events": [],
@@ -21447,33 +19088,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875506",
-        "providerMatchId": "401875506",
-        "date": "2026-12-20T11:15Z",
+        "id": "espn-gre.1-401896705",
+        "providerMatchId": "401896705",
+        "date": "2026-12-19T18:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "147",
-          "espnId": "147",
+          "id": "21969",
+          "espnId": "21969",
           "provider": "espn",
-          "identity": "espn:147",
-          "name": "NEC Nijmegen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+          "identity": "espn:21969",
+          "name": "Kifisia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21969.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/21969.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "2726",
-          "espnId": "2726",
+          "id": "6790",
+          "espnId": "6790",
           "provider": "espn",
-          "identity": "espn:2726",
-          "name": "ADO Den Haag",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
+          "identity": "espn:6790",
+          "name": "Atromitos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6790.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/6790.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21483,16 +19124,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:gre.1",
+        "name": "الدوري اليوناني",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875506",
+      "externalId": "401896705",
       "externalIds": {
-        "espn": "401875506",
-        "espn-league": "ned.1"
+        "espn": "401896705",
+        "espn-league": "gre.1"
       },
       "details": {
         "events": [],
@@ -21503,33 +19144,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875509",
-        "providerMatchId": "401875509",
-        "date": "2026-12-20T13:30Z",
+        "id": "espn-tur.1-401888362",
+        "providerMatchId": "401888362",
+        "date": "2026-12-20T10:30Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "142",
-          "espnId": "142",
+          "id": "996",
+          "espnId": "996",
           "provider": "espn",
-          "identity": "espn:142",
-          "name": "Feyenoord Rotterdam",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+          "identity": "espn:996",
+          "name": "Genclerbirligi",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/996.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "152",
-          "espnId": "152",
+          "id": "132334",
+          "espnId": "132334",
           "provider": "espn",
-          "identity": "espn:152",
-          "name": "FC Twente",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+          "identity": "espn:132334",
+          "name": "Çorum FK",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/132334.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21539,16 +19180,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:tur.1",
+        "name": "الدوري التركي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875509",
+      "externalId": "401888362",
       "externalIds": {
-        "espn": "401875509",
-        "espn-league": "ned.1"
+        "espn": "401888362",
+        "espn-league": "tur.1"
       },
       "details": {
         "events": [],
@@ -21559,33 +19200,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875504",
-        "providerMatchId": "401875504",
-        "date": "2026-12-20T13:30Z",
+        "id": "espn-tur.1-401888214",
+        "providerMatchId": "401888214",
+        "date": "2026-12-20T13:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3736",
-          "espnId": "3736",
+          "id": "11429",
+          "espnId": "11429",
           "provider": "espn",
-          "identity": "espn:3736",
-          "name": "SC Cambuur",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
+          "identity": "espn:11429",
+          "name": "Samsunspor",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11429.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "145",
-          "espnId": "145",
+          "id": "20070",
+          "espnId": "20070",
           "provider": "espn",
-          "identity": "espn:145",
-          "name": "FC Groningen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+          "identity": "espn:20070",
+          "name": "Gaziantep FK",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21595,16 +19236,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:tur.1",
+        "name": "الدوري التركي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875504",
+      "externalId": "401888214",
       "externalIds": {
-        "espn": "401875504",
-        "espn-league": "ned.1"
+        "espn": "401888214",
+        "espn-league": "tur.1"
       },
       "details": {
         "events": [],
@@ -21615,33 +19256,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899486",
-        "providerMatchId": "401899486",
-        "date": "2026-12-20T14:00Z",
+        "id": "espn-gre.1-401896704",
+        "providerMatchId": "401896704",
+        "date": "2026-12-20T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3257",
-          "espnId": "3257",
+          "id": "435",
+          "espnId": "435",
           "provider": "espn",
-          "identity": "espn:3257",
-          "name": "Catanzaro",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
+          "identity": "espn:435",
+          "name": "Olympiacos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3345",
-          "espnId": "3345",
+          "id": "11431",
+          "espnId": "11431",
           "provider": "espn",
-          "identity": "espn:3345",
-          "name": "Arezzo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3345.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3345.png",
+          "identity": "espn:11431",
+          "name": "Panetolikos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11431.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11431.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21651,16 +19292,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:gre.1",
+        "name": "الدوري اليوناني",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899486",
+      "externalId": "401896704",
       "externalIds": {
-        "espn": "401899486",
-        "espn-league": "ita.2"
+        "espn": "401896704",
+        "espn-league": "gre.1"
       },
       "details": {
         "events": [],
@@ -21671,33 +19312,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875507",
-        "providerMatchId": "401875507",
-        "date": "2026-12-20T15:45Z",
+        "id": "espn-gre.1-401896801",
+        "providerMatchId": "401896801",
+        "date": "2026-12-20T15:30Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3706",
-          "espnId": "3706",
+          "id": "443",
+          "espnId": "443",
           "provider": "espn",
-          "identity": "espn:3706",
-          "name": "Go Ahead Eagles",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+          "identity": "espn:443",
+          "name": "Panathinaikos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "139",
-          "espnId": "139",
+          "id": "2575",
+          "espnId": "2575",
           "provider": "espn",
-          "identity": "espn:139",
-          "name": "Ajax Amsterdam",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+          "identity": "espn:2575",
+          "name": "Iraklis",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2575.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2575.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21707,16 +19348,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:gre.1",
+        "name": "الدوري اليوناني",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875507",
+      "externalId": "401896801",
       "externalIds": {
-        "espn": "401875507",
-        "espn-league": "ned.1"
+        "espn": "401896801",
+        "espn-league": "gre.1"
       },
       "details": {
         "events": [],
@@ -21727,33 +19368,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899480",
-        "providerMatchId": "401899480",
-        "date": "2026-12-20T16:15Z",
+        "id": "espn-tur.1-401888215",
+        "providerMatchId": "401888215",
+        "date": "2026-12-20T16:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "2923",
-          "espnId": "2923",
+          "id": "1895",
+          "espnId": "1895",
           "provider": "espn",
-          "identity": "espn:2923",
-          "name": "Palermo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
+          "identity": "espn:1895",
+          "name": "Besiktas",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "11137",
-          "espnId": "11137",
+          "id": "7656",
+          "espnId": "7656",
           "provider": "espn",
-          "identity": "espn:11137",
-          "name": "Virtus Entella",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11137.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11137.png",
+          "identity": "espn:7656",
+          "name": "Caykur Rizespor",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/7656.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21763,16 +19404,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:tur.1",
+        "name": "الدوري التركي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899480",
+      "externalId": "401888215",
       "externalIds": {
-        "espn": "401899480",
-        "espn-league": "ita.2"
+        "espn": "401888215",
+        "espn-league": "tur.1"
       },
       "details": {
         "events": [],
@@ -21783,33 +19424,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875505",
-        "providerMatchId": "401875505",
-        "date": "2026-12-20T19:00Z",
+        "id": "espn-gre.1-401896802",
+        "providerMatchId": "401896802",
+        "date": "2026-12-20T16:30Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "148",
-          "espnId": "148",
+          "id": "1010",
+          "espnId": "1010",
           "provider": "espn",
-          "identity": "espn:148",
-          "name": "PSV Eindhoven",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+          "identity": "espn:1010",
+          "name": "OFI Crete",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "2565",
-          "espnId": "2565",
+          "id": "132429",
+          "espnId": "132429",
           "provider": "espn",
-          "identity": "espn:2565",
-          "name": "PEC Zwolle",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+          "identity": "espn:132429",
+          "name": "Kalamata",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132429.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/132429.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21819,16 +19460,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:gre.1",
+        "name": "الدوري اليوناني",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875505",
+      "externalId": "401896802",
       "externalIds": {
-        "espn": "401875505",
-        "espn-league": "ned.1"
+        "espn": "401896802",
+        "espn-league": "gre.1"
       },
       "details": {
         "events": [],
@@ -21839,33 +19480,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899478",
-        "providerMatchId": "401899478",
-        "date": "2026-12-26T16:15Z",
+        "id": "espn-gre.1-401896707",
+        "providerMatchId": "401896707",
+        "date": "2026-12-20T17:30Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "4055",
-          "espnId": "4055",
+          "id": "11553",
+          "espnId": "11553",
           "provider": "espn",
-          "identity": "espn:4055",
-          "name": "US Avellino",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
+          "identity": "espn:11553",
+          "name": "Aris",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11553.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11553.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3975",
-          "espnId": "3975",
+          "id": "887",
+          "espnId": "887",
           "provider": "espn",
-          "identity": "espn:3975",
-          "name": "Juve Stabia",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3975.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3975.png",
+          "identity": "espn:887",
+          "name": "AEK Athens",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21875,16 +19516,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:gre.1",
+        "name": "الدوري اليوناني",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899478",
+      "externalId": "401896707",
       "externalIds": {
-        "espn": "401899478",
-        "espn-league": "ita.2"
+        "espn": "401896707",
+        "espn-league": "gre.1"
       },
       "details": {
         "events": [],
@@ -21895,33 +19536,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899473",
-        "providerMatchId": "401899473",
-        "date": "2026-12-27T11:30Z",
+        "id": "espn-tur.1-401888220",
+        "providerMatchId": "401888220",
+        "date": "2026-12-21T17:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "2573",
-          "espnId": "2573",
+          "id": "997",
+          "espnId": "997",
           "provider": "espn",
-          "identity": "espn:2573",
-          "name": "Modena",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2573.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2573.png",
+          "identity": "espn:997",
+          "name": "Trabzonspor",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/997.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "2923",
-          "espnId": "2923",
+          "id": "995",
+          "espnId": "995",
           "provider": "espn",
-          "identity": "espn:2923",
-          "name": "Palermo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
+          "identity": "espn:995",
+          "name": "Kocaelispor",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/995.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21931,16 +19572,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:tur.1",
+        "name": "الدوري التركي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899473",
+      "externalId": "401888220",
       "externalIds": {
-        "espn": "401899473",
-        "espn-league": "ita.2"
+        "espn": "401888220",
+        "espn-league": "tur.1"
       },
       "details": {
         "events": [],
@@ -21951,33 +19592,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899479",
-        "providerMatchId": "401899479",
-        "date": "2026-12-27T14:00Z",
+        "id": "espn-gre.1-401896717",
+        "providerMatchId": "401896717",
+        "date": "2026-12-23T18:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3345",
-          "espnId": "3345",
+          "id": "435",
+          "espnId": "435",
           "provider": "espn",
-          "identity": "espn:3345",
-          "name": "Arezzo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3345.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3345.png",
+          "identity": "espn:435",
+          "name": "Olympiacos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "120",
-          "espnId": "120",
+          "id": "887",
+          "espnId": "887",
           "provider": "espn",
-          "identity": "espn:120",
-          "name": "Vicenza",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/120.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/120.png",
+          "identity": "espn:887",
+          "name": "AEK Athens",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -21987,16 +19628,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:gre.1",
+        "name": "الدوري اليوناني",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899479",
+      "externalId": "401896717",
       "externalIds": {
-        "espn": "401899479",
-        "espn-league": "ita.2"
+        "espn": "401896717",
+        "espn-league": "gre.1"
       },
       "details": {
         "events": [],
@@ -22007,33 +19648,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899477",
-        "providerMatchId": "401899477",
-        "date": "2026-12-27T14:00Z",
+        "id": "espn-sco.2-401878501",
+        "providerMatchId": "401878501",
+        "date": "2026-12-23T19:30Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3257",
-          "espnId": "3257",
+          "id": "252",
+          "espnId": "252",
           "provider": "espn",
-          "identity": "espn:3257",
-          "name": "Catanzaro",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
+          "identity": "espn:252",
+          "name": "Arbroath",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/252.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/252.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "2574",
-          "espnId": "2574",
+          "id": "253",
+          "espnId": "253",
           "provider": "espn",
-          "identity": "espn:2574",
-          "name": "Empoli",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
+          "identity": "espn:253",
+          "name": "Inverness Caledonian Thistle",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/253.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/253.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22043,16 +19684,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899477",
+      "externalId": "401878501",
       "externalIds": {
-        "espn": "401899477",
-        "espn-league": "ita.2"
+        "espn": "401878501",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -22063,33 +19704,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899475",
-        "providerMatchId": "401899475",
-        "date": "2026-12-27T14:00Z",
+        "id": "espn-sco.2-401878500",
+        "providerMatchId": "401878500",
+        "date": "2026-12-23T19:45Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "4050",
-          "espnId": "4050",
+          "id": "248",
+          "espnId": "248",
           "provider": "espn",
-          "identity": "espn:4050",
-          "name": "Cremonese",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
+          "identity": "espn:248",
+          "name": "Ayr United",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/248.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/248.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3346",
-          "espnId": "3346",
+          "id": "411",
+          "espnId": "411",
           "provider": "espn",
-          "identity": "espn:3346",
-          "name": "Ascoli",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3346.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3346.png",
+          "identity": "espn:411",
+          "name": "Greenock Morton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/411.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/411.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22099,16 +19740,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899475",
+      "externalId": "401878500",
       "externalIds": {
-        "espn": "401899475",
-        "espn-league": "ita.2"
+        "espn": "401878500",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -22119,33 +19760,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899474",
-        "providerMatchId": "401899474",
-        "date": "2026-12-27T14:00Z",
+        "id": "espn-sco.2-401878499",
+        "providerMatchId": "401878499",
+        "date": "2026-12-26T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3991",
-          "espnId": "3991",
+          "id": "265",
+          "espnId": "265",
           "provider": "espn",
-          "identity": "espn:3991",
-          "name": "Mantova",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
+          "identity": "espn:265",
+          "name": "Dunfermline Athletic",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/265.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/265.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3952",
-          "espnId": "3952",
+          "id": "249",
+          "espnId": "249",
           "provider": "espn",
-          "identity": "espn:3952",
-          "name": "Padova",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3952.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3952.png",
+          "identity": "espn:249",
+          "name": "Raith Rovers",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/249.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/249.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22155,16 +19796,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899474",
+      "externalId": "401878499",
       "externalIds": {
-        "espn": "401899474",
-        "espn-league": "ita.2"
+        "espn": "401878499",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -22175,33 +19816,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899471",
-        "providerMatchId": "401899471",
-        "date": "2026-12-27T14:00Z",
+        "id": "espn-sco.2-401878498",
+        "providerMatchId": "401878498",
+        "date": "2026-12-26T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "11139",
-          "espnId": "11139",
+          "id": "259",
+          "espnId": "259",
           "provider": "espn",
-          "identity": "espn:11139",
-          "name": "Sudtirol",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11139.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11139.png",
+          "identity": "espn:259",
+          "name": "Livingston",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/259.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/259.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3988",
-          "espnId": "3988",
+          "id": "405",
+          "espnId": "405",
           "provider": "espn",
-          "identity": "espn:3988",
-          "name": "Carrarese",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3988.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3988.png",
+          "identity": "espn:405",
+          "name": "Stenhousemuir",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/405.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/405.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22211,16 +19852,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899471",
+      "externalId": "401878498",
       "externalIds": {
-        "espn": "401899471",
-        "espn-league": "ita.2"
+        "espn": "401878498",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -22231,33 +19872,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899470",
-        "providerMatchId": "401899470",
-        "date": "2026-12-27T14:00Z",
+        "id": "espn-sco.2-401878497",
+        "providerMatchId": "401878497",
+        "date": "2026-12-26T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "11137",
-          "espnId": "11137",
+          "id": "247",
+          "espnId": "247",
           "provider": "espn",
-          "identity": "espn:11137",
-          "name": "Virtus Entella",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11137.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11137.png",
+          "identity": "espn:247",
+          "name": "Partick Thistle",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/247.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/247.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "4059",
-          "espnId": "4059",
+          "id": "422",
+          "espnId": "422",
           "provider": "espn",
-          "identity": "espn:4059",
-          "name": "Benevento",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4059.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4059.png",
+          "identity": "espn:422",
+          "name": "Queen's Park",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/422.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/422.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22267,16 +19908,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899470",
+      "externalId": "401878497",
       "externalIds": {
-        "espn": "401899470",
-        "espn-league": "ita.2"
+        "espn": "401878497",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -22287,33 +19928,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899476",
-        "providerMatchId": "401899476",
-        "date": "2026-12-27T16:15Z",
+        "id": "espn-sco.2-401878496",
+        "providerMatchId": "401878496",
+        "date": "2027-01-02T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3337",
-          "espnId": "3337",
+          "id": "411",
+          "espnId": "411",
           "provider": "espn",
-          "identity": "espn:3337",
-          "name": "Cesena",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3337.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3337.png",
+          "identity": "espn:411",
+          "name": "Greenock Morton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/411.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/411.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3956",
-          "espnId": "3956",
+          "id": "259",
+          "espnId": "259",
           "provider": "espn",
-          "identity": "espn:3956",
-          "name": "Pisa",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
+          "identity": "espn:259",
+          "name": "Livingston",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/259.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/259.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22323,16 +19964,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899476",
+      "externalId": "401878496",
       "externalIds": {
-        "espn": "401899476",
-        "espn-league": "ita.2"
+        "espn": "401878496",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -22343,33 +19984,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899472",
-        "providerMatchId": "401899472",
-        "date": "2026-12-27T18:30Z",
+        "id": "espn-sco.2-401878495",
+        "providerMatchId": "401878495",
+        "date": "2027-01-02T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "2734",
-          "espnId": "2734",
+          "id": "253",
+          "espnId": "253",
           "provider": "espn",
-          "identity": "espn:2734",
-          "name": "Sampdoria",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
+          "identity": "espn:253",
+          "name": "Inverness Caledonian Thistle",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/253.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/253.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "119",
-          "espnId": "119",
+          "id": "265",
+          "espnId": "265",
           "provider": "espn",
-          "identity": "espn:119",
-          "name": "Hellas Verona",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/119.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/119.png",
+          "identity": "espn:265",
+          "name": "Dunfermline Athletic",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/265.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/265.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22379,16 +20020,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899472",
+      "externalId": "401878495",
       "externalIds": {
-        "espn": "401899472",
-        "espn-league": "ita.2"
+        "espn": "401878495",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -22399,33 +20040,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875502",
-        "providerMatchId": "401875502",
-        "date": "2027-01-08T19:00Z",
+        "id": "espn-sco.2-401878494",
+        "providerMatchId": "401878494",
+        "date": "2027-01-02T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "152",
-          "espnId": "152",
+          "id": "422",
+          "espnId": "422",
           "provider": "espn",
-          "identity": "espn:152",
-          "name": "FC Twente",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+          "identity": "espn:422",
+          "name": "Queen's Park",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/422.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/422.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "143",
-          "espnId": "143",
+          "id": "248",
+          "espnId": "248",
           "provider": "espn",
-          "identity": "espn:143",
-          "name": "Fortuna Sittard",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+          "identity": "espn:248",
+          "name": "Ayr United",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/248.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/248.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22435,16 +20076,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875502",
+      "externalId": "401878494",
       "externalIds": {
-        "espn": "401875502",
-        "espn-league": "ned.1"
+        "espn": "401878494",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -22455,33 +20096,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899467",
-        "providerMatchId": "401899467",
-        "date": "2027-01-09T14:00Z",
+        "id": "espn-sco.2-401878493",
+        "providerMatchId": "401878493",
+        "date": "2027-01-02T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3337",
-          "espnId": "3337",
+          "id": "249",
+          "espnId": "249",
           "provider": "espn",
-          "identity": "espn:3337",
-          "name": "Cesena",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3337.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3337.png",
+          "identity": "espn:249",
+          "name": "Raith Rovers",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/249.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/249.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "2573",
-          "espnId": "2573",
+          "id": "252",
+          "espnId": "252",
           "provider": "espn",
-          "identity": "espn:2573",
-          "name": "Modena",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2573.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2573.png",
+          "identity": "espn:252",
+          "name": "Arbroath",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/252.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/252.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22491,16 +20132,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899467",
+      "externalId": "401878493",
       "externalIds": {
-        "espn": "401899467",
-        "espn-league": "ita.2"
+        "espn": "401878493",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -22511,33 +20152,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899466",
-        "providerMatchId": "401899466",
-        "date": "2027-01-09T14:00Z",
+        "id": "espn-sco.2-401878492",
+        "providerMatchId": "401878492",
+        "date": "2027-01-02T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3975",
-          "espnId": "3975",
+          "id": "405",
+          "espnId": "405",
           "provider": "espn",
-          "identity": "espn:3975",
-          "name": "Juve Stabia",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3975.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3975.png",
+          "identity": "espn:405",
+          "name": "Stenhousemuir",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/405.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/405.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "2734",
-          "espnId": "2734",
+          "id": "247",
+          "espnId": "247",
           "provider": "espn",
-          "identity": "espn:2734",
-          "name": "Sampdoria",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
+          "identity": "espn:247",
+          "name": "Partick Thistle",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/247.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/247.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22547,16 +20188,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899466",
+      "externalId": "401878492",
       "externalIds": {
-        "espn": "401899466",
-        "espn-league": "ita.2"
+        "espn": "401878492",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -22567,33 +20208,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899464",
-        "providerMatchId": "401899464",
-        "date": "2027-01-09T14:00Z",
+        "id": "espn-sco.2-401878541",
+        "providerMatchId": "401878541",
+        "date": "2027-01-05T19:45Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3991",
-          "espnId": "3991",
+          "id": "411",
+          "espnId": "411",
           "provider": "espn",
-          "identity": "espn:3991",
-          "name": "Mantova",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
+          "identity": "espn:411",
+          "name": "Greenock Morton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/411.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/411.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3988",
-          "espnId": "3988",
+          "id": "248",
+          "espnId": "248",
           "provider": "espn",
-          "identity": "espn:3988",
-          "name": "Carrarese",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3988.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3988.png",
+          "identity": "espn:248",
+          "name": "Ayr United",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/248.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/248.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22603,16 +20244,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899464",
+      "externalId": "401878541",
       "externalIds": {
-        "espn": "401899464",
-        "espn-league": "ita.2"
+        "espn": "401878541",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -22623,33 +20264,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899463",
-        "providerMatchId": "401899463",
-        "date": "2027-01-09T14:00Z",
+        "id": "espn-gre.1-401896700",
+        "providerMatchId": "401896700",
+        "date": "2027-01-09T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3952",
-          "espnId": "3952",
+          "id": "5276",
+          "espnId": "5276",
           "provider": "espn",
-          "identity": "espn:3952",
-          "name": "Padova",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3952.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3952.png",
+          "identity": "espn:5276",
+          "name": "Levadiakos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5276.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/5276.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "4050",
-          "espnId": "4050",
+          "id": "1010",
+          "espnId": "1010",
           "provider": "espn",
-          "identity": "espn:4050",
-          "name": "Cremonese",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
+          "identity": "espn:1010",
+          "name": "OFI Crete",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/1010.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22659,16 +20300,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:gre.1",
+        "name": "الدوري اليوناني",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899463",
+      "externalId": "401896700",
       "externalIds": {
-        "espn": "401899463",
-        "espn-league": "ita.2"
+        "espn": "401896700",
+        "espn-league": "gre.1"
       },
       "details": {
         "events": [],
@@ -22679,33 +20320,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899460",
-        "providerMatchId": "401899460",
-        "date": "2027-01-09T14:00Z",
+        "id": "espn-sco.2-401878491",
+        "providerMatchId": "401878491",
+        "date": "2027-01-09T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "11139",
-          "espnId": "11139",
+          "id": "248",
+          "espnId": "248",
           "provider": "espn",
-          "identity": "espn:11139",
-          "name": "Sudtirol",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11139.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11139.png",
+          "identity": "espn:248",
+          "name": "Ayr United",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/248.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/248.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "4059",
-          "espnId": "4059",
+          "id": "252",
+          "espnId": "252",
           "provider": "espn",
-          "identity": "espn:4059",
-          "name": "Benevento",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4059.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4059.png",
+          "identity": "espn:252",
+          "name": "Arbroath",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/252.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/252.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22715,16 +20356,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899460",
+      "externalId": "401878491",
       "externalIds": {
-        "espn": "401899460",
-        "espn-league": "ita.2"
+        "espn": "401878491",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -22735,33 +20376,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899465",
-        "providerMatchId": "401899465",
-        "date": "2027-01-09T14:00Z",
+        "id": "espn-sco.2-401878490",
+        "providerMatchId": "401878490",
+        "date": "2027-01-09T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "120",
-          "espnId": "120",
+          "id": "265",
+          "espnId": "265",
           "provider": "espn",
-          "identity": "espn:120",
-          "name": "Vicenza",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/120.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/120.png",
+          "identity": "espn:265",
+          "name": "Dunfermline Athletic",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/265.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/265.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "11137",
-          "espnId": "11137",
+          "id": "422",
+          "espnId": "422",
           "provider": "espn",
-          "identity": "espn:11137",
-          "name": "Virtus Entella",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11137.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11137.png",
+          "identity": "espn:422",
+          "name": "Queen's Park",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/422.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/422.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22771,16 +20412,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899465",
+      "externalId": "401878490",
       "externalIds": {
-        "espn": "401899465",
-        "espn-league": "ita.2"
+        "espn": "401878490",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -22791,33 +20432,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875501",
-        "providerMatchId": "401875501",
-        "date": "2027-01-09T15:30Z",
+        "id": "espn-sco.2-401878489",
+        "providerMatchId": "401878489",
+        "date": "2027-01-09T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "151",
-          "espnId": "151",
+          "id": "253",
+          "espnId": "253",
           "provider": "espn",
-          "identity": "espn:151",
-          "name": "Sparta Rotterdam",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
+          "identity": "espn:253",
+          "name": "Inverness Caledonian Thistle",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/253.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/253.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "2566",
-          "espnId": "2566",
+          "id": "249",
+          "espnId": "249",
           "provider": "espn",
-          "identity": "espn:2566",
-          "name": "Excelsior",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
+          "identity": "espn:249",
+          "name": "Raith Rovers",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/249.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/249.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22827,16 +20468,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875501",
+      "externalId": "401878489",
       "externalIds": {
-        "espn": "401875501",
-        "espn-league": "ned.1"
+        "espn": "401878489",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -22847,33 +20488,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899462",
-        "providerMatchId": "401899462",
-        "date": "2027-01-09T16:15Z",
+        "id": "espn-sco.2-401878488",
+        "providerMatchId": "401878488",
+        "date": "2027-01-09T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "2923",
-          "espnId": "2923",
+          "id": "247",
+          "espnId": "247",
           "provider": "espn",
-          "identity": "espn:2923",
-          "name": "Palermo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
+          "identity": "espn:247",
+          "name": "Partick Thistle",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/247.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/247.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "2574",
-          "espnId": "2574",
+          "id": "259",
+          "espnId": "259",
           "provider": "espn",
-          "identity": "espn:2574",
-          "name": "Empoli",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
+          "identity": "espn:259",
+          "name": "Livingston",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/259.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/259.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22883,16 +20524,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899462",
+      "externalId": "401878488",
       "externalIds": {
-        "espn": "401899462",
-        "espn-league": "ita.2"
+        "espn": "401878488",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -22903,33 +20544,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875500",
-        "providerMatchId": "401875500",
-        "date": "2027-01-09T17:45Z",
+        "id": "espn-sco.2-401878487",
+        "providerMatchId": "401878487",
+        "date": "2027-01-09T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "2565",
-          "espnId": "2565",
+          "id": "405",
+          "espnId": "405",
           "provider": "espn",
-          "identity": "espn:2565",
-          "name": "PEC Zwolle",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+          "identity": "espn:405",
+          "name": "Stenhousemuir",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/405.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/405.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "153",
-          "espnId": "153",
+          "id": "411",
+          "espnId": "411",
           "provider": "espn",
-          "identity": "espn:153",
-          "name": "FC Utrecht",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+          "identity": "espn:411",
+          "name": "Greenock Morton",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/411.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/411.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22939,16 +20580,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:sco.2",
+        "name": "الدوري الاسكتلندي الدرجة الثانية",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875500",
+      "externalId": "401878487",
       "externalIds": {
-        "espn": "401875500",
-        "espn-league": "ned.1"
+        "espn": "401878487",
+        "espn-league": "sco.2"
       },
       "details": {
         "events": [],
@@ -22959,33 +20600,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899469",
-        "providerMatchId": "401899469",
-        "date": "2027-01-09T18:30Z",
+        "id": "espn-gre.1-401896703",
+        "providerMatchId": "401896703",
+        "date": "2027-01-09T17:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3345",
-          "espnId": "3345",
+          "id": "887",
+          "espnId": "887",
           "provider": "espn",
-          "identity": "espn:3345",
-          "name": "Arezzo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3345.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3345.png",
+          "identity": "espn:887",
+          "name": "AEK Athens",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/887.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "119",
-          "espnId": "119",
+          "id": "6790",
+          "espnId": "6790",
           "provider": "espn",
-          "identity": "espn:119",
-          "name": "Hellas Verona",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/119.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/119.png",
+          "identity": "espn:6790",
+          "name": "Atromitos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6790.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/6790.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -22995,16 +20636,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:gre.1",
+        "name": "الدوري اليوناني",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899469",
+      "externalId": "401896703",
       "externalIds": {
-        "espn": "401899469",
-        "espn-league": "ita.2"
+        "espn": "401896703",
+        "espn-league": "gre.1"
       },
       "details": {
         "events": [],
@@ -23015,33 +20656,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875499",
-        "providerMatchId": "401875499",
-        "date": "2027-01-09T19:00Z",
+        "id": "espn-gre.1-401896800",
+        "providerMatchId": "401896800",
+        "date": "2027-01-09T17:30Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "156",
-          "espnId": "156",
+          "id": "132429",
+          "espnId": "132429",
           "provider": "espn",
-          "identity": "espn:156",
-          "name": "Willem II",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+          "identity": "espn:132429",
+          "name": "Kalamata",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132429.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/132429.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "139",
-          "espnId": "139",
+          "id": "435",
+          "espnId": "435",
           "provider": "espn",
-          "identity": "espn:139",
-          "name": "Ajax Amsterdam",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+          "identity": "espn:435",
+          "name": "Olympiacos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -23051,16 +20692,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:gre.1",
+        "name": "الدوري اليوناني",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875499",
+      "externalId": "401896800",
       "externalIds": {
-        "espn": "401875499",
-        "espn-league": "ned.1"
+        "espn": "401896800",
+        "espn-league": "gre.1"
       },
       "details": {
         "events": [],
@@ -23071,33 +20712,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875498",
-        "providerMatchId": "401875498",
-        "date": "2027-01-09T20:00Z",
+        "id": "espn-gre.1-401896799",
+        "providerMatchId": "401896799",
+        "date": "2027-01-09T18:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "140",
-          "espnId": "140",
+          "id": "2575",
+          "espnId": "2575",
           "provider": "espn",
-          "identity": "espn:140",
-          "name": "AZ Alkmaar",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+          "identity": "espn:2575",
+          "name": "Iraklis",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2575.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2575.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "146",
-          "espnId": "146",
+          "id": "20043",
+          "espnId": "20043",
           "provider": "espn",
-          "identity": "espn:146",
-          "name": "Heerenveen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+          "identity": "espn:20043",
+          "name": "Volos NFC",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20043.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/20043.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -23107,16 +20748,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:gre.1",
+        "name": "الدوري اليوناني",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875498",
+      "externalId": "401896799",
       "externalIds": {
-        "espn": "401875498",
-        "espn-league": "ned.1"
+        "espn": "401896799",
+        "espn-league": "gre.1"
       },
       "details": {
         "events": [],
@@ -23127,33 +20768,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875497",
-        "providerMatchId": "401875497",
-        "date": "2027-01-10T11:15Z",
+        "id": "espn-gre.1-401896702",
+        "providerMatchId": "401896702",
+        "date": "2027-01-10T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "147",
-          "espnId": "147",
+          "id": "8354",
+          "espnId": "8354",
           "provider": "espn",
-          "identity": "espn:147",
-          "name": "NEC Nijmegen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+          "identity": "espn:8354",
+          "name": "Asteras Tripoli",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/8354.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/8354.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3736",
-          "espnId": "3736",
+          "id": "443",
+          "espnId": "443",
           "provider": "espn",
-          "identity": "espn:3736",
-          "name": "SC Cambuur",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
+          "identity": "espn:443",
+          "name": "Panathinaikos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/443.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -23163,16 +20804,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:gre.1",
+        "name": "الدوري اليوناني",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875497",
+      "externalId": "401896702",
       "externalIds": {
-        "espn": "401875497",
-        "espn-league": "ned.1"
+        "espn": "401896702",
+        "espn-league": "gre.1"
       },
       "details": {
         "events": [],
@@ -23183,33 +20824,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875496",
-        "providerMatchId": "401875496",
-        "date": "2027-01-10T13:30Z",
+        "id": "espn-gre.1-401896701",
+        "providerMatchId": "401896701",
+        "date": "2027-01-10T17:30Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "2726",
-          "espnId": "2726",
+          "id": "11553",
+          "espnId": "11553",
           "provider": "espn",
-          "identity": "espn:2726",
-          "name": "ADO Den Haag",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
+          "identity": "espn:11553",
+          "name": "Aris",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11553.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11553.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3735",
-          "espnId": "3735",
+          "id": "605",
+          "espnId": "605",
           "provider": "espn",
-          "identity": "espn:3735",
-          "name": "Telstar",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
+          "identity": "espn:605",
+          "name": "PAOK",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/605.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/605.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -23219,16 +20860,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:gre.1",
+        "name": "الدوري اليوناني",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875496",
+      "externalId": "401896701",
       "externalIds": {
-        "espn": "401875496",
-        "espn-league": "ned.1"
+        "espn": "401896701",
+        "espn-league": "gre.1"
       },
       "details": {
         "events": [],
@@ -23239,33 +20880,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875495",
-        "providerMatchId": "401875495",
-        "date": "2027-01-10T13:30Z",
+        "id": "espn-gre.1-401896699",
+        "providerMatchId": "401896699",
+        "date": "2027-01-10T17:30Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "142",
-          "espnId": "142",
+          "id": "11431",
+          "espnId": "11431",
           "provider": "espn",
-          "identity": "espn:142",
-          "name": "Feyenoord Rotterdam",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+          "identity": "espn:11431",
+          "name": "Panetolikos",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11431.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11431.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "148",
-          "espnId": "148",
+          "id": "21969",
+          "espnId": "21969",
           "provider": "espn",
-          "identity": "espn:148",
-          "name": "PSV Eindhoven",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+          "identity": "espn:21969",
+          "name": "Kifisia",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21969.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/21969.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -23275,16 +20916,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:gre.1",
+        "name": "الدوري اليوناني",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875495",
+      "externalId": "401896699",
       "externalIds": {
-        "espn": "401875495",
-        "espn-league": "ned.1"
+        "espn": "401896699",
+        "espn-league": "gre.1"
       },
       "details": {
         "events": [],
@@ -23295,33 +20936,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899468",
-        "providerMatchId": "401899468",
-        "date": "2027-01-10T14:00Z",
+        "id": "espn-tur.1-401888213",
+        "providerMatchId": "401888213",
+        "date": "2027-01-15T17:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3346",
-          "espnId": "3346",
+          "id": "20070",
+          "espnId": "20070",
           "provider": "espn",
-          "identity": "espn:3346",
-          "name": "Ascoli",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3346.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3346.png",
+          "identity": "espn:20070",
+          "name": "Gaziantep FK",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3257",
-          "espnId": "3257",
+          "id": "432",
+          "espnId": "432",
           "provider": "espn",
-          "identity": "espn:3257",
-          "name": "Catanzaro",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
+          "identity": "espn:432",
+          "name": "Galatasaray",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -23331,184 +20972,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:tur.1",
+        "name": "الدوري التركي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899468",
+      "externalId": "401888213",
       "externalIds": {
-        "espn": "401899468",
-        "espn-league": "ita.2"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ned.1-401875494",
-        "providerMatchId": "401875494",
-        "date": "2027-01-10T15:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "145",
-          "espnId": "145",
-          "provider": "espn",
-          "identity": "espn:145",
-          "name": "FC Groningen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "3706",
-          "espnId": "3706",
-          "provider": "espn",
-          "identity": "espn:3706",
-          "name": "Go Ahead Eagles",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401875494",
-      "externalIds": {
-        "espn": "401875494",
-        "espn-league": "ned.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ita.2-401899461",
-        "providerMatchId": "401899461",
-        "date": "2027-01-10T16:15Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "3956",
-          "espnId": "3956",
-          "provider": "espn",
-          "identity": "espn:3956",
-          "name": "Pisa",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "4055",
-          "espnId": "4055",
-          "provider": "espn",
-          "identity": "espn:4055",
-          "name": "US Avellino",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401899461",
-      "externalIds": {
-        "espn": "401899461",
-        "espn-league": "ita.2"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ita.2-401899450",
-        "providerMatchId": "401899450",
-        "date": "2027-01-15T19:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "2734",
-          "espnId": "2734",
-          "provider": "espn",
-          "identity": "espn:2734",
-          "name": "Sampdoria",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "3991",
-          "espnId": "3991",
-          "provider": "espn",
-          "identity": "espn:3991",
-          "name": "Mantova",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401899450",
-      "externalIds": {
-        "espn": "401899450",
-        "espn-league": "ita.2"
+        "espn": "401888213",
+        "espn-league": "tur.1"
       },
       "details": {
         "events": [],
