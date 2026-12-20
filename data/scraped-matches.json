@@ -1,10 +1,10 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-20T20:04:53.327Z",
+  "updatedAt": "2026-12-20T23:34:20.055Z",
   "source": "football-data.org + ESPN + OpenFootball + TheSportsDB enrichment",
   "coverageWindow": {
-    "from": "2026-12-18T20:04:19.853Z",
-    "to": "2026-12-20T20:04:19.853Z"
+    "from": "2026-12-18T23:33:51.422Z",
+    "to": "2026-12-20T23:33:51.422Z"
   },
   "sourcePolicy": {
     "primary": "football-data.org",
@@ -35,7 +35,7 @@
         "endDate": "2027-06-01T03:59Z",
         "displayName": "2026-27 English Premier League"
       },
-      "updatedAt": "2026-12-20T20:04:47.037Z",
+      "updatedAt": "2026-12-20T23:34:14.385Z",
       "groups": [
         {
           "name": "2026-27 English Premier League",
@@ -1904,7 +1904,7 @@
         "endDate": "2027-07-01T03:59Z",
         "displayName": "2026-27 Italian Serie A"
       },
-      "updatedAt": "2026-12-20T20:04:47.221Z",
+      "updatedAt": "2026-12-20T23:34:14.488Z",
       "groups": [
         {
           "name": "2026-2027 Italian Serie A",
@@ -2052,11 +2052,11 @@
                 "name": "Atalanta",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png"
               },
-              "played": 15,
+              "played": 16,
               "wins": 6,
-              "draws": 4,
+              "draws": 5,
               "losses": 5,
-              "points": 22,
+              "points": 23,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -2069,11 +2069,11 @@
                 "name": "Napoli",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png"
               },
-              "played": 15,
+              "played": 16,
               "wins": 5,
-              "draws": 5,
+              "draws": 6,
               "losses": 5,
-              "points": 20,
+              "points": 21,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -5977,7 +5977,7 @@
         "endDate": "2027-06-01T03:59Z",
         "displayName": "2027 MLS"
       },
-      "updatedAt": "2026-12-18T23:43:01.488Z",
+      "updatedAt": "2026-12-20T23:34:14.577Z",
       "groups": [
         {
           "name": "Eastern Conference",
@@ -6512,7 +6512,7 @@
         "endDate": "2026-06-01T03:59Z",
         "displayName": "2025-26 Scottish League Two"
       },
-      "updatedAt": "2026-12-18T23:43:01.570Z",
+      "updatedAt": "2026-12-20T23:34:14.663Z",
       "groups": [
         {
           "name": "2025-26 Scottish League Two",
@@ -6702,7 +6702,7 @@
         "endDate": "2027-06-01T03:59Z",
         "displayName": "2026-27 Spanish LALIGA"
       },
-      "updatedAt": "2026-12-20T20:04:47.098Z",
+      "updatedAt": "2026-12-20T23:34:14.415Z",
       "groups": [
         {
           "name": "2026-27 LALIGA",
@@ -6731,11 +6731,11 @@
                 "name": "Real Madrid",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png"
               },
-              "played": 17,
-              "wins": 13,
+              "played": 18,
+              "wins": 14,
               "draws": 1,
               "losses": 3,
-              "points": 40,
+              "points": 43,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -6918,10 +6918,10 @@
                 "name": "Deportivo",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png"
               },
-              "played": 16,
+              "played": 17,
               "wins": 4,
               "draws": 7,
-              "losses": 5,
+              "losses": 6,
               "points": 19,
               "goalsFor": null,
               "goalsAgainst": null,
@@ -9602,7 +9602,7 @@
         "endDate": "2027-06-01T03:59Z",
         "displayName": "2026-27 French Ligue 1"
       },
-      "updatedAt": "2026-12-20T20:04:47.265Z",
+      "updatedAt": "2026-12-20T23:34:14.528Z",
       "groups": [
         {
           "name": "French Ligue 1 2026-27",
@@ -11178,7 +11178,7 @@
         "endDate": "2027-07-01T03:59Z",
         "displayName": "2026-27 German Bundesliga"
       },
-      "updatedAt": "2026-12-20T20:04:47.160Z",
+      "updatedAt": "2026-12-20T23:34:14.460Z",
       "groups": [
         {
           "name": "2026-27 German Bundesliga",
@@ -11445,11 +11445,11 @@
                 "name": "Schalke 04",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png"
               },
-              "played": 13,
-              "wins": 2,
+              "played": 14,
+              "wins": 3,
               "draws": 4,
               "losses": 7,
-              "points": 10,
+              "points": 13,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -11479,10 +11479,10 @@
                 "name": "Borussia Mönchengladbach",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png"
               },
-              "played": 13,
+              "played": 14,
               "wins": 1,
               "draws": 3,
-              "losses": 9,
+              "losses": 10,
               "points": 6,
               "goalsFor": null,
               "goalsAgainst": null,
@@ -15408,22 +15408,22 @@
   },
   "counts": {
     "footballData": 38,
-    "espn": 296,
-    "espnFreshRun": 178,
+    "espn": 267,
+    "espnFreshRun": 149,
     "espnRetained": 118,
-    "espnFutureRotationGroup": 10,
+    "espnFutureRotationGroup": 11,
     "openfootball": 43,
     "openfootballWorld": 69,
     "openfoot": 0,
     "openfootLogosEnriched": 0,
     "openfootLogoSearches": 0,
-    "total": 251,
+    "total": 224,
     "theSportsDbEnriched": 0,
-    "standingsRefreshed": 8,
-    "standingsRotationGroup": 10,
+    "standingsRefreshed": 7,
+    "standingsRotationGroup": 11,
     "standingsLeagues": 41
   },
-  "matchCount": 251,
+  "matchCount": 224,
   "leagues": [
     {
       "id": "openfootball-world:africa-ghana-2000-gh1",
@@ -18040,7 +18040,7 @@
       "source": "espn",
       "file": null,
       "logo": null,
-      "matchCount": 33,
+      "matchCount": 6,
       "currentCoverage": true
     },
     {
@@ -21671,116 +21671,6 @@
     },
     {
       "fixture": {
-        "id": "fd-562016",
-        "providerMatchId": 562016,
-        "date": "2026-12-19T12:30:00Z",
-        "status": {
-          "short": "FT"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 384,
-          "footballDataId": 384,
-          "provider": "football-data.org",
-          "identity": "football-data.org:384",
-          "name": "Millwall FC",
-          "logo": "https://crests.football-data.org/384.png",
-          "logoPath": "https://crests.football-data.org/384.png",
-          "logoSource": "Football-Data.org team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": 348,
-          "footballDataId": 348,
-          "provider": "football-data.org",
-          "identity": "football-data.org:348",
-          "name": "Charlton Athletic FC",
-          "logo": "https://crests.football-data.org/348.png",
-          "logoPath": "https://crests.football-data.org/348.png",
-          "logoSource": "Football-Data.org team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 1,
-        "away": 1
-      },
-      "league": {
-        "id": 2016,
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png"
-      },
-      "competitionType": "domestic",
-      "source": "football-data.org",
-      "externalId": 562016,
-      "externalIds": {
-        "football-data.org": 562016
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "football-data.org"
-      }
-    },
-    {
-      "fixture": {
-        "id": "fd-562022",
-        "providerMatchId": 562022,
-        "date": "2026-12-19T12:30:00Z",
-        "status": {
-          "short": "FT"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 332,
-          "footballDataId": 332,
-          "provider": "football-data.org",
-          "identity": "football-data.org:332",
-          "name": "Birmingham City FC",
-          "logo": "https://crests.football-data.org/332.png",
-          "logoPath": "https://crests.football-data.org/332.png",
-          "logoSource": "Football-Data.org team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": 563,
-          "footballDataId": 563,
-          "provider": "football-data.org",
-          "identity": "football-data.org:563",
-          "name": "West Ham United FC",
-          "logo": "https://crests.football-data.org/563.png",
-          "logoPath": "https://crests.football-data.org/563.png",
-          "logoSource": "Football-Data.org team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 2
-      },
-      "league": {
-        "id": 2016,
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png"
-      },
-      "competitionType": "domestic",
-      "source": "football-data.org",
-      "externalId": 562022,
-      "externalIds": {
-        "football-data.org": 562022
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "football-data.org"
-      }
-    },
-    {
-      "fixture": {
         "id": "fd-562014",
         "providerMatchId": 562014,
         "date": "2026-12-19T12:30:00Z",
@@ -21881,6 +21771,116 @@
       "externalId": 562024,
       "externalIds": {
         "football-data.org": 562024
+      },
+      "details": {
+        "events": [],
+        "statistics": [],
+        "updatedAt": null,
+        "source": "football-data.org"
+      }
+    },
+    {
+      "fixture": {
+        "id": "fd-562016",
+        "providerMatchId": 562016,
+        "date": "2026-12-19T12:30:00Z",
+        "status": {
+          "short": "FT"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 384,
+          "footballDataId": 384,
+          "provider": "football-data.org",
+          "identity": "football-data.org:384",
+          "name": "Millwall FC",
+          "logo": "https://crests.football-data.org/384.png",
+          "logoPath": "https://crests.football-data.org/384.png",
+          "logoSource": "Football-Data.org team ID",
+          "logoQuality": "verified-id"
+        },
+        "away": {
+          "id": 348,
+          "footballDataId": 348,
+          "provider": "football-data.org",
+          "identity": "football-data.org:348",
+          "name": "Charlton Athletic FC",
+          "logo": "https://crests.football-data.org/348.png",
+          "logoPath": "https://crests.football-data.org/348.png",
+          "logoSource": "Football-Data.org team ID",
+          "logoQuality": "verified-id"
+        }
+      },
+      "goals": {
+        "home": 1,
+        "away": 1
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "logo": "https://crests.football-data.org/ELC.png"
+      },
+      "competitionType": "domestic",
+      "source": "football-data.org",
+      "externalId": 562016,
+      "externalIds": {
+        "football-data.org": 562016
+      },
+      "details": {
+        "events": [],
+        "statistics": [],
+        "updatedAt": null,
+        "source": "football-data.org"
+      }
+    },
+    {
+      "fixture": {
+        "id": "fd-562022",
+        "providerMatchId": 562022,
+        "date": "2026-12-19T12:30:00Z",
+        "status": {
+          "short": "FT"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 332,
+          "footballDataId": 332,
+          "provider": "football-data.org",
+          "identity": "football-data.org:332",
+          "name": "Birmingham City FC",
+          "logo": "https://crests.football-data.org/332.png",
+          "logoPath": "https://crests.football-data.org/332.png",
+          "logoSource": "Football-Data.org team ID",
+          "logoQuality": "verified-id"
+        },
+        "away": {
+          "id": 563,
+          "footballDataId": 563,
+          "provider": "football-data.org",
+          "identity": "football-data.org:563",
+          "name": "West Ham United FC",
+          "logo": "https://crests.football-data.org/563.png",
+          "logoPath": "https://crests.football-data.org/563.png",
+          "logoSource": "Football-Data.org team ID",
+          "logoQuality": "verified-id"
+        }
+      },
+      "goals": {
+        "home": 0,
+        "away": 2
+      },
+      "league": {
+        "id": 2016,
+        "name": "Championship",
+        "logo": "https://crests.football-data.org/ELC.png"
+      },
+      "competitionType": "domestic",
+      "source": "football-data.org",
+      "externalId": 562022,
+      "externalIds": {
+        "football-data.org": 562022
       },
       "details": {
         "events": [],
@@ -23117,61 +23117,6 @@
     },
     {
       "fixture": {
-        "id": "fd-565901",
-        "providerMatchId": 565901,
-        "date": "2026-12-19T14:30:00Z",
-        "status": {
-          "short": "FT"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 16,
-          "footballDataId": 16,
-          "provider": "football-data.org",
-          "identity": "football-data.org:16",
-          "name": "FC Augsburg",
-          "logo": "https://crests.football-data.org/16.png",
-          "logoPath": "https://crests.football-data.org/16.png",
-          "logoSource": "Football-Data.org team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": 29,
-          "footballDataId": 29,
-          "provider": "football-data.org",
-          "identity": "football-data.org:29",
-          "name": "SC Paderborn 07",
-          "logo": "https://crests.football-data.org/29.png",
-          "logoPath": "https://crests.football-data.org/29.png",
-          "logoSource": "Football-Data.org team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 3,
-        "away": 2
-      },
-      "league": {
-        "id": 2002,
-        "name": "Bundesliga",
-        "logo": "https://crests.football-data.org/BL1.png"
-      },
-      "competitionType": "domestic",
-      "source": "football-data.org",
-      "externalId": 565901,
-      "externalIds": {
-        "football-data.org": 565901
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "football-data.org"
-      }
-    },
-    {
-      "fixture": {
         "id": "fd-565895",
         "providerMatchId": 565895,
         "date": "2026-12-19T14:30:00Z",
@@ -23217,6 +23162,61 @@
       "externalId": 565895,
       "externalIds": {
         "football-data.org": 565895
+      },
+      "details": {
+        "events": [],
+        "statistics": [],
+        "updatedAt": null,
+        "source": "football-data.org"
+      }
+    },
+    {
+      "fixture": {
+        "id": "fd-565901",
+        "providerMatchId": 565901,
+        "date": "2026-12-19T14:30:00Z",
+        "status": {
+          "short": "FT"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 16,
+          "footballDataId": 16,
+          "provider": "football-data.org",
+          "identity": "football-data.org:16",
+          "name": "FC Augsburg",
+          "logo": "https://crests.football-data.org/16.png",
+          "logoPath": "https://crests.football-data.org/16.png",
+          "logoSource": "Football-Data.org team ID",
+          "logoQuality": "verified-id"
+        },
+        "away": {
+          "id": 29,
+          "footballDataId": 29,
+          "provider": "football-data.org",
+          "identity": "football-data.org:29",
+          "name": "SC Paderborn 07",
+          "logo": "https://crests.football-data.org/29.png",
+          "logoPath": "https://crests.football-data.org/29.png",
+          "logoSource": "Football-Data.org team ID",
+          "logoQuality": "verified-id"
+        }
+      },
+      "goals": {
+        "home": 3,
+        "away": 2
+      },
+      "league": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "logo": "https://crests.football-data.org/BL1.png"
+      },
+      "competitionType": "domestic",
+      "source": "football-data.org",
+      "externalId": 565901,
+      "externalIds": {
+        "football-data.org": 565901
       },
       "details": {
         "events": [],
@@ -23395,6 +23395,61 @@
     },
     {
       "fixture": {
+        "id": "fd-560696",
+        "providerMatchId": 560696,
+        "date": "2026-12-19T15:00:00Z",
+        "status": {
+          "short": "FT"
+        }
+      },
+      "teams": {
+        "home": {
+          "id": 65,
+          "footballDataId": 65,
+          "provider": "football-data.org",
+          "identity": "football-data.org:65",
+          "name": "Manchester City FC",
+          "logo": "https://crests.football-data.org/65.png",
+          "logoPath": "https://crests.football-data.org/65.png",
+          "logoSource": "Football-Data.org team ID",
+          "logoQuality": "verified-id"
+        },
+        "away": {
+          "id": 322,
+          "footballDataId": 322,
+          "provider": "football-data.org",
+          "identity": "football-data.org:322",
+          "name": "Hull City AFC",
+          "logo": "https://crests.football-data.org/322.png",
+          "logoPath": "https://crests.football-data.org/322.png",
+          "logoSource": "Football-Data.org team ID",
+          "logoQuality": "verified-id"
+        }
+      },
+      "goals": {
+        "home": 2,
+        "away": 1
+      },
+      "league": {
+        "id": 2021,
+        "name": "Premier League",
+        "logo": "https://crests.football-data.org/PL.png"
+      },
+      "competitionType": "domestic",
+      "source": "football-data.org",
+      "externalId": 560696,
+      "externalIds": {
+        "football-data.org": 560696
+      },
+      "details": {
+        "events": [],
+        "statistics": [],
+        "updatedAt": null,
+        "source": "football-data.org"
+      }
+    },
+    {
+      "fixture": {
         "id": "fd-562020",
         "providerMatchId": 562020,
         "date": "2026-12-19T15:00:00Z",
@@ -23560,8 +23615,8 @@
     },
     {
       "fixture": {
-        "id": "fd-560696",
-        "providerMatchId": 560696,
+        "id": "fd-562019",
+        "providerMatchId": 562019,
         "date": "2026-12-19T15:00:00Z",
         "status": {
           "short": "FT"
@@ -23569,24 +23624,24 @@
       },
       "teams": {
         "home": {
-          "id": 65,
-          "footballDataId": 65,
+          "id": 404,
+          "footballDataId": 404,
           "provider": "football-data.org",
-          "identity": "football-data.org:65",
-          "name": "Manchester City FC",
-          "logo": "https://crests.football-data.org/65.png",
-          "logoPath": "https://crests.football-data.org/65.png",
+          "identity": "football-data.org:404",
+          "name": "Wrexham AFC",
+          "logo": "https://crests.football-data.org/404.png",
+          "logoPath": "https://crests.football-data.org/404.png",
           "logoSource": "Football-Data.org team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": 322,
-          "footballDataId": 322,
+          "id": 69,
+          "footballDataId": 69,
           "provider": "football-data.org",
-          "identity": "football-data.org:322",
-          "name": "Hull City AFC",
-          "logo": "https://crests.football-data.org/322.png",
-          "logoPath": "https://crests.football-data.org/322.png",
+          "identity": "football-data.org:69",
+          "name": "Queens Park Rangers FC",
+          "logo": "https://crests.football-data.org/69.png",
+          "logoPath": "https://crests.football-data.org/69.png",
           "logoSource": "Football-Data.org team ID",
           "logoQuality": "verified-id"
         }
@@ -23596,15 +23651,15 @@
         "away": 1
       },
       "league": {
-        "id": 2021,
-        "name": "Premier League",
-        "logo": "https://crests.football-data.org/PL.png"
+        "id": 2016,
+        "name": "Championship",
+        "logo": "https://crests.football-data.org/ELC.png"
       },
       "competitionType": "domestic",
       "source": "football-data.org",
-      "externalId": 560696,
+      "externalId": 562019,
       "externalIds": {
-        "football-data.org": 560696
+        "football-data.org": 562019
       },
       "details": {
         "events": [],
@@ -23825,61 +23880,6 @@
       "externalId": 562013,
       "externalIds": {
         "football-data.org": 562013
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "football-data.org"
-      }
-    },
-    {
-      "fixture": {
-        "id": "fd-562019",
-        "providerMatchId": 562019,
-        "date": "2026-12-19T15:00:00Z",
-        "status": {
-          "short": "FT"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": 404,
-          "footballDataId": 404,
-          "provider": "football-data.org",
-          "identity": "football-data.org:404",
-          "name": "Wrexham AFC",
-          "logo": "https://crests.football-data.org/404.png",
-          "logoPath": "https://crests.football-data.org/404.png",
-          "logoSource": "Football-Data.org team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": 69,
-          "footballDataId": 69,
-          "provider": "football-data.org",
-          "identity": "football-data.org:69",
-          "name": "Queens Park Rangers FC",
-          "logo": "https://crests.football-data.org/69.png",
-          "logoPath": "https://crests.football-data.org/69.png",
-          "logoSource": "Football-Data.org team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 2,
-        "away": 1
-      },
-      "league": {
-        "id": 2016,
-        "name": "Championship",
-        "logo": "https://crests.football-data.org/ELC.png"
-      },
-      "competitionType": "domestic",
-      "source": "football-data.org",
-      "externalId": 562019,
-      "externalIds": {
-        "football-data.org": 562019
       },
       "details": {
         "events": [],
@@ -30530,1518 +30530,6 @@
       "externalIds": {
         "espn": "401885359",
         "espn-league": "por.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878302",
-        "providerMatchId": "401878302",
-        "date": "2026-12-26T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "256",
-          "espnId": "256",
-          "provider": "espn",
-          "identity": "espn:256",
-          "name": "Celtic",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "266",
-          "espnId": "266",
-          "provider": "espn",
-          "identity": "espn:266",
-          "name": "Motherwell",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878302",
-      "externalIds": {
-        "espn": "401878302",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878301",
-        "providerMatchId": "401878301",
-        "date": "2026-12-26T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "261",
-          "espnId": "261",
-          "provider": "espn",
-          "identity": "espn:261",
-          "name": "Dundee",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "250",
-          "espnId": "250",
-          "provider": "espn",
-          "identity": "espn:250",
-          "name": "St Mirren",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878301",
-      "externalIds": {
-        "espn": "401878301",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878300",
-        "providerMatchId": "401878300",
-        "date": "2026-12-26T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "254",
-          "espnId": "254",
-          "provider": "espn",
-          "identity": "espn:254",
-          "name": "Falkirk",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "264",
-          "espnId": "264",
-          "provider": "espn",
-          "identity": "espn:264",
-          "name": "Dundee United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878300",
-      "externalIds": {
-        "espn": "401878300",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878297",
-        "providerMatchId": "401878297",
-        "date": "2026-12-26T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "267",
-          "espnId": "267",
-          "provider": "espn",
-          "identity": "espn:267",
-          "name": "St Johnstone",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "263",
-          "espnId": "263",
-          "provider": "espn",
-          "identity": "espn:263",
-          "name": "Aberdeen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878297",
-      "externalIds": {
-        "espn": "401878297",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878298",
-        "providerMatchId": "401878298",
-        "date": "2026-12-26T17:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "260",
-          "espnId": "260",
-          "provider": "espn",
-          "identity": "espn:260",
-          "name": "Kilmarnock",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "257",
-          "espnId": "257",
-          "provider": "espn",
-          "identity": "espn:257",
-          "name": "Rangers",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878298",
-      "externalIds": {
-        "espn": "401878298",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878299",
-        "providerMatchId": "401878299",
-        "date": "2026-12-27T12:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "262",
-          "espnId": "262",
-          "provider": "espn",
-          "identity": "espn:262",
-          "name": "Heart of Midlothian",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "258",
-          "espnId": "258",
-          "provider": "espn",
-          "identity": "espn:258",
-          "name": "Hibernian",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878299",
-      "externalIds": {
-        "espn": "401878299",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878296",
-        "providerMatchId": "401878296",
-        "date": "2026-12-30T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "263",
-          "espnId": "263",
-          "provider": "espn",
-          "identity": "espn:263",
-          "name": "Aberdeen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "266",
-          "espnId": "266",
-          "provider": "espn",
-          "identity": "espn:266",
-          "name": "Motherwell",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878296",
-      "externalIds": {
-        "espn": "401878296",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878295",
-        "providerMatchId": "401878295",
-        "date": "2026-12-30T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "264",
-          "espnId": "264",
-          "provider": "espn",
-          "identity": "espn:264",
-          "name": "Dundee United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "256",
-          "espnId": "256",
-          "provider": "espn",
-          "identity": "espn:256",
-          "name": "Celtic",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878295",
-      "externalIds": {
-        "espn": "401878295",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878294",
-        "providerMatchId": "401878294",
-        "date": "2026-12-30T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "258",
-          "espnId": "258",
-          "provider": "espn",
-          "identity": "espn:258",
-          "name": "Hibernian",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "250",
-          "espnId": "250",
-          "provider": "espn",
-          "identity": "espn:250",
-          "name": "St Mirren",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878294",
-      "externalIds": {
-        "espn": "401878294",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878293",
-        "providerMatchId": "401878293",
-        "date": "2026-12-30T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "260",
-          "espnId": "260",
-          "provider": "espn",
-          "identity": "espn:260",
-          "name": "Kilmarnock",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "254",
-          "espnId": "254",
-          "provider": "espn",
-          "identity": "espn:254",
-          "name": "Falkirk",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878293",
-      "externalIds": {
-        "espn": "401878293",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878292",
-        "providerMatchId": "401878292",
-        "date": "2026-12-30T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "257",
-          "espnId": "257",
-          "provider": "espn",
-          "identity": "espn:257",
-          "name": "Rangers",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "261",
-          "espnId": "261",
-          "provider": "espn",
-          "identity": "espn:261",
-          "name": "Dundee",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878292",
-      "externalIds": {
-        "espn": "401878292",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878291",
-        "providerMatchId": "401878291",
-        "date": "2026-12-30T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "267",
-          "espnId": "267",
-          "provider": "espn",
-          "identity": "espn:267",
-          "name": "St Johnstone",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "262",
-          "espnId": "262",
-          "provider": "espn",
-          "identity": "espn:262",
-          "name": "Heart of Midlothian",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878291",
-      "externalIds": {
-        "espn": "401878291",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878290",
-        "providerMatchId": "401878290",
-        "date": "2027-01-02T12:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "261",
-          "espnId": "261",
-          "provider": "espn",
-          "identity": "espn:261",
-          "name": "Dundee",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "264",
-          "espnId": "264",
-          "provider": "espn",
-          "identity": "espn:264",
-          "name": "Dundee United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878290",
-      "externalIds": {
-        "espn": "401878290",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878289",
-        "providerMatchId": "401878289",
-        "date": "2027-01-02T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "254",
-          "espnId": "254",
-          "provider": "espn",
-          "identity": "espn:254",
-          "name": "Falkirk",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "258",
-          "espnId": "258",
-          "provider": "espn",
-          "identity": "espn:258",
-          "name": "Hibernian",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878289",
-      "externalIds": {
-        "espn": "401878289",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878288",
-        "providerMatchId": "401878288",
-        "date": "2027-01-02T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "262",
-          "espnId": "262",
-          "provider": "espn",
-          "identity": "espn:262",
-          "name": "Heart of Midlothian",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "260",
-          "espnId": "260",
-          "provider": "espn",
-          "identity": "espn:260",
-          "name": "Kilmarnock",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878288",
-      "externalIds": {
-        "espn": "401878288",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878287",
-        "providerMatchId": "401878287",
-        "date": "2027-01-02T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "266",
-          "espnId": "266",
-          "provider": "espn",
-          "identity": "espn:266",
-          "name": "Motherwell",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "267",
-          "espnId": "267",
-          "provider": "espn",
-          "identity": "espn:267",
-          "name": "St Johnstone",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878287",
-      "externalIds": {
-        "espn": "401878287",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878286",
-        "providerMatchId": "401878286",
-        "date": "2027-01-03T12:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "257",
-          "espnId": "257",
-          "provider": "espn",
-          "identity": "espn:257",
-          "name": "Rangers",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "256",
-          "espnId": "256",
-          "provider": "espn",
-          "identity": "espn:256",
-          "name": "Celtic",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878286",
-      "externalIds": {
-        "espn": "401878286",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878285",
-        "providerMatchId": "401878285",
-        "date": "2027-01-03T14:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "250",
-          "espnId": "250",
-          "provider": "espn",
-          "identity": "espn:250",
-          "name": "St Mirren",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "263",
-          "espnId": "263",
-          "provider": "espn",
-          "identity": "espn:263",
-          "name": "Aberdeen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878285",
-      "externalIds": {
-        "espn": "401878285",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878284",
-        "providerMatchId": "401878284",
-        "date": "2027-01-09T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "263",
-          "espnId": "263",
-          "provider": "espn",
-          "identity": "espn:263",
-          "name": "Aberdeen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "262",
-          "espnId": "262",
-          "provider": "espn",
-          "identity": "espn:262",
-          "name": "Heart of Midlothian",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878284",
-      "externalIds": {
-        "espn": "401878284",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878283",
-        "providerMatchId": "401878283",
-        "date": "2027-01-09T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "256",
-          "espnId": "256",
-          "provider": "espn",
-          "identity": "espn:256",
-          "name": "Celtic",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "261",
-          "espnId": "261",
-          "provider": "espn",
-          "identity": "espn:261",
-          "name": "Dundee",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878283",
-      "externalIds": {
-        "espn": "401878283",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878281",
-        "providerMatchId": "401878281",
-        "date": "2027-01-09T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "258",
-          "espnId": "258",
-          "provider": "espn",
-          "identity": "espn:258",
-          "name": "Hibernian",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "266",
-          "espnId": "266",
-          "provider": "espn",
-          "identity": "espn:266",
-          "name": "Motherwell",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878281",
-      "externalIds": {
-        "espn": "401878281",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878280",
-        "providerMatchId": "401878280",
-        "date": "2027-01-09T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "260",
-          "espnId": "260",
-          "provider": "espn",
-          "identity": "espn:260",
-          "name": "Kilmarnock",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "250",
-          "espnId": "250",
-          "provider": "espn",
-          "identity": "espn:250",
-          "name": "St Mirren",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878280",
-      "externalIds": {
-        "espn": "401878280",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878279",
-        "providerMatchId": "401878279",
-        "date": "2027-01-09T15:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "267",
-          "espnId": "267",
-          "provider": "espn",
-          "identity": "espn:267",
-          "name": "St Johnstone",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "254",
-          "espnId": "254",
-          "provider": "espn",
-          "identity": "espn:254",
-          "name": "Falkirk",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878279",
-      "externalIds": {
-        "espn": "401878279",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878282",
-        "providerMatchId": "401878282",
-        "date": "2027-01-09T17:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "264",
-          "espnId": "264",
-          "provider": "espn",
-          "identity": "espn:264",
-          "name": "Dundee United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "257",
-          "espnId": "257",
-          "provider": "espn",
-          "identity": "espn:257",
-          "name": "Rangers",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878282",
-      "externalIds": {
-        "espn": "401878282",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878350",
-        "providerMatchId": "401878350",
-        "date": "2027-01-12T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "264",
-          "espnId": "264",
-          "provider": "espn",
-          "identity": "espn:264",
-          "name": "Dundee United",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "262",
-          "espnId": "262",
-          "provider": "espn",
-          "identity": "espn:262",
-          "name": "Heart of Midlothian",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878350",
-      "externalIds": {
-        "espn": "401878350",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878314",
-        "providerMatchId": "401878314",
-        "date": "2027-01-13T19:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "256",
-          "espnId": "256",
-          "provider": "espn",
-          "identity": "espn:256",
-          "name": "Celtic",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "258",
-          "espnId": "258",
-          "provider": "espn",
-          "identity": "espn:258",
-          "name": "Hibernian",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878314",
-      "externalIds": {
-        "espn": "401878314",
-        "espn-league": "sco.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-sco.1-401878309",
-        "providerMatchId": "401878309",
-        "date": "2027-01-13T20:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "267",
-          "espnId": "267",
-          "provider": "espn",
-          "identity": "espn:267",
-          "name": "St Johnstone",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "257",
-          "espnId": "257",
-          "provider": "espn",
-          "identity": "espn:257",
-          "name": "Rangers",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:sco.1",
-        "name": "الدوري الاسكتلندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401878309",
-      "externalIds": {
-        "espn": "401878309",
-        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
