@@ -1,10 +1,10 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-29T12:32:17.306Z",
+  "updatedAt": "2026-12-29T21:12:36.613Z",
   "source": "football-data.org + ESPN + OpenFootball + TheSportsDB enrichment",
   "coverageWindow": {
-    "from": "2026-12-27T12:31:38.114Z",
-    "to": "2026-12-29T12:31:38.114Z"
+    "from": "2026-12-27T21:12:02.642Z",
+    "to": "2026-12-29T21:12:02.642Z"
   },
   "sourcePolicy": {
     "primary": "football-data.org",
@@ -35,7 +35,7 @@
         "endDate": "2027-06-01T03:59Z",
         "displayName": "2026-27 English Premier League"
       },
-      "updatedAt": "2026-12-29T12:32:08.775Z",
+      "updatedAt": "2026-12-29T21:12:28.677Z",
       "groups": [
         {
           "name": "2026-27 English Premier League",
@@ -1904,7 +1904,7 @@
         "endDate": "2027-07-01T03:59Z",
         "displayName": "2026-27 Italian Serie A"
       },
-      "updatedAt": "2026-12-29T12:32:08.864Z",
+      "updatedAt": "2026-12-29T21:12:28.715Z",
       "groups": [
         {
           "name": "2026-2027 Italian Serie A",
@@ -5300,7 +5300,7 @@
         "endDate": "2027-06-01T03:59Z",
         "displayName": "2026-27 Scottish Premiership"
       },
-      "updatedAt": "2026-12-22T21:28:12.204Z",
+      "updatedAt": "2026-12-29T21:12:28.744Z",
       "groups": [
         {
           "name": "First Phase",
@@ -5312,11 +5312,11 @@
                 "name": "Rangers",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png"
               },
-              "played": 18,
-              "wins": 14,
+              "played": 19,
+              "wins": 15,
               "draws": 3,
               "losses": 1,
-              "points": 45,
+              "points": 48,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -5329,11 +5329,11 @@
                 "name": "Celtic",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png"
               },
-              "played": 18,
+              "played": 19,
               "wins": 14,
-              "draws": 1,
+              "draws": 2,
               "losses": 3,
-              "points": 43,
+              "points": 44,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -5346,11 +5346,11 @@
                 "name": "Heart of Midlothian",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png"
               },
-              "played": 18,
-              "wins": 11,
+              "played": 19,
+              "wins": 12,
               "draws": 2,
               "losses": 5,
-              "points": 35,
+              "points": 38,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -5359,15 +5359,15 @@
             {
               "rank": 4,
               "team": {
-                "id": "254",
-                "name": "Falkirk",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png"
+                "id": "264",
+                "name": "Dundee United",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png"
               },
               "played": 19,
-              "wins": 7,
-              "draws": 6,
+              "wins": 8,
+              "draws": 5,
               "losses": 6,
-              "points": 27,
+              "points": 29,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -5376,15 +5376,15 @@
             {
               "rank": 5,
               "team": {
-                "id": "264",
-                "name": "Dundee United",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png"
+                "id": "254",
+                "name": "Falkirk",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png"
               },
-              "played": 18,
+              "played": 20,
               "wins": 7,
-              "draws": 5,
-              "losses": 6,
-              "points": 26,
+              "draws": 6,
+              "losses": 7,
+              "points": 27,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -5393,15 +5393,15 @@
             {
               "rank": 6,
               "team": {
-                "id": "267",
-                "name": "St Johnstone",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png"
+                "id": "261",
+                "name": "Dundee",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png"
               },
-              "played": 18,
-              "wins": 5,
-              "draws": 6,
-              "losses": 7,
-              "points": 21,
+              "played": 20,
+              "wins": 7,
+              "draws": 2,
+              "losses": 11,
+              "points": 23,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -5410,14 +5410,14 @@
             {
               "rank": 7,
               "team": {
-                "id": "250",
-                "name": "St Mirren",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png"
+                "id": "266",
+                "name": "Motherwell",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png"
               },
-              "played": 19,
-              "wins": 6,
-              "draws": 3,
-              "losses": 10,
+              "played": 20,
+              "wins": 5,
+              "draws": 6,
+              "losses": 9,
               "points": 21,
               "goalsFor": null,
               "goalsAgainst": null,
@@ -5427,15 +5427,15 @@
             {
               "rank": 8,
               "team": {
-                "id": "266",
-                "name": "Motherwell",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png"
+                "id": "267",
+                "name": "St Johnstone",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png"
               },
               "played": 19,
               "wins": 5,
-              "draws": 5,
-              "losses": 9,
-              "points": 20,
+              "draws": 6,
+              "losses": 8,
+              "points": 21,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -5444,15 +5444,15 @@
             {
               "rank": 9,
               "team": {
-                "id": "261",
-                "name": "Dundee",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png"
+                "id": "263",
+                "name": "Aberdeen",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png"
               },
-              "played": 19,
+              "played": 20,
               "wins": 6,
-              "draws": 2,
+              "draws": 3,
               "losses": 11,
-              "points": 20,
+              "points": 21,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -5461,15 +5461,15 @@
             {
               "rank": 10,
               "team": {
-                "id": "258",
-                "name": "Hibernian",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png"
+                "id": "250",
+                "name": "St Mirren",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png"
               },
-              "played": 18,
-              "wins": 5,
+              "played": 20,
+              "wins": 6,
               "draws": 3,
-              "losses": 10,
-              "points": 18,
+              "losses": 11,
+              "points": 21,
               "goalsFor": null,
               "goalsAgainst": null,
               "goalDifference": null,
@@ -5478,9 +5478,9 @@
             {
               "rank": 11,
               "team": {
-                "id": "263",
-                "name": "Aberdeen",
-                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png"
+                "id": "258",
+                "name": "Hibernian",
+                "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png"
               },
               "played": 19,
               "wins": 5,
@@ -5499,10 +5499,10 @@
                 "name": "Kilmarnock",
                 "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png"
               },
-              "played": 19,
+              "played": 20,
               "wins": 5,
               "draws": 3,
-              "losses": 11,
+              "losses": 12,
               "points": 18,
               "goalsFor": null,
               "goalsAgainst": null,
@@ -5524,7 +5524,7 @@
         "endDate": "2026-06-01T03:59Z",
         "displayName": "2025-26 Cypriot First Division"
       },
-      "updatedAt": "2026-12-22T21:28:12.229Z",
+      "updatedAt": "2026-12-29T21:12:28.781Z",
       "groups": [
         {
           "name": "Group Championship",
@@ -5787,7 +5787,7 @@
         "endDate": "2026-06-01T03:59Z",
         "displayName": "2025-26 Scottish League One"
       },
-      "updatedAt": "2026-12-22T21:28:12.279Z",
+      "updatedAt": "2026-12-29T21:12:28.815Z",
       "groups": [
         {
           "name": "2025-2026 Scottish Division Two",
@@ -6702,7 +6702,7 @@
         "endDate": "2027-06-01T03:59Z",
         "displayName": "2026-27 Spanish LALIGA"
       },
-      "updatedAt": "2026-12-29T12:32:08.787Z",
+      "updatedAt": "2026-12-29T21:12:28.692Z",
       "groups": [
         {
           "name": "2026-27 LALIGA",
@@ -9602,7 +9602,7 @@
         "endDate": "2027-06-01T03:59Z",
         "displayName": "2026-27 French Ligue 1"
       },
-      "updatedAt": "2026-12-29T12:32:08.920Z",
+      "updatedAt": "2026-12-29T21:12:28.728Z",
       "groups": [
         {
           "name": "French Ligue 1 2026-27",
@@ -11178,7 +11178,7 @@
         "endDate": "2027-07-01T03:59Z",
         "displayName": "2026-27 German Bundesliga"
       },
-      "updatedAt": "2026-12-29T12:32:08.808Z",
+      "updatedAt": "2026-12-29T21:12:28.703Z",
       "groups": [
         {
           "name": "2026-27 German Bundesliga",
@@ -15408,22 +15408,22 @@
   },
   "counts": {
     "footballData": 7,
-    "espn": 205,
-    "espnFreshRun": 154,
+    "espn": 178,
+    "espnFreshRun": 127,
     "espnRetained": 51,
-    "espnFutureRotationGroup": 6,
+    "espnFutureRotationGroup": 10,
     "openfootball": 23,
     "openfootballWorld": 27,
     "openfoot": 0,
     "openfootLogosEnriched": 0,
     "openfootLogoSearches": 0,
-    "total": 192,
+    "total": 165,
     "theSportsDbEnriched": 2,
-    "standingsRefreshed": 9,
-    "standingsRotationGroup": 6,
+    "standingsRefreshed": 8,
+    "standingsRotationGroup": 10,
     "standingsLeagues": 41
   },
-  "matchCount": 192,
+  "matchCount": 165,
   "leagues": [
     {
       "id": "openfootball-world:africa-angola-2000-ao1",
@@ -19349,7 +19349,7 @@
       "source": "espn",
       "file": null,
       "logo": null,
-      "matchCount": 40,
+      "matchCount": 10,
       "currentCoverage": true
     },
     {
@@ -19360,7 +19360,7 @@
       "source": "espn",
       "file": null,
       "logo": null,
-      "matchCount": 6,
+      "matchCount": 33,
       "currentCoverage": true
     },
     {
@@ -19397,17 +19397,6 @@
       "currentCoverage": true
     },
     {
-      "id": "espn:ned.1",
-      "name": "الدوري الهولندي",
-      "region": null,
-      "season": null,
-      "source": "espn",
-      "file": null,
-      "logo": null,
-      "matchCount": 24,
-      "currentCoverage": true
-    },
-    {
       "id": "espn:fifa.friendly",
       "name": "مباريات دولية ودية",
       "region": null,
@@ -19419,9 +19408,9 @@
       "currentCoverage": true
     }
   ],
-  "leagueCount": 363,
-  "currentLeagueCount": 16,
-  "catalogLeagueCount": 363,
+  "leagueCount": 362,
+  "currentLeagueCount": 15,
+  "catalogLeagueCount": 362,
   "matches": [
     {
       "fixture": {
@@ -19628,7 +19617,7 @@
             "intAway": "1"
           }
         ],
-        "updatedAt": "2026-12-29T12:32:09.582Z",
+        "updatedAt": "2026-12-29T21:12:29.142Z",
         "source": "primary provider + TheSportsDB enrichment",
         "theSportsDbEventId": "2494168"
       }
@@ -19894,7 +19883,7 @@
             "intAway": "2"
           }
         ],
-        "updatedAt": "2026-12-29T12:32:12.332Z",
+        "updatedAt": "2026-12-29T21:12:31.800Z",
         "source": "primary provider + TheSportsDB enrichment",
         "theSportsDbEventId": "2501517"
       }
@@ -27421,33 +27410,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875502",
-        "providerMatchId": "401875502",
-        "date": "2027-01-08T19:00Z",
+        "id": "espn-sco.1-401878296",
+        "providerMatchId": "401878296",
+        "date": "2026-12-30T19:45Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "152",
-          "espnId": "152",
+          "id": "263",
+          "espnId": "263",
           "provider": "espn",
-          "identity": "espn:152",
-          "name": "FC Twente",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+          "identity": "espn:263",
+          "name": "Aberdeen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "143",
-          "espnId": "143",
+          "id": "266",
+          "espnId": "266",
           "provider": "espn",
-          "identity": "espn:143",
-          "name": "Fortuna Sittard",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+          "identity": "espn:266",
+          "name": "Motherwell",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -27457,16 +27446,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875502",
+      "externalId": "401878296",
       "externalIds": {
-        "espn": "401875502",
-        "espn-league": "ned.1"
+        "espn": "401878296",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -27477,33 +27466,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899467",
-        "providerMatchId": "401899467",
-        "date": "2027-01-09T14:00Z",
+        "id": "espn-sco.1-401878295",
+        "providerMatchId": "401878295",
+        "date": "2026-12-30T19:45Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3337",
-          "espnId": "3337",
+          "id": "264",
+          "espnId": "264",
           "provider": "espn",
-          "identity": "espn:3337",
-          "name": "Cesena",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3337.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3337.png",
+          "identity": "espn:264",
+          "name": "Dundee United",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "2573",
-          "espnId": "2573",
+          "id": "256",
+          "espnId": "256",
           "provider": "espn",
-          "identity": "espn:2573",
-          "name": "Modena",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2573.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2573.png",
+          "identity": "espn:256",
+          "name": "Celtic",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -27513,16 +27502,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899467",
+      "externalId": "401878295",
       "externalIds": {
-        "espn": "401899467",
-        "espn-league": "ita.2"
+        "espn": "401878295",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -27533,33 +27522,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899466",
-        "providerMatchId": "401899466",
-        "date": "2027-01-09T14:00Z",
+        "id": "espn-sco.1-401878294",
+        "providerMatchId": "401878294",
+        "date": "2026-12-30T19:45Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3975",
-          "espnId": "3975",
+          "id": "258",
+          "espnId": "258",
           "provider": "espn",
-          "identity": "espn:3975",
-          "name": "Juve Stabia",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3975.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3975.png",
+          "identity": "espn:258",
+          "name": "Hibernian",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "2734",
-          "espnId": "2734",
+          "id": "250",
+          "espnId": "250",
           "provider": "espn",
-          "identity": "espn:2734",
-          "name": "Sampdoria",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
+          "identity": "espn:250",
+          "name": "St Mirren",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -27569,16 +27558,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899466",
+      "externalId": "401878294",
       "externalIds": {
-        "espn": "401899466",
-        "espn-league": "ita.2"
+        "espn": "401878294",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -27589,33 +27578,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899464",
-        "providerMatchId": "401899464",
-        "date": "2027-01-09T14:00Z",
+        "id": "espn-sco.1-401878293",
+        "providerMatchId": "401878293",
+        "date": "2026-12-30T19:45Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3991",
-          "espnId": "3991",
+          "id": "260",
+          "espnId": "260",
           "provider": "espn",
-          "identity": "espn:3991",
-          "name": "Mantova",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
+          "identity": "espn:260",
+          "name": "Kilmarnock",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3988",
-          "espnId": "3988",
+          "id": "254",
+          "espnId": "254",
           "provider": "espn",
-          "identity": "espn:3988",
-          "name": "Carrarese",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3988.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3988.png",
+          "identity": "espn:254",
+          "name": "Falkirk",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -27625,16 +27614,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899464",
+      "externalId": "401878293",
       "externalIds": {
-        "espn": "401899464",
-        "espn-league": "ita.2"
+        "espn": "401878293",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -27645,33 +27634,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899463",
-        "providerMatchId": "401899463",
-        "date": "2027-01-09T14:00Z",
+        "id": "espn-sco.1-401878292",
+        "providerMatchId": "401878292",
+        "date": "2026-12-30T19:45Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3952",
-          "espnId": "3952",
+          "id": "257",
+          "espnId": "257",
           "provider": "espn",
-          "identity": "espn:3952",
-          "name": "Padova",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3952.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3952.png",
+          "identity": "espn:257",
+          "name": "Rangers",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "4050",
-          "espnId": "4050",
+          "id": "261",
+          "espnId": "261",
           "provider": "espn",
-          "identity": "espn:4050",
-          "name": "Cremonese",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
+          "identity": "espn:261",
+          "name": "Dundee",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -27681,16 +27670,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899463",
+      "externalId": "401878292",
       "externalIds": {
-        "espn": "401899463",
-        "espn-league": "ita.2"
+        "espn": "401878292",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -27701,33 +27690,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899460",
-        "providerMatchId": "401899460",
-        "date": "2027-01-09T14:00Z",
+        "id": "espn-sco.1-401878291",
+        "providerMatchId": "401878291",
+        "date": "2026-12-30T19:45Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "11139",
-          "espnId": "11139",
+          "id": "267",
+          "espnId": "267",
           "provider": "espn",
-          "identity": "espn:11139",
-          "name": "Sudtirol",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11139.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11139.png",
+          "identity": "espn:267",
+          "name": "St Johnstone",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "4059",
-          "espnId": "4059",
+          "id": "262",
+          "espnId": "262",
           "provider": "espn",
-          "identity": "espn:4059",
-          "name": "Benevento",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4059.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4059.png",
+          "identity": "espn:262",
+          "name": "Heart of Midlothian",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -27737,16 +27726,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899460",
+      "externalId": "401878291",
       "externalIds": {
-        "espn": "401899460",
-        "espn-league": "ita.2"
+        "espn": "401878291",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -27757,33 +27746,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899465",
-        "providerMatchId": "401899465",
-        "date": "2027-01-09T14:00Z",
+        "id": "espn-sco.1-401878290",
+        "providerMatchId": "401878290",
+        "date": "2027-01-02T12:30Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "120",
-          "espnId": "120",
+          "id": "261",
+          "espnId": "261",
           "provider": "espn",
-          "identity": "espn:120",
-          "name": "Vicenza",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/120.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/120.png",
+          "identity": "espn:261",
+          "name": "Dundee",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "11137",
-          "espnId": "11137",
+          "id": "264",
+          "espnId": "264",
           "provider": "espn",
-          "identity": "espn:11137",
-          "name": "Virtus Entella",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11137.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11137.png",
+          "identity": "espn:264",
+          "name": "Dundee United",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -27793,16 +27782,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899465",
+      "externalId": "401878290",
       "externalIds": {
-        "espn": "401899465",
-        "espn-league": "ita.2"
+        "espn": "401878290",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -27813,33 +27802,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875501",
-        "providerMatchId": "401875501",
-        "date": "2027-01-09T15:30Z",
+        "id": "espn-sco.1-401878289",
+        "providerMatchId": "401878289",
+        "date": "2027-01-02T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "151",
-          "espnId": "151",
+          "id": "254",
+          "espnId": "254",
           "provider": "espn",
-          "identity": "espn:151",
-          "name": "Sparta Rotterdam",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
+          "identity": "espn:254",
+          "name": "Falkirk",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "2566",
-          "espnId": "2566",
+          "id": "258",
+          "espnId": "258",
           "provider": "espn",
-          "identity": "espn:2566",
-          "name": "Excelsior",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
+          "identity": "espn:258",
+          "name": "Hibernian",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -27849,16 +27838,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875501",
+      "externalId": "401878289",
       "externalIds": {
-        "espn": "401875501",
-        "espn-league": "ned.1"
+        "espn": "401878289",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -27869,33 +27858,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899462",
-        "providerMatchId": "401899462",
-        "date": "2027-01-09T16:15Z",
+        "id": "espn-sco.1-401878288",
+        "providerMatchId": "401878288",
+        "date": "2027-01-02T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "2923",
-          "espnId": "2923",
+          "id": "262",
+          "espnId": "262",
           "provider": "espn",
-          "identity": "espn:2923",
-          "name": "Palermo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
+          "identity": "espn:262",
+          "name": "Heart of Midlothian",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "2574",
-          "espnId": "2574",
+          "id": "260",
+          "espnId": "260",
           "provider": "espn",
-          "identity": "espn:2574",
-          "name": "Empoli",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
+          "identity": "espn:260",
+          "name": "Kilmarnock",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -27905,16 +27894,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899462",
+      "externalId": "401878288",
       "externalIds": {
-        "espn": "401899462",
-        "espn-league": "ita.2"
+        "espn": "401878288",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -27925,33 +27914,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875500",
-        "providerMatchId": "401875500",
-        "date": "2027-01-09T17:45Z",
+        "id": "espn-sco.1-401878287",
+        "providerMatchId": "401878287",
+        "date": "2027-01-02T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "2565",
-          "espnId": "2565",
+          "id": "266",
+          "espnId": "266",
           "provider": "espn",
-          "identity": "espn:2565",
-          "name": "PEC Zwolle",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+          "identity": "espn:266",
+          "name": "Motherwell",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "153",
-          "espnId": "153",
+          "id": "267",
+          "espnId": "267",
           "provider": "espn",
-          "identity": "espn:153",
-          "name": "FC Utrecht",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+          "identity": "espn:267",
+          "name": "St Johnstone",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -27961,16 +27950,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875500",
+      "externalId": "401878287",
       "externalIds": {
-        "espn": "401875500",
-        "espn-league": "ned.1"
+        "espn": "401878287",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -27981,33 +27970,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899469",
-        "providerMatchId": "401899469",
-        "date": "2027-01-09T18:30Z",
+        "id": "espn-sco.1-401878286",
+        "providerMatchId": "401878286",
+        "date": "2027-01-03T12:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3345",
-          "espnId": "3345",
+          "id": "257",
+          "espnId": "257",
           "provider": "espn",
-          "identity": "espn:3345",
-          "name": "Arezzo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3345.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3345.png",
+          "identity": "espn:257",
+          "name": "Rangers",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "119",
-          "espnId": "119",
+          "id": "256",
+          "espnId": "256",
           "provider": "espn",
-          "identity": "espn:119",
-          "name": "Hellas Verona",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/119.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/119.png",
+          "identity": "espn:256",
+          "name": "Celtic",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28017,16 +28006,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899469",
+      "externalId": "401878286",
       "externalIds": {
-        "espn": "401899469",
-        "espn-league": "ita.2"
+        "espn": "401878286",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -28037,33 +28026,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875499",
-        "providerMatchId": "401875499",
-        "date": "2027-01-09T19:00Z",
+        "id": "espn-sco.1-401878285",
+        "providerMatchId": "401878285",
+        "date": "2027-01-03T14:30Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "156",
-          "espnId": "156",
+          "id": "250",
+          "espnId": "250",
           "provider": "espn",
-          "identity": "espn:156",
-          "name": "Willem II",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+          "identity": "espn:250",
+          "name": "St Mirren",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "139",
-          "espnId": "139",
+          "id": "263",
+          "espnId": "263",
           "provider": "espn",
-          "identity": "espn:139",
-          "name": "Ajax Amsterdam",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+          "identity": "espn:263",
+          "name": "Aberdeen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28073,16 +28062,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875499",
+      "externalId": "401878285",
       "externalIds": {
-        "espn": "401875499",
-        "espn-league": "ned.1"
+        "espn": "401878285",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -28093,33 +28082,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875498",
-        "providerMatchId": "401875498",
-        "date": "2027-01-09T20:00Z",
+        "id": "espn-sco.1-401878284",
+        "providerMatchId": "401878284",
+        "date": "2027-01-09T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "140",
-          "espnId": "140",
+          "id": "263",
+          "espnId": "263",
           "provider": "espn",
-          "identity": "espn:140",
-          "name": "AZ Alkmaar",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+          "identity": "espn:263",
+          "name": "Aberdeen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "146",
-          "espnId": "146",
+          "id": "262",
+          "espnId": "262",
           "provider": "espn",
-          "identity": "espn:146",
-          "name": "Heerenveen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+          "identity": "espn:262",
+          "name": "Heart of Midlothian",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28129,16 +28118,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875498",
+      "externalId": "401878284",
       "externalIds": {
-        "espn": "401875498",
-        "espn-league": "ned.1"
+        "espn": "401878284",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -28149,33 +28138,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875497",
-        "providerMatchId": "401875497",
-        "date": "2027-01-10T11:15Z",
+        "id": "espn-sco.1-401878283",
+        "providerMatchId": "401878283",
+        "date": "2027-01-09T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "147",
-          "espnId": "147",
+          "id": "256",
+          "espnId": "256",
           "provider": "espn",
-          "identity": "espn:147",
-          "name": "NEC Nijmegen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+          "identity": "espn:256",
+          "name": "Celtic",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3736",
-          "espnId": "3736",
+          "id": "261",
+          "espnId": "261",
           "provider": "espn",
-          "identity": "espn:3736",
-          "name": "SC Cambuur",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
+          "identity": "espn:261",
+          "name": "Dundee",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28185,16 +28174,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875497",
+      "externalId": "401878283",
       "externalIds": {
-        "espn": "401875497",
-        "espn-league": "ned.1"
+        "espn": "401878283",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -28205,33 +28194,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875496",
-        "providerMatchId": "401875496",
-        "date": "2027-01-10T13:30Z",
+        "id": "espn-sco.1-401878281",
+        "providerMatchId": "401878281",
+        "date": "2027-01-09T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "2726",
-          "espnId": "2726",
+          "id": "258",
+          "espnId": "258",
           "provider": "espn",
-          "identity": "espn:2726",
-          "name": "ADO Den Haag",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
+          "identity": "espn:258",
+          "name": "Hibernian",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3735",
-          "espnId": "3735",
+          "id": "266",
+          "espnId": "266",
           "provider": "espn",
-          "identity": "espn:3735",
-          "name": "Telstar",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
+          "identity": "espn:266",
+          "name": "Motherwell",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28241,16 +28230,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875496",
+      "externalId": "401878281",
       "externalIds": {
-        "espn": "401875496",
-        "espn-league": "ned.1"
+        "espn": "401878281",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -28261,33 +28250,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875495",
-        "providerMatchId": "401875495",
-        "date": "2027-01-10T13:30Z",
+        "id": "espn-sco.1-401878280",
+        "providerMatchId": "401878280",
+        "date": "2027-01-09T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "142",
-          "espnId": "142",
+          "id": "260",
+          "espnId": "260",
           "provider": "espn",
-          "identity": "espn:142",
-          "name": "Feyenoord Rotterdam",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+          "identity": "espn:260",
+          "name": "Kilmarnock",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "148",
-          "espnId": "148",
+          "id": "250",
+          "espnId": "250",
           "provider": "espn",
-          "identity": "espn:148",
-          "name": "PSV Eindhoven",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+          "identity": "espn:250",
+          "name": "St Mirren",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28297,16 +28286,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875495",
+      "externalId": "401878280",
       "externalIds": {
-        "espn": "401875495",
-        "espn-league": "ned.1"
+        "espn": "401878280",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -28317,33 +28306,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899468",
-        "providerMatchId": "401899468",
-        "date": "2027-01-10T14:00Z",
+        "id": "espn-sco.1-401878279",
+        "providerMatchId": "401878279",
+        "date": "2027-01-09T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3346",
-          "espnId": "3346",
+          "id": "267",
+          "espnId": "267",
           "provider": "espn",
-          "identity": "espn:3346",
-          "name": "Ascoli",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3346.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3346.png",
+          "identity": "espn:267",
+          "name": "St Johnstone",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3257",
-          "espnId": "3257",
+          "id": "254",
+          "espnId": "254",
           "provider": "espn",
-          "identity": "espn:3257",
-          "name": "Catanzaro",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
+          "identity": "espn:254",
+          "name": "Falkirk",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28353,16 +28342,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899468",
+      "externalId": "401878279",
       "externalIds": {
-        "espn": "401899468",
-        "espn-league": "ita.2"
+        "espn": "401878279",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -28373,33 +28362,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875494",
-        "providerMatchId": "401875494",
-        "date": "2027-01-10T15:45Z",
+        "id": "espn-sco.1-401878282",
+        "providerMatchId": "401878282",
+        "date": "2027-01-09T17:30Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "145",
-          "espnId": "145",
+          "id": "264",
+          "espnId": "264",
           "provider": "espn",
-          "identity": "espn:145",
-          "name": "FC Groningen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+          "identity": "espn:264",
+          "name": "Dundee United",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3706",
-          "espnId": "3706",
+          "id": "257",
+          "espnId": "257",
           "provider": "espn",
-          "identity": "espn:3706",
-          "name": "Go Ahead Eagles",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+          "identity": "espn:257",
+          "name": "Rangers",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28409,16 +28398,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875494",
+      "externalId": "401878282",
       "externalIds": {
-        "espn": "401875494",
-        "espn-league": "ned.1"
+        "espn": "401878282",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -28429,33 +28418,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899461",
-        "providerMatchId": "401899461",
-        "date": "2027-01-10T16:15Z",
+        "id": "espn-sco.1-401878350",
+        "providerMatchId": "401878350",
+        "date": "2027-01-12T19:45Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3956",
-          "espnId": "3956",
+          "id": "264",
+          "espnId": "264",
           "provider": "espn",
-          "identity": "espn:3956",
-          "name": "Pisa",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
+          "identity": "espn:264",
+          "name": "Dundee United",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "4055",
-          "espnId": "4055",
+          "id": "262",
+          "espnId": "262",
           "provider": "espn",
-          "identity": "espn:4055",
-          "name": "US Avellino",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
+          "identity": "espn:262",
+          "name": "Heart of Midlothian",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28465,16 +28454,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899461",
+      "externalId": "401878350",
       "externalIds": {
-        "espn": "401899461",
-        "espn-league": "ita.2"
+        "espn": "401878350",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -28485,33 +28474,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899450",
-        "providerMatchId": "401899450",
-        "date": "2027-01-15T19:30Z",
+        "id": "espn-sco.1-401878314",
+        "providerMatchId": "401878314",
+        "date": "2027-01-13T19:45Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "2734",
-          "espnId": "2734",
+          "id": "256",
+          "espnId": "256",
           "provider": "espn",
-          "identity": "espn:2734",
-          "name": "Sampdoria",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
+          "identity": "espn:256",
+          "name": "Celtic",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3991",
-          "espnId": "3991",
+          "id": "258",
+          "espnId": "258",
           "provider": "espn",
-          "identity": "espn:3991",
-          "name": "Mantova",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
+          "identity": "espn:258",
+          "name": "Hibernian",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28521,16 +28510,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899450",
+      "externalId": "401878314",
       "externalIds": {
-        "espn": "401899450",
-        "espn-league": "ita.2"
+        "espn": "401878314",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -28541,33 +28530,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899459",
-        "providerMatchId": "401899459",
-        "date": "2027-01-16T14:00Z",
+        "id": "espn-sco.1-401878309",
+        "providerMatchId": "401878309",
+        "date": "2027-01-13T20:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3346",
-          "espnId": "3346",
+          "id": "267",
+          "espnId": "267",
           "provider": "espn",
-          "identity": "espn:3346",
-          "name": "Ascoli",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3346.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3346.png",
+          "identity": "espn:267",
+          "name": "St Johnstone",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "11139",
-          "espnId": "11139",
+          "id": "257",
+          "espnId": "257",
           "provider": "espn",
-          "identity": "espn:11139",
-          "name": "Sudtirol",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11139.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11139.png",
+          "identity": "espn:257",
+          "name": "Rangers",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28577,16 +28566,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899459",
+      "externalId": "401878309",
       "externalIds": {
-        "espn": "401899459",
-        "espn-league": "ita.2"
+        "espn": "401878309",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -28597,33 +28586,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899457",
-        "providerMatchId": "401899457",
-        "date": "2027-01-16T14:00Z",
+        "id": "espn-sco.1-401878278",
+        "providerMatchId": "401878278",
+        "date": "2027-01-23T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "4059",
-          "espnId": "4059",
+          "id": "261",
+          "espnId": "261",
           "provider": "espn",
-          "identity": "espn:4059",
-          "name": "Benevento",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4059.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4059.png",
+          "identity": "espn:261",
+          "name": "Dundee",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3345",
-          "espnId": "3345",
+          "id": "263",
+          "espnId": "263",
           "provider": "espn",
-          "identity": "espn:3345",
-          "name": "Arezzo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3345.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3345.png",
+          "identity": "espn:263",
+          "name": "Aberdeen",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/263.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28633,16 +28622,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899457",
+      "externalId": "401878278",
       "externalIds": {
-        "espn": "401899457",
-        "espn-league": "ita.2"
+        "espn": "401878278",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -28653,33 +28642,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899456",
-        "providerMatchId": "401899456",
-        "date": "2027-01-16T14:00Z",
+        "id": "espn-sco.1-401878276",
+        "providerMatchId": "401878276",
+        "date": "2027-01-23T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3988",
-          "espnId": "3988",
+          "id": "258",
+          "espnId": "258",
           "provider": "espn",
-          "identity": "espn:3988",
-          "name": "Carrarese",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3988.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3988.png",
+          "identity": "espn:258",
+          "name": "Hibernian",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3952",
-          "espnId": "3952",
+          "id": "260",
+          "espnId": "260",
           "provider": "espn",
-          "identity": "espn:3952",
-          "name": "Padova",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3952.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3952.png",
+          "identity": "espn:260",
+          "name": "Kilmarnock",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28689,16 +28678,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899456",
+      "externalId": "401878276",
       "externalIds": {
-        "espn": "401899456",
-        "espn-league": "ita.2"
+        "espn": "401878276",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -28709,33 +28698,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899453",
-        "providerMatchId": "401899453",
-        "date": "2027-01-16T14:00Z",
+        "id": "espn-sco.1-401878275",
+        "providerMatchId": "401878275",
+        "date": "2027-01-23T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "2574",
-          "espnId": "2574",
+          "id": "266",
+          "espnId": "266",
           "provider": "espn",
-          "identity": "espn:2574",
-          "name": "Empoli",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
+          "identity": "espn:266",
+          "name": "Motherwell",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "2573",
-          "espnId": "2573",
+          "id": "264",
+          "espnId": "264",
           "provider": "espn",
-          "identity": "espn:2573",
-          "name": "Modena",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2573.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2573.png",
+          "identity": "espn:264",
+          "name": "Dundee United",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28745,16 +28734,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899453",
+      "externalId": "401878275",
       "externalIds": {
-        "espn": "401899453",
-        "espn-league": "ita.2"
+        "espn": "401878275",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -28765,33 +28754,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899458",
-        "providerMatchId": "401899458",
-        "date": "2027-01-16T14:00Z",
+        "id": "espn-sco.1-401878274",
+        "providerMatchId": "401878274",
+        "date": "2027-01-23T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "4055",
-          "espnId": "4055",
+          "id": "257",
+          "espnId": "257",
           "provider": "espn",
-          "identity": "espn:4055",
-          "name": "US Avellino",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
+          "identity": "espn:257",
+          "name": "Rangers",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/257.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "11137",
-          "espnId": "11137",
+          "id": "267",
+          "espnId": "267",
           "provider": "espn",
-          "identity": "espn:11137",
-          "name": "Virtus Entella",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11137.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11137.png",
+          "identity": "espn:267",
+          "name": "St Johnstone",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28801,16 +28790,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899458",
+      "externalId": "401878274",
       "externalIds": {
-        "espn": "401899458",
-        "espn-league": "ita.2"
+        "espn": "401878274",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -28821,33 +28810,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ned.1-401875676",
-        "providerMatchId": "401875676",
-        "date": "2027-01-16T15:30Z",
+        "id": "espn-sco.1-401878277",
+        "providerMatchId": "401878277",
+        "date": "2027-01-23T17:45Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3735",
-          "espnId": "3735",
+          "id": "254",
+          "espnId": "254",
           "provider": "espn",
-          "identity": "espn:3735",
-          "name": "Telstar",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
+          "identity": "espn:254",
+          "name": "Falkirk",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "147",
-          "espnId": "147",
+          "id": "262",
+          "espnId": "262",
           "provider": "espn",
-          "identity": "espn:147",
-          "name": "NEC Nijmegen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+          "identity": "espn:262",
+          "name": "Heart of Midlothian",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28857,16 +28846,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401875676",
+      "externalId": "401878277",
       "externalIds": {
-        "espn": "401875676",
-        "espn-league": "ned.1"
+        "espn": "401878277",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
@@ -28877,33 +28866,33 @@
     },
     {
       "fixture": {
-        "id": "espn-ita.2-401899455",
-        "providerMatchId": "401899455",
-        "date": "2027-01-16T16:15Z",
+        "id": "espn-sco.1-401878273",
+        "providerMatchId": "401878273",
+        "date": "2027-01-24T15:00Z",
         "status": {
           "short": "NS"
         }
       },
       "teams": {
         "home": {
-          "id": "3257",
-          "espnId": "3257",
+          "id": "250",
+          "espnId": "250",
           "provider": "espn",
-          "identity": "espn:3257",
-          "name": "Catanzaro",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
+          "identity": "espn:250",
+          "name": "St Mirren",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/250.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         },
         "away": {
-          "id": "3337",
-          "espnId": "3337",
+          "id": "256",
+          "espnId": "256",
           "provider": "espn",
-          "identity": "espn:3337",
-          "name": "Cesena",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3337.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3337.png",
+          "identity": "espn:256",
+          "name": "Celtic",
+          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
+          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
           "logoSource": "ESPN team ID",
           "logoQuality": "verified-id"
         }
@@ -28913,1528 +28902,16 @@
         "away": 0
       },
       "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
+        "id": "espn:sco.1",
+        "name": "الدوري الاسكتلندي",
         "logo": null
       },
       "competitionType": "domestic",
       "source": "espn",
-      "externalId": "401899455",
+      "externalId": "401878273",
       "externalIds": {
-        "espn": "401899455",
-        "espn-league": "ita.2"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ned.1-401875491",
-        "providerMatchId": "401875491",
-        "date": "2027-01-16T17:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "2566",
-          "espnId": "2566",
-          "provider": "espn",
-          "identity": "espn:2566",
-          "name": "Excelsior",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "142",
-          "espnId": "142",
-          "provider": "espn",
-          "identity": "espn:142",
-          "name": "Feyenoord Rotterdam",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401875491",
-      "externalIds": {
-        "espn": "401875491",
-        "espn-league": "ned.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ita.2-401899451",
-        "providerMatchId": "401899451",
-        "date": "2027-01-16T18:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "2923",
-          "espnId": "2923",
-          "provider": "espn",
-          "identity": "espn:2923",
-          "name": "Palermo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "3956",
-          "espnId": "3956",
-          "provider": "espn",
-          "identity": "espn:3956",
-          "name": "Pisa",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401899451",
-      "externalIds": {
-        "espn": "401899451",
-        "espn-league": "ita.2"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ned.1-401875493",
-        "providerMatchId": "401875493",
-        "date": "2027-01-16T19:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "2726",
-          "espnId": "2726",
-          "provider": "espn",
-          "identity": "espn:2726",
-          "name": "ADO Den Haag",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "2565",
-          "espnId": "2565",
-          "provider": "espn",
-          "identity": "espn:2565",
-          "name": "PEC Zwolle",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401875493",
-      "externalIds": {
-        "espn": "401875493",
-        "espn-league": "ned.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ned.1-401875446",
-        "providerMatchId": "401875446",
-        "date": "2027-01-16T19:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "146",
-          "espnId": "146",
-          "provider": "espn",
-          "identity": "espn:146",
-          "name": "Heerenveen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "151",
-          "espnId": "151",
-          "provider": "espn",
-          "identity": "espn:151",
-          "name": "Sparta Rotterdam",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401875446",
-      "externalIds": {
-        "espn": "401875446",
-        "espn-league": "ned.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ned.1-401875489",
-        "providerMatchId": "401875489",
-        "date": "2027-01-16T20:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "143",
-          "espnId": "143",
-          "provider": "espn",
-          "identity": "espn:143",
-          "name": "Fortuna Sittard",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "148",
-          "espnId": "148",
-          "provider": "espn",
-          "identity": "espn:148",
-          "name": "PSV Eindhoven",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401875489",
-      "externalIds": {
-        "espn": "401875489",
-        "espn-league": "ned.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ned.1-401875490",
-        "providerMatchId": "401875490",
-        "date": "2027-01-17T11:15Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "153",
-          "espnId": "153",
-          "provider": "espn",
-          "identity": "espn:153",
-          "name": "FC Utrecht",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "152",
-          "espnId": "152",
-          "provider": "espn",
-          "identity": "espn:152",
-          "name": "FC Twente",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401875490",
-      "externalIds": {
-        "espn": "401875490",
-        "espn-league": "ned.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ned.1-401875492",
-        "providerMatchId": "401875492",
-        "date": "2027-01-17T13:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "139",
-          "espnId": "139",
-          "provider": "espn",
-          "identity": "espn:139",
-          "name": "Ajax Amsterdam",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "145",
-          "espnId": "145",
-          "provider": "espn",
-          "identity": "espn:145",
-          "name": "FC Groningen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401875492",
-      "externalIds": {
-        "espn": "401875492",
-        "espn-league": "ned.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ned.1-401875488",
-        "providerMatchId": "401875488",
-        "date": "2027-01-17T13:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "3706",
-          "espnId": "3706",
-          "provider": "espn",
-          "identity": "espn:3706",
-          "name": "Go Ahead Eagles",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "140",
-          "espnId": "140",
-          "provider": "espn",
-          "identity": "espn:140",
-          "name": "AZ Alkmaar",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401875488",
-      "externalIds": {
-        "espn": "401875488",
-        "espn-league": "ned.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ita.2-401899452",
-        "providerMatchId": "401899452",
-        "date": "2027-01-17T14:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "119",
-          "espnId": "119",
-          "provider": "espn",
-          "identity": "espn:119",
-          "name": "Hellas Verona",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/119.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/119.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "3975",
-          "espnId": "3975",
-          "provider": "espn",
-          "identity": "espn:3975",
-          "name": "Juve Stabia",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3975.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3975.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401899452",
-      "externalIds": {
-        "espn": "401899452",
-        "espn-league": "ita.2"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ned.1-401875447",
-        "providerMatchId": "401875447",
-        "date": "2027-01-17T15:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "3736",
-          "espnId": "3736",
-          "provider": "espn",
-          "identity": "espn:3736",
-          "name": "SC Cambuur",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "156",
-          "espnId": "156",
-          "provider": "espn",
-          "identity": "espn:156",
-          "name": "Willem II",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401875447",
-      "externalIds": {
-        "espn": "401875447",
-        "espn-league": "ned.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ita.2-401899454",
-        "providerMatchId": "401899454",
-        "date": "2027-01-17T16:15Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "4050",
-          "espnId": "4050",
-          "provider": "espn",
-          "identity": "espn:4050",
-          "name": "Cremonese",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "120",
-          "espnId": "120",
-          "provider": "espn",
-          "identity": "espn:120",
-          "name": "Vicenza",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/120.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/120.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401899454",
-      "externalIds": {
-        "espn": "401899454",
-        "espn-league": "ita.2"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ned.1-401875673",
-        "providerMatchId": "401875673",
-        "date": "2027-01-22T19:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "2566",
-          "espnId": "2566",
-          "provider": "espn",
-          "identity": "espn:2566",
-          "name": "Excelsior",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "143",
-          "espnId": "143",
-          "provider": "espn",
-          "identity": "espn:143",
-          "name": "Fortuna Sittard",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401875673",
-      "externalIds": {
-        "espn": "401875673",
-        "espn-league": "ned.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ita.2-401899448",
-        "providerMatchId": "401899448",
-        "date": "2027-01-22T19:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "3337",
-          "espnId": "3337",
-          "provider": "espn",
-          "identity": "espn:3337",
-          "name": "Cesena",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3337.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3337.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "4059",
-          "espnId": "4059",
-          "provider": "espn",
-          "identity": "espn:4059",
-          "name": "Benevento",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4059.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4059.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401899448",
-      "externalIds": {
-        "espn": "401899448",
-        "espn-league": "ita.2"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ita.2-401899447",
-        "providerMatchId": "401899447",
-        "date": "2027-01-23T14:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "3975",
-          "espnId": "3975",
-          "provider": "espn",
-          "identity": "espn:3975",
-          "name": "Juve Stabia",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3975.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3975.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "4050",
-          "espnId": "4050",
-          "provider": "espn",
-          "identity": "espn:4050",
-          "name": "Cremonese",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4050.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401899447",
-      "externalIds": {
-        "espn": "401899447",
-        "espn-league": "ita.2"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ita.2-401899445",
-        "providerMatchId": "401899445",
-        "date": "2027-01-23T14:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "3991",
-          "espnId": "3991",
-          "provider": "espn",
-          "identity": "espn:3991",
-          "name": "Mantova",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3991.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "4055",
-          "espnId": "4055",
-          "provider": "espn",
-          "identity": "espn:4055",
-          "name": "US Avellino",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/4055.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401899445",
-      "externalIds": {
-        "espn": "401899445",
-        "espn-league": "ita.2"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ita.2-401899444",
-        "providerMatchId": "401899444",
-        "date": "2027-01-23T14:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "2573",
-          "espnId": "2573",
-          "provider": "espn",
-          "identity": "espn:2573",
-          "name": "Modena",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2573.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2573.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "3988",
-          "espnId": "3988",
-          "provider": "espn",
-          "identity": "espn:3988",
-          "name": "Carrarese",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3988.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3988.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401899444",
-      "externalIds": {
-        "espn": "401899444",
-        "espn-league": "ita.2"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ita.2-401899443",
-        "providerMatchId": "401899443",
-        "date": "2027-01-23T14:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "3952",
-          "espnId": "3952",
-          "provider": "espn",
-          "identity": "espn:3952",
-          "name": "Padova",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3952.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3952.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "3257",
-          "espnId": "3257",
-          "provider": "espn",
-          "identity": "espn:3257",
-          "name": "Catanzaro",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3257.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401899443",
-      "externalIds": {
-        "espn": "401899443",
-        "espn-league": "ita.2"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ita.2-401899441",
-        "providerMatchId": "401899441",
-        "date": "2027-01-23T14:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "11139",
-          "espnId": "11139",
-          "provider": "espn",
-          "identity": "espn:11139",
-          "name": "Sudtirol",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11139.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11139.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "2923",
-          "espnId": "2923",
-          "provider": "espn",
-          "identity": "espn:2923",
-          "name": "Palermo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2923.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401899441",
-      "externalIds": {
-        "espn": "401899441",
-        "espn-league": "ita.2"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ned.1-401875675",
-        "providerMatchId": "401875675",
-        "date": "2027-01-23T15:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "139",
-          "espnId": "139",
-          "provider": "espn",
-          "identity": "espn:139",
-          "name": "Ajax Amsterdam",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "3735",
-          "espnId": "3735",
-          "provider": "espn",
-          "identity": "espn:3735",
-          "name": "Telstar",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401875675",
-      "externalIds": {
-        "espn": "401875675",
-        "espn-league": "ned.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ita.2-401899442",
-        "providerMatchId": "401899442",
-        "date": "2027-01-23T16:15Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "3956",
-          "espnId": "3956",
-          "provider": "espn",
-          "identity": "espn:3956",
-          "name": "Pisa",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3956.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "119",
-          "espnId": "119",
-          "provider": "espn",
-          "identity": "espn:119",
-          "name": "Hellas Verona",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/119.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/119.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401899442",
-      "externalIds": {
-        "espn": "401899442",
-        "espn-league": "ita.2"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ita.2-401899440",
-        "providerMatchId": "401899440",
-        "date": "2027-01-23T18:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "11137",
-          "espnId": "11137",
-          "provider": "espn",
-          "identity": "espn:11137",
-          "name": "Virtus Entella",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11137.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/11137.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "2734",
-          "espnId": "2734",
-          "provider": "espn",
-          "identity": "espn:2734",
-          "name": "Sampdoria",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2734.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401899440",
-      "externalIds": {
-        "espn": "401899440",
-        "espn-league": "ita.2"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ned.1-401875672",
-        "providerMatchId": "401875672",
-        "date": "2027-01-23T19:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "152",
-          "espnId": "152",
-          "provider": "espn",
-          "identity": "espn:152",
-          "name": "FC Twente",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "146",
-          "espnId": "146",
-          "provider": "espn",
-          "identity": "espn:146",
-          "name": "Heerenveen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401875672",
-      "externalIds": {
-        "espn": "401875672",
-        "espn-league": "ned.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ned.1-401875670",
-        "providerMatchId": "401875670",
-        "date": "2027-01-24T11:15Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "3706",
-          "espnId": "3706",
-          "provider": "espn",
-          "identity": "espn:3706",
-          "name": "Go Ahead Eagles",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "3736",
-          "espnId": "3736",
-          "provider": "espn",
-          "identity": "espn:3736",
-          "name": "SC Cambuur",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401875670",
-      "externalIds": {
-        "espn": "401875670",
-        "espn-league": "ned.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ned.1-401875667",
-        "providerMatchId": "401875667",
-        "date": "2027-01-24T13:30Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "151",
-          "espnId": "151",
-          "provider": "espn",
-          "identity": "espn:151",
-          "name": "Sparta Rotterdam",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "145",
-          "espnId": "145",
-          "provider": "espn",
-          "identity": "espn:145",
-          "name": "FC Groningen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401875667",
-      "externalIds": {
-        "espn": "401875667",
-        "espn-league": "ned.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ita.2-401899446",
-        "providerMatchId": "401899446",
-        "date": "2027-01-24T14:00Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "120",
-          "espnId": "120",
-          "provider": "espn",
-          "identity": "espn:120",
-          "name": "Vicenza",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/120.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/120.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "3346",
-          "espnId": "3346",
-          "provider": "espn",
-          "identity": "espn:3346",
-          "name": "Ascoli",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3346.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3346.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401899446",
-      "externalIds": {
-        "espn": "401899446",
-        "espn-league": "ita.2"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ned.1-401875669",
-        "providerMatchId": "401875669",
-        "date": "2027-01-24T15:45Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "147",
-          "espnId": "147",
-          "provider": "espn",
-          "identity": "espn:147",
-          "name": "NEC Nijmegen",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "156",
-          "espnId": "156",
-          "provider": "espn",
-          "identity": "espn:156",
-          "name": "Willem II",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ned.1",
-        "name": "الدوري الهولندي",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401875669",
-      "externalIds": {
-        "espn": "401875669",
-        "espn-league": "ned.1"
-      },
-      "details": {
-        "events": [],
-        "statistics": [],
-        "updatedAt": null,
-        "source": "espn"
-      }
-    },
-    {
-      "fixture": {
-        "id": "espn-ita.2-401899449",
-        "providerMatchId": "401899449",
-        "date": "2027-01-24T16:15Z",
-        "status": {
-          "short": "NS"
-        }
-      },
-      "teams": {
-        "home": {
-          "id": "3345",
-          "espnId": "3345",
-          "provider": "espn",
-          "identity": "espn:3345",
-          "name": "Arezzo",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3345.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/3345.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        },
-        "away": {
-          "id": "2574",
-          "espnId": "2574",
-          "provider": "espn",
-          "identity": "espn:2574",
-          "name": "Empoli",
-          "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
-          "logoPath": "https://a.espncdn.com/i/teamlogos/soccer/500/2574.png",
-          "logoSource": "ESPN team ID",
-          "logoQuality": "verified-id"
-        }
-      },
-      "goals": {
-        "home": 0,
-        "away": 0
-      },
-      "league": {
-        "id": "espn:ita.2",
-        "name": "الدوري الإيطالي الدرجة الثانية",
-        "logo": null
-      },
-      "competitionType": "domestic",
-      "source": "espn",
-      "externalId": "401899449",
-      "externalIds": {
-        "espn": "401899449",
-        "espn-league": "ita.2"
+        "espn": "401878273",
+        "espn-league": "sco.1"
       },
       "details": {
         "events": [],
